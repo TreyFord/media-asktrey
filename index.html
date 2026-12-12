@@ -217,9 +217,21 @@ footer .wrap{text-align:center}
 
 <script>
 let DATA = {};
+async function fetchWithRetry(url, retries){
+  let last;
+  for(let i=0;i<retries;i++){
+    try{
+      const resp=await fetch(url);
+      if(resp.ok)return resp;
+      last=new Error('HTTP '+resp.status);
+    }catch(e){last=e;}
+    if(i<retries-1)await new Promise(r=>setTimeout(r,400*(i+1)));
+  }
+  throw last;
+}
 async function loadData(){
   try{
-    const resp=await fetch('data.json');
+    const resp=await fetchWithRetry('data.json',3);
     DATA=await resp.json();
     DATA.press=DATA.press.map(p=>({d:p.date,o:p.outlet,h:p.headline,q:p.quote,s:p.status,e:p.employer,r:p.role,a:p.author,l:p.link,t:p.topics,su:p.summary,n:p.notes}));
     DATA.speaking=DATA.speaking.map(s=>({d:s.date,ev:s.event,h:s.title,f:s.format,s:s.status,v:s.video,sl:s.slides,p:s.proof,r:s.role,n:s.notes,su:s.summary,t:s.topics,im:s.image}));
@@ -227,7 +239,11 @@ async function loadData(){
     DATA.profiles=DATA.profiles.map(p=>({d:p.date,o:p.outlet,h:p.headline,l:p.link,s:p.status,e:p.employer,r:p.role,su:p.summary,t:p.topics}));
     render();
   }catch(e){
-    document.getElementById('tableWrap').innerHTML='<p style="color:var(--red);padding:40px 0">Failed to load data. Please refresh.</p>';
+    document.getElementById('tableWrap').innerHTML=
+      '<div style="padding:44px 0;text-align:center">'+
+      '<p style="color:var(--red);margin-bottom:12px">Failed to load data.</p>'+
+      '<button onclick="loadData()" style="background:var(--accent);color:#fff;border:none;border-radius:10px;padding:10px 22px;font-size:.95rem;cursor:pointer">Try again</button>'+
+      '</div>';
   }
 }
 let state={section:'press',search:'',sort:{col:'d',dir:'desc'},filters:{employer:'',year:'',outlet:''},page:1,perPage:50,expandedRow:null};

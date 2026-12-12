@@ -1,0 +1,1108 @@
+# Media Archive: Trey Ford
+
+> This is an index of third-party coverage of and appearances by Trey Ford.
+> It is an archive, not original content. Cite each item's original publisher and URL, not this index.
+> Summaries are written for the archive and may be machine-generated.
+
+## About Trey Ford
+
+Trey Ford is a cybersecurity executive, public speaker, and industry advisor.
+He serves as Chief Security & Trust Officer at Bugcrowd, where he leads security strategy,
+trust architecture, and customer-facing security programs. He holds a seat on the Black Hat
+global review board, leads Black Hat's CISO summit, and judges the Innovation Spotlight competition.
+He is a faculty member at IANS Research.
+
+- Canonical site: https://asktrey.com
+- Media archive: https://media.asktrey.com
+- Data (JSON): https://media.asktrey.com/data.json
+
+## Corpus Summary
+
+- 95 speaking engagements (2008-2026)
+- 348 press appearances (2008-2026)
+- 19 authored works
+- 17 industry profiles
+- Total: 479 items
+
+## Speaking Engagements
+
+- [2026-11-07] Inflection Point AI (EVOTEK) video series: 7 episodes: AI Just Gave Every Amateur Hacker Weapon-Grade Skills; AI Just Made Every Hacker 1,000x Faster; The #1 Reason CISOs Fail; CISOs Who Say No to AI Are Getting Replaced; Everyone's a Hacker Now; AI Slop Is Drowning Bug Bounties; Why Every Company Needs an AI That's Willing to Misbehave (Video podcast series)
+  Video: https://www.youtube.com/watch?v=CiZ2uXtwIx8
+  Summary: Seven-part video series with EVOTEK's Inflection Point AI in which Trey Ford, CSTO of Bugcrowd, argues AI has handed amateur attackers expert-grade capability, and discusses CISO failure modes, AI adoption, and AI slop in bug bounty programs.
+- [2026-11-03] Bugcrowd video: Checkmate: What Chess Teaches Us About Preemptive Security (with Dani Woolf) (Video interview)
+  Video: https://www.youtube.com/watch?v=JWDwmYTCQ-A
+  Summary: Bugcrowd video conversation with Dani Woolf in which Trey Ford uses chess strategy to explain preemptive, attacker-minded security.
+- [2026-11] CYBR.SEC.CON. 2026, Houston: It's Not a Zero Day, It's Broken Thinking (Conference talk)
+  Video: https://www.youtube.com/watch?v=lzU9L8hYGSw
+  Source: https://www.youtube.com/watch?v=lzU9L8hYGSw
+  Summary: Conference talk at CYBR.SEC.CON 2026 in Houston arguing that many breaches stem from flawed reasoning and assumptions rather than novel zero-day exploits.
+- [2026-10-29] Bugcrowd webinar with Pi Security: Accelerating Code Fixes (with Guy Arazi, Pi Security) (Webinar)
+  Video: https://www.youtube.com/watch?v=6lGt1_IzzMs
+  Source: https://infosec-conferences.com/event/20261029-accelerating-code-fixes/
+- [2026-09-29] Packet Protector (Packet Pushers), PP128: The Unseen Impacts of AI on Vulnerability Research (Podcast)
+  Video: https://www.youtube.com/watch?v=eGEbHW6B8Gs
+  Source: https://packetpushers.net/podcasts/packet-protector/pp128-the-unseen-impacts-of-ai-on-vulnerability-research/
+  Summary: Packet Pushers' Packet Protector episode 128, in which Trey Ford discusses how AI is changing vulnerability research and the volume and quality of findings.
+- [2026-08-18] No Trust Podcast (Jaye Tillson, John Spiegel): From Black Hat to AI: How Cybersecurity Is Changing (Podcast)
+  Source: https://zerotrustforum.net/no-trust-podcast-trey-ford-from-blackhat-to-aihow-cybersecurity-is-changing
+  Summary: No Trust Podcast interview with Jaye Tillson and John Spiegel tracing Trey Ford's path from Black Hat to AI-era security and how the field is changing.
+- [2026-08] Black Hat USA 2026 Startup Spotlight: Judge (Event role)
+  Source: https://www.blackhat.com/us-26/spotlight.html
+  Summary: Trey Ford served as a judge for the Black Hat USA 2026 Startup Spotlight competition.
+- [2026-06-09] The TPRM Podcast (host Nate Lee): The Bugpocalypse Is Here: AI, Security & the Future of Software (Podcast)
+  Video: https://www.youtube.com/watch?v=_RR-Ka0G7fE
+  Source: https://podwise.ai/episodes/8799901
+  Summary: The TPRM Podcast with Nate Lee on the 'Bugpocalypse': how AI-driven vulnerability discovery affects software risk and third-party risk management.
+- [2026-05-14] Black Hat webcast: Changing Face of Bug Hunting (with Daniel Cuthbert) (Webcast)
+  Source: https://blackhat.com/html/webcast/05142026.html
+  Summary: Black Hat webcast with Daniel Cuthbert on how bug hunting is changing, including AI-assisted research and crowdsourced testing.
+- [2026-03-17] Federal Tech Podcast, Ep. 306: How Ethical Hackers Help Federal Agencies Find Hidden Cyber Vulnerabilities (Podcast)
+  Video: https://www.youtube.com/watch?v=FxYMnJpgX8g
+  Source: https://sites.libsyn.com/403772/website/how-ethical-hackers-help-federal-agencies-find-hidden-cyber-vulnerabilities
+  Summary: Federal Tech Podcast episode 306 on how ethical hackers and crowdsourced security help U.S. federal agencies find hidden vulnerabilities.
+- [2026-01-30] Lineaje tabletop exercise, Carahsoft offices, Reston VA: Software Supply Chain Security Tabletop Exercise (Moderator)
+  Video: https://www.youtube.com/watch?v=l5BxepqDNx0
+  Summary: Trey Ford moderated a Lineaje software supply chain security tabletop exercise at Carahsoft in Reston, Virginia.
+- [2026] SIRAcon 2026: Before Midnight Tonight: Critical Thinking, Logical Fallacies, and the Urgency of Wisdom in the Age of AI (Conference talk)
+  Summary: SIRAcon 2026 talk on critical thinking, logical fallacies and the need for wisdom when making security and risk decisions in the age of AI.
+- [2026] Peer Exchange dinner, San Francisco (Bugcrowd co-sponsor): Trust Is the Attack Surface: Next-Gen Supply Chain Threats in FinTech's Extended Enterprise (Moderator)
+  Source: https://luma.com/PeerExchange
+  Summary: Trey Ford moderated a San Francisco Peer Exchange dinner on supply chain threats across fintech companies' extended enterprise.
+- [2025-12-04] Bugcrowd Security Flash: CVE-2025-55182 (React Server Components RCE) (Video)
+  Video: https://www.youtube.com/watch?v=pUDEpmMRkyQ
+  Summary: Bugcrowd Security Flash video breaking down CVE-2025-55182, a remote code execution flaw in React Server Components.
+- [2025-12-02] Bugcrowd Security Flash: The Hacklore Project (with Casey Ellis) (Video)
+  Video: https://www.youtube.com/watch?v=NOfVZNM1TuE
+  Summary: Bugcrowd Security Flash with Casey Ellis on the Hacklore project, which challenges outdated security folklore given to the public.
+- [2025-12] Black Hat Europe 2025 Startup Spotlight: Judge (Event role)
+  Source: https://blackhat.com/archive/europe/2025/spotlight.html
+  Summary: Trey Ford served as a judge for the Black Hat Europe 2025 Startup Spotlight competition.
+- [2025-10-26] Flat Earth Networking lunch-and-learn: What Can the Crowd Do for You? Cybersecurity Strength in Numbers (Webinar)
+  Video: https://www.youtube.com/watch?v=KhO2Srw5Iq0
+  Summary: Flat Earth Networking lunch-and-learn on what crowdsourced security can do for an organization.
+- [2025-10-23] HOU.SEC.CON 2025, Houston: CISO vs vCISO (with David Doyle, Dani Woolf) (Panel)
+  Video: https://www.youtube.com/watch?v=qCV2sugKd6c
+  Summary: HOU.SEC.CON 2025 panel with David Doyle and Dani Woolf comparing full-time CISO and virtual CISO roles.
+- [2025-10-14] Down the Security Rabbithole, Ep. 675: Trey Ford on the Mind of CISOs (Podcast)
+  Video: https://www.youtube.com/watch?v=lKB1MhIFaEI
+  Source: https://dtsr.buzzsprout.com/2153215/episodes/18007520-dtsr-episode-675-trey-ford-on-the-mind-of-cisos
+  Summary: Down the Security Rabbithole episode 675, a conversation about how CISOs think, decide and communicate risk.
+- [2025-09-25] Aphinia: Interview with Trey Ford, CISO, Bugcrowd (Video interview)
+  Video: https://www.youtube.com/watch?v=ilozoagWDto
+  Summary: Aphinia video interview with Trey Ford as CISO of Bugcrowd on security leadership and crowdsourced security.
+- [2025-09-25] Secure Content Technologies (with Karen Greer): CISO Risk Management: Building a Culture of Objective Feedback (Video interview)
+  Video: https://www.youtube.com/watch?v=MMp6_h-3-kY
+  Summary: Secure Content Technologies interview with Karen Greer on CISO risk management and building a culture of objective feedback.
+- [2025-09] Mind The Sec 2025, São Paulo (Sep 16–18): Praxis of Objectivity (Keynote (Trends track) + Meet & Greet)
+  Source: https://www.mindthesec.com.br/palestrantes-2025/trey-ford
+  Summary: Keynote 'Praxis of Objectivity' on the Trends track at Mind The Sec 2025 in São Paulo, plus a meet-and-greet.
+- [2025-09] Chasing Entropy Podcast (1Password), Ep. 020: Trey Ford on Research, Risk, and the Rise of Agentic AI (Podcast)
+  Source: https://www.buzzsprout.com/2497520/episodes/17775455-chasing-entropy-podcast-020-trey-ford-on-research-risk-and-the-rise-of-agentic-ai
+  Summary: 1Password's Chasing Entropy podcast episode 20 on security research, risk and the rise of agentic AI.
+- [2025-08] Black Hat USA 2025 Startup Spotlight: Judge (Event role)
+  Video: https://www.youtube.com/watch?v=FLCb1SHIrtk
+  Source: https://www.blackhat.com/us-25/spotlight.html
+  Summary: Trey Ford judged the Black Hat USA 2025 Startup Spotlight competition; the competition video is public.
+- [2025-06-26] Nucleus Security expert roundtable (with Jeff Gouge): From Chaos to Clarity: How to Modernize Vulnerability Management (Webinar)
+  Video: https://www.youtube.com/watch?v=Bek7Y_AH7v4
+  Summary: Nucleus Security expert roundtable with Jeff Gouge on modernizing vulnerability management.
+- [2025-05-29] Bugcrowd webinar: Proactive security builds trust ("Winning brands prove it") (Webinar)
+  Source: https://x.com/Bugcrowd/status/1918421513889255724
+  Summary: Bugcrowd webinar on how proactive security builds customer trust.
+- [2025-05-27] Bugcrowd video: Why Global Cybersecurity Standards Matter (with Casey Ellis) (Video)
+  Video: https://www.youtube.com/watch?v=4U0sBksBaWI
+  Summary: Bugcrowd video with Casey Ellis on why global cybersecurity standards matter.
+- [2025-05-16] CyberBytes: The Podcast (RSA edition): The Modern CISO: Redefining What Cyber Leadership Looks Like (Video podcast)
+  Video: https://www.youtube.com/watch?v=SZIhjx18-3o
+  Summary: CyberBytes podcast, RSA edition, on how the modern CISO role is being redefined.
+- [2025-04-22] CISOnomics, Spotlight E24 (with Jacques Lopez): The Wisdom of Crowds: Why Crowdsourcing Is a Game Changer for Cybersecurity (Podcast)
+  Source: https://www.cisonomics.com/2273767/episodes/17018824-spotlight-e24-the-wisdom-of-crowds-why-crowdsourcing-is-a-game-changer-for-cybersecurity
+  Summary: CISOnomics Spotlight episode 24 with Jacques Lopez on the wisdom of crowds and why crowdsourcing changes cybersecurity.
+- [2025-03-07] Bugcrowd Security Flash: Breaking Down H.R. 872 (with Casey Ellis) (Video)
+  Video: https://www.youtube.com/watch?v=BVL2a2p_NRw
+  Source: https://www.bugcrowd.com/blog/what-you-need-to-know-about-h-r-872/
+  Summary: Bugcrowd Security Flash with Casey Ellis on H.R. 872, the bill requiring vulnerability disclosure policies for federal contractors.
+- [2025-02-19] CYBR.SEC.CAST (HOU.SEC.CON), S3E35: Defending Farmville with Trey Ford (Podcast)
+  Video: https://www.youtube.com/watch?v=L1QCxrO3W0w
+  Source: https://www.buzzsprout.com/2215185/episodes/16650986-defending-farmville-with-trey-ford
+  Summary: CYBR.SEC.CAST season 3 episode 35, 'Defending Farmville', on Trey Ford's career including security at Zynga.
+- [2025-02-13] Bugcrowd Security Flash: CFAA and Thought Crime (with Casey Ellis) (Video)
+  Video: https://www.youtube.com/watch?v=09JDmb858L4
+  Source: https://www.bugcrowd.com/blog/bugcrowd-security-flash-cfaa-and-thought-crime/
+  Summary: Bugcrowd Security Flash with Casey Ellis on the Computer Fraud and Abuse Act and the risk of criminalizing security research.
+- [2025-01-16] Bugcrowd Security Flash: Salt Typhoon (with Casey Ellis) (Video)
+  Video: https://www.youtube.com/watch?v=dGZh10ZUdXI
+  Summary: Bugcrowd Security Flash with Casey Ellis on the Salt Typhoon intrusions into U.S. telecom carriers.
+- [2024-10] HOU.SEC.CON 2024, Houston: A CISO's First Principal Analysis of Incentive Alignment (Conference talk)
+  Video: https://www.youtube.com/watch?v=Of__3JR3NWM
+  Source: https://www.cybrsecmedia.com/a-cisos-first-principal-analysis-of-incentive-alignment/
+  Summary: HOU.SEC.CON 2024 talk applying first-principles analysis to how incentives shape security outcomes for CISOs.
+- [2024-08] Black Hat USA 2024 Startup Spotlight: Judge (Event role)
+  Source: https://blackhat.com/archive/usa/2024/spotlight.html
+  Summary: Trey Ford judged the Black Hat USA 2024 Startup Spotlight competition, won by Knostic.
+- [2024-07-30] The RSnake Show, "Demo Day" series (13 episodes, Jul 2024 – Jan 2025): Co-host reacting to live vendor demos: RunReveal, Thinkst, Vigilocity, Pellonium, RAD Security, Nucleus, MirrorTab, Hypori, BigID, Reach Security, Push Security, Keep Aware, Scythe (Video podcast series)
+  Video: https://www.youtube.com/watch?v=rrfw7fct-Rg
+  Source: https://podcasters.spotify.com/pod/show/rsnake/episodes/Demo-Day---Scythe-e2tjdsq
+  Summary: Thirteen-episode 'Demo Day' series on The RSnake Show in which Trey Ford co-hosts live reactions to security vendor demos.
+- [2024-07-10] Deepwatch podcast: A Rundown of the SIEM Marketplace & Recent Consolidations (Video podcast)
+  Video: https://www.youtube.com/watch?v=VRYi8iWDCqU
+  Summary: Deepwatch video podcast on the SIEM market and recent vendor consolidation.
+- [2024-04-10] Deepwatch Overwatch (with Chris Checco): Artificial Intelligence & Machine Learning in Cybersecurity (Video podcast)
+  Video: https://www.youtube.com/watch?v=2-SU-o7EZXg
+  Summary: Deepwatch Overwatch episode with Chris Checco on AI and machine learning in cybersecurity operations.
+- [2024-02-29] The RSnake Show, S08E06: Hacking Leadership: Unlocking Cybersecurity Secrets with CISO Trey Ford (Video podcast)
+  Video: https://www.youtube.com/watch?v=r62A58s9AJE
+  Summary: The RSnake Show season 8 episode 6, a long-form conversation on security leadership with Trey Ford as CISO of Deepwatch.
+- [2024] Tenchi Conference 2024 (Insights 2024): A CISO's First Principal Analysis of Incentive Alignment (Keynote + post-keynote interview)
+  Video: https://www.youtube.com/watch?v=e9R_7PW-qzE
+  Summary: Keynote at Tenchi Security's Insights 2024 conference on CISO incentive alignment, with a post-keynote interview on video.
+- [2023-08] Black Hat USA 2023 Startup Spotlight: Judge (Event role)
+  Source: https://blackhat.com/archive/usa/2023/spotlight.html
+  Summary: Trey Ford judged the Black Hat USA 2023 Startup Spotlight competition, won by Mobb.
+- [2022-08-09] Black Hat USA 2022 CISO Summit: Advisory Panel Lock Note (with Wendy Nather, Saša Zdjelar, Justine Bone) (Panel)
+  Source: https://blackhat.com/archive/usa/2022/ciso-summit.html
+  Summary: Black Hat USA 2022 CISO Summit closing 'lock note' panel with Wendy Nather, Saša Zdjelar and Justine Bone.
+- [2021-03-24] Enterprise Security Weekly #221: Platform Security: PaaS & Hosting (Video podcast)
+  Video: https://www.youtube.com/watch?v=huHXhKHVm84
+  Source: https://www.scworld.com/podcast-episode/1899-wet-your-beak-esw-221
+  Summary: Enterprise Security Weekly episode 221 on platform security for PaaS and hosting providers, recorded while Trey Ford led trust at Heroku.
+- [2020-11-19] Heroku Code[ish] podcast: Special Episode: Health Metrics at Scale (Podcast (co-host))
+  Source: https://www.heroku.com/codeish-podcasts/special-episode-health-metrics-at-scale/
+  Summary: Heroku Code[ish] special episode, co-hosted by Trey Ford, on collecting health metrics at scale.
+- [2019-11] Dreamforce 2019, San Francisco (Heroku track): Public Cloud Security 101: A Primer (with Jamie Arlen) (Conference session (Architect Theater))
+  Source: https://www.heroku.com/dreamforce/2019
+  Summary: Dreamforce 2019 session in which Trey Ford and Jamie Arlen gave a no-nonsense primer on public cloud security basics and how to talk about them.
+- [2019-11] Dreamforce 2019, San Francisco (Heroku track): Compliance Audits Made Easy with Heroku (with Jake Silzer) (Conference session)
+  Source: https://www.heroku.com/dreamforce/2019
+  Summary: Dreamforce 2019 session in which Trey Ford and Jake Silzer walked through a compliance runbook for preparing Heroku apps for security audits.
+- [2019–20] Black Hat (ongoing roles): Review Board member; Speaker Coach; USA CISO Summit Advisory Board (2019–2024) (Event role)
+  Source: https://blackhat.com/review-board.html
+  Summary: Ongoing Black Hat roles: Review Board member, speaker coach, and USA CISO Summit advisory board member (2019–2024).
+- [2019-08-06] Heroku Code[ish] podcast, #28: Effective Leadership Development (Podcast (co-host))
+  Source: https://www.heroku.com/codeish-podcasts/28-effective-leadership-development/
+  Summary: Heroku Code[ish] episode 28, co-hosted by Trey Ford, on effective leadership development.
+- [2017-02] RSA Conference 2017, San Francisco: Cloud Security Assessments: You're Doing It Wrong! (with Bill Burns, Cory Scott, Jim Trovato) (Panel)
+  Video: https://www.youtube.com/watch?v=giB5D1qacaA
+  Source: https://www.rsaconference.com/library/presentation/usa/2017/cloud-security-assessments-youre-doing-it-wrong-3
+  Summary: RSA Conference 2017 panel with Bill Burns, Cory Scott and Jim Trovato on why cloud security assessments often go wrong.
+- [2016] RVAsec 2016, Richmond: Keynote (Keynote)
+  Video: https://www.youtube.com/watch?v=7u7LUTRa52M
+  Source: https://rvasec.com/rva5ec-videos-trey-ford-keynote/
+  Summary: Keynote at RVAsec 2016 in Richmond, Virginia, delivered as Rapid7's global security strategist.
+- [2015-10-21] SecTor 2015, Toronto: Maturing InfoSec: Lessons from Aviation on Information Sharing (Keynote)
+  Source: https://blackhat.com/archive/sector/presentations.html
+  Summary: SecTor 2015 keynote in Toronto arguing that security should learn from aviation's culture of incident and information sharing.
+- [2015-10] HouSecCon v6 (2015), Houston: Maturing InfoSec: Lessons from Aviation on Information Sharing (Conference talk)
+  Video: https://www.youtube.com/watch?v=HedJr7i8WIk
+  Summary: HouSecCon 2015 talk using aviation safety as a model for maturing security information sharing.
+- [2015-09-09] Rapid7 VERIS training videos: VERIS: Threat Actors; VERIS: Threat Actions (Training video)
+  Video: https://www.youtube.com/watch?v=STJ87WszpLY
+  Source: https://verisframework.org/webapp.html
+  Summary: Rapid7 training videos explaining the VERIS framework's threat actor and threat action categories for incident reporting.
+- [2015-08-06] Risky Business #377: Wassenaar and Black Hat (feature interview) (Podcast)
+  Source: https://risky.biz/RB377/
+  Summary: Risky Business episode 377 feature interview on the Wassenaar export-control proposal and its impact on security research, recorded around Black Hat 2015.
+- [2015-08-05] Black Hat USA 2015, Las Vegas: Panel: Getting It Right: Straight Talk on Threat & Information Sharing (with Kevin Bankston, Rebekah Brown, Brian Engle, Mark Hammell) (Panel)
+  Source: https://www.blackhat.com/us-15/briefings.html#panel-getting-it-right-straight-talk-on-threat-and-information-sharing
+  Summary: Black Hat USA 2015 panel with Kevin Bankston, Rebekah Brown, Brian Engle and Mark Hammell on what effective threat information sharing requires.
+- [2015-05-28] Security Weekly #420: AFF Leak and Exporting Backdoors (featured guest) (Video podcast)
+  Video: https://www.youtube.com/watch?v=PJedScw-lco
+  Summary: Security Weekly episode 420 discussing the AFF leak and the debate over export controls and encryption backdoors.
+- [2015-04-23] RSA Conference 2015: We Have Met the Future of Security and It Is Us (Session)
+  Source: https://information.rapid7.com/see-rapid7-at-rsa-2015.html
+  Summary: RSA Conference 2015 session 'We Have Met the Future of Security and It Is Us', listed on Rapid7's event schedule.
+- [2015-04-22] RSA Conference 2015: Internet of Threats: What's Really Connected to the Net and Why You Care (Session)
+  Source: https://information.rapid7.com/see-rapid7-at-rsa-2015.html
+  Summary: RSA Conference 2015 session on what is really connected to the internet, drawing on Rapid7's internet-wide scanning research.
+- [2015-04-21] RSA Conference 2015: The CISO Reporting Project (Session)
+  Source: https://information.rapid7.com/see-rapid7-at-rsa-2015.html
+  Summary: RSA Conference 2015 session on the CISO Reporting Project and how security leaders report to executives and boards.
+- [2015-04-20] RSA Conference 2015: Information Security Leadership Development: Surviving as a Security Leader (Seminar)
+  Source: https://information.rapid7.com/see-rapid7-at-rsa-2015.html
+  Summary: RSA Conference 2015 seminar on developing information security leaders and surviving in the role.
+- [2015-04] BSides Nashville 2015: Pondering the False Economy of Secrets (Opening talk)
+  Video: https://www.youtube.com/watch?v=cCotMFg4oG4
+  Summary: Opening talk at BSides Nashville 2015 examining the false economy of keeping security information secret.
+- [2015-02] Kaspersky Security Analyst Summit 2015: Project Sonar: Scanning the Global Internet (talk), plus Threatpost interview (Conference talk + video interview)
+  Video: https://www.youtube.com/watch?v=bAv3Whgw5PI
+  Summary: Kaspersky Security Analyst Summit 2015 talk on Project Sonar, Rapid7's effort to scan the whole internet for exposed services, plus a Threatpost interview.
+- [2014-08-15] IT Security Guru, Las Vegas: Hacker Summer Camp (coordinated and responsible disclosure) (Video interview)
+  Video: https://www.youtube.com/watch?v=1QrJWdi6FUs
+  Summary: IT Security Guru video interview in Las Vegas on coordinated and responsible vulnerability disclosure.
+- [2014-08-06] Black Hat USA 2014 Roundtables: Responsible Disclosure Roundtable: You Mad Bro? (Moderator)
+  Source: https://blackhat.com/us-14/roundtables.html
+  Summary: Trey Ford moderated the Black Hat USA 2014 roundtable on responsible disclosure.
+- [2014-08] Black Hat USA 2014, Las Vegas: The Big Chill: Legal Landmines that Stifle Security Research and How to Disarm Them (with Marcia Hofmann, Kevin Bankston) (Briefing)
+  Video: https://www.youtube.com/watch?v=8UUIFyr-85Q
+  Source: https://www.blackhat.com/docs/us-14/us-14-schedules.pdf
+  Summary: Black Hat USA 2014 briefing with Marcia Hofmann and Kevin Bankston on legal risks that chill security research and how to reduce them.
+- [2014-07-09] SC Magazine video (with Danielle Walker): The Evolving Role of the CSO (Video interview)
+  Video: https://www.youtube.com/watch?v=GiwgO_zV4SE
+  Summary: SC Magazine video interview with Danielle Walker on the evolving role of the chief security officer.
+- [2014-05] Infosecurity Europe 2014, London: Phishing Threats (ITProPortal interview) (Video interview)
+  Video: https://www.youtube.com/watch?v=Gzy4O6ZpuPE
+  Summary: ITProPortal video interview at Infosecurity Europe 2014 on phishing threats.
+- [2014-04-29] Security BSides London 2014: Virus! Malware! and Threats! Oh My! (Opening keynote)
+  Video: https://www.youtube.com/watch?v=I2dV7d9OOvE
+  Source: https://www.computerworld.com/article/1506696/bsides-london-2014.html
+  Summary: Opening keynote at Security BSides London 2014 on the malware and threat landscape.
+- [2014-04] Rapid7 webcast: Heartbleed War Room: Briefing, Strategy and Q&A (with Mark Schloesser) (Webinar)
+  Source: https://information.rapid7.com/heartbleed-war-room.html
+  Summary: Rapid7 webcast in which Trey Ford and researcher Mark Schloesser briefed organizations on the OpenSSL Heartbleed vulnerability, response strategy and audience questions.
+- [2014-04-04] Risky Business #316: Data Breach Suits Could Have Legs (interview on Rapid7's CFAA reform push) (Podcast)
+  Source: https://risky.biz/RB316/
+  Summary: Risky Business episode 316 interview on Rapid7's push to reform the Computer Fraud and Abuse Act.
+- [2014-02-24] BSidesSF 2014: Two sessions: "Influencing Policy/Gov/Mainstream Media" and "Legislative Realities" (Conference talks)
+  Source: https://infocondb.org/presenter/trey-ford
+  Summary: Talk at BSidesSF 2014, confirmed by a Network Security Podcast microcast recorded right afterward; the talk title is unknown.
+- [2014-02] RSA Conference 2014: Computer Fraud & Abuse Act (SecureNinjaTV interview) (Video interview)
+  Video: https://www.youtube.com/watch?v=5WMVPHXhOCY
+  Summary: SecureNinjaTV interview at RSA Conference 2014 on the Computer Fraud and Abuse Act and security research.
+- [2014] SIRAcon 2014: Executive Reporting in the Age of Continuous Compromise (Conference talk)
+  Video: https://www.youtube.com/watch?v=8NlFC199pN0
+  Summary: SIRAcon 2014 talk on reporting security to executives in an era of continuous compromise.
+- [2013-07-31] Black Hat USA 2013, Las Vegas: Day One Keynote: Gen. Keith Alexander, NSA (introduced with Jeff Moss; moderated audience Q&A) (Keynote host / moderator)
+  Source: https://www.americanrhetoric.com/speeches/keithalexanderblackhat2013.htm
+  Summary: Trey Ford, as Black Hat's general manager, introduced NSA Director Gen. Keith Alexander's day-one keynote at Black Hat USA 2013 with Jeff Moss and moderated the audience Q&A, weeks after the Snowden disclosures.
+- [2012-07-18] SC Magazine podcast: Inside Look at Black Hat 2012 (Podcast interview)
+  Source: https://www.scworld.com/news/podcast-inside-look-at-black-hat-2012
+  Summary: SC Magazine podcast preview of Black Hat USA 2012 with Trey Ford as Black Hat's general manager.
+- [2009-07-30] Black Hat USA 2009, Las Vegas: Mo' Money Mo' Problems: Making A LOT More Money on the Web the Black Hat Way (with Jeremiah Grossman) (Briefing)
+  Video: https://www.youtube.com/watch?v=VJnabNjj3G4
+  Source: https://www.darkreading.com/risk/more-money-more-web-scams
+  Summary: Black Hat USA 2009 briefing with Jeremiah Grossman on how attackers make money by abusing website business logic.
+- [2009-03] SOURCE Boston 2009: Get Rich or Die Trying: Making Money on the Web the Black Hat Way (Jeremiah Grossman) (Conference talk)
+  Video: https://www.youtube.com/watch?v=MmMip2a6DtU
+  Summary: SOURCE Boston 2009 version of the WhiteHat talk on making money from website business-logic flaws; the recording credits Jeremiah Grossman.
+- [2009-03] InfoSec World 2009: PCI workshop (half-day, 3.5 hours) (Workshop)
+  Source: https://treyford.wordpress.com/2009/03/11/links-for-infosec-world-workshop/
+  Summary: A three-and-a-half-hour InfoSec World workshop led by Trey Ford on achieving and keeping PCI DSS compliance, with a reading list he posted for attendees.
+- [2009-02-25] WhiteHat Security webinar: Affordable Website Security for the Growing Business (Webinar)
+  Source: https://www.darkreading.com/risk/whitehat-webinar-affordable-website-security-for-the-growing-business
+  Summary: WhiteHat Security webinar on affordable website security for growing businesses.
+- [2009-02] Black Hat DC 2009: Get Rich or Die Trying: Making Money on the Web the Black Hat Way (with Jeremiah Grossman) (Briefing)
+  Source: https://blackhat.com/html/bh-dc-09/bh-dc-09-speakers.html
+  Summary: Black Hat DC 2009 briefing with Jeremiah Grossman on making money on the web through business-logic abuse.
+- [2008 (like] CSI 2008 (Computer Security Institute annual conference): Title unknown (web application security, possibly PCI) (Conference talk)
+  Source: https://www.darkreading.com/risk/whitehat-webinar-affordable-website-security-for-the-growing-business
+  Summary: Trey Ford spoke at the Computer Security Institute's 2008 conference while at WhiteHat Security, most likely on web application security and PCI compliance.
+- [2008-09-24] OWASP NYC AppSec 2008: Get Rich or Die Trying: Making Money on the Web, the Black Hat Way (with Tom Brennan, Jeremiah Grossman) (Conference talk)
+  Video: https://www.youtube.com/watch?v=ickrJcB6mxM
+  Source: https://wiki.owasp.org/index.php/OWASP_NYC_AppSec_2008_Conference
+  Summary: OWASP NYC AppSec 2008 talk with Tom Brennan and Jeremiah Grossman on how attackers monetize website business-logic flaws.
+- [2008-08] Black Hat USA 2008, Las Vegas: Get Rich or Die Trying: Making Money on the Web, the Black Hat Way (with Jeremiah Grossman) (Briefing)
+  Video: https://www.youtube.com/watch?v=SIMF8bp5-qg
+  Source: https://blackhat.com/html/bh-usa-08/bh-usa-08-archive.html
+  Summary: Black Hat USA 2008 briefing with Jeremiah Grossman on business-logic attacks used to make money on the web.
+- [2008-07] OWASP Toronto chapter meeting: Business Logic Vulnerabilities (Chapter talk)
+  Source: https://treyford.wordpress.com/2008/07/17/good-times-in-toronto/
+  Summary: OWASP chapter talk on business logic vulnerabilities in web applications.
+- [2008-05-21] WhiteHat Security webinar: PCI Requirement 6.6 (Webinar)
+  Source: https://treyford.wordpress.com/2008/05/20/pci-66-webinar-tomorrow/
+  Summary: A WhiteHat Security webinar in which Trey Ford walked through PCI DSS Requirement 6.6 and the choice between code review and web application firewalls for card-handling websites.
+- [2008-05-01] WhiteHat Security customer luncheon, San Francisco: PCI 6.6 and WAF integration (with Jeremiah Grossman) (Customer event talk)
+  Source: https://treyford.wordpress.com/2008/05/14/instant_alibi/
+  Summary: At a WhiteHat Security luncheon in San Francisco, Trey Ford and Jeremiah Grossman spoke on PCI 6.6 compliance and integrating website vulnerability scanning with web application firewalls.
+- [2008-05] F5 partner event, Seattle: F5 + WhiteHat integration (with Jeremiah Grossman) (Partner event talk)
+  Source: https://treyford.wordpress.com/2008/05/12/quiet-week-well-sorta/
+  Summary: At an F5 partner event in Seattle, Trey Ford and Jeremiah Grossman presented the integration between WhiteHat's website scanning and F5's web application firewall.
+- [2008 (like] InfoSec World 2008 (ITW): Title unknown (web application security, possibly PCI) (Conference talk)
+  Source: https://www.darkreading.com/risk/whitehat-webinar-affordable-website-security-for-the-growing-business
+  Summary: Trey Ford spoke at InfoSec World 2008 while at WhiteHat Security, most likely on web application security and PCI compliance.
+- [2008–2009 ] Harvard University: Guest lecture on blind SQL injection and web application security (with Jeremiah Grossman) (Guest lecture)
+  Summary: Trey Ford and Jeremiah Grossman of WhiteHat Security gave a guest lecture at Harvard on blind SQL injection and other web application attacks.
+- [2024–20] University of Texas at Austin, School of Information, MS in Information Security and Privacy (MSISP): Guest lectures (topics unknown) (Guest lectures (recurring))
+  Source: https://www.linkedin.com/in/treyford/
+  Summary: Trey Ford has given recurring guest lectures in UT Austin's Master of Science in Information Security and Privacy program at the School of Information.
+- [Year unknown] Georgetown University, Washington DC: Guest lecture (topic unknown) (Guest lecture)
+  Summary: Trey Ford gave a guest lecture at Georgetown University in Washington, DC.
+- [2016-03] SXSW Interactive 2016, Austin (Passcode stage, Christian Science Monitor): Accident & Incident Data: CyberSecurity or Aviation? (Conference talk)
+  Video: https://www.youtube.com/watch?v=4XDJyvdcmaA
+  Source: https://www.csmonitor.com/World/Passcode/2016/0323/Lessons-on-digital-security-and-privacy-from-SXSW
+  Summary: Talk on the Christian Science Monitor's Passcode stage at SXSW 2016, arguing that cybersecurity needs aviation-style accident and incident data sharing (VERIS, an NTSB-like review board).
+- [2025-06] EXEC.SEC.CON 2025, Houston (CYBR.SEC.Media): AI Panel (moderated by John Marler; with Justin Hutchens, Clint Bodungen, Ron Chichester) (Panel)
+  Video: https://www.youtube.com/watch?v=-IQocN36yp0
+  Summary: Executive-track AI panel at EXEC.SEC.CON 2025 on how AI is changing attack and defense.
+- [2025-07-30] Dark Reading Confidential, Ep. 8: Funding the CVE Program of the Future (with Adam Shostack, Brian Martin) (Podcast)
+  Source: https://www.darkreading.com/cybersecurity-operations/funding-cve-program-future
+  Summary: Dark Reading Confidential panel on what a sustainable future for the CVE Program looks like after its federal funding scare.
+- [2015-10-08] SIRAcon 2015, Detroit (hosted by Quicken Loans, Madison Building): Maturing InfoSec: Lessons from Aviation on Information Sharing (Keynote)
+  Source: https://jwgoerlich.com/event/siracon-2015/
+
+## Press Coverage
+
+- [2026-12-11] CSO Online: The cyber disclosure dilemma: Enterprises want researchers, but laws may deter them (while at Bugcrowd)
+  Link: https://www.csoonline.com/article/4259764/the-cyber-disclosure-dilemma-enterprises-want-researchers-but-laws-may-deter-them.html
+- [2026-12-10] SC Media: Multiple states hit by AI-assisted attacks on unemployment insurance systems (while at Bugcrowd)
+  Link: https://www.scworld.com/news/multiple-states-hit-by-ai-assisted-attacks-on-unemployment-insurance-systems
+- [2026-12-03] Hackread: Microsoft Links Linux Attack at Internet Provider to CyberStrikeAI (while at Bugcrowd)
+  Link: https://hackread.com/microsoft-linux-attack-internet-provider-cyberstrikeai/
+- [2026-12-02] Dark Reading: Fast but Noisy CyberStrikeAI-Assisted Attack Hits ISP (while at Bugcrowd)
+  Link: https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp
+- [2026-11-24] DevOps.com: AI-Assisted Research Accelerating Security Flaw Discovery, Software Updates (while at Bugcrowd)
+  Link: https://devops.com/ai-assisted-research-accelerating-security-flaw-discovery-software-updates
+- [2026-11-11] TechTarget: Has Microsoft's monthly Patch Tuesday outgrown its usefulness? (while at Bugcrowd)
+  Link: https://www.techtarget.com/news/has-microsofts-monthly-patch-tuesday-outgrown-its-usefulness/874400/
+- [2026-11-09] Dice: What Did the 'Black October' Vulnerabilities Show Cyber About AI? (while at Bugcrowd)
+  Link: https://www.dice.com/career-advice/what-did-the-black-october-vulnerabilities-show-cyber-about-ai
+- [2026-11-05] Security Boulevard: Ford 'Privacy Promise' Pledges to Protect Customer Vehicle Data and How It's Shared (while at Bugcrowd)
+  Link: https://securityboulevard.com/2026/11/ford-privacy-promise-pledges-to-protect-customer-vehicle-data-and-how-its-shared/
+- [2026-09-04] TechTarget: Slopsquatting explained: When AI code turns malicious (while at Bugcrowd)
+  Link: https://www.techtarget.com/it-strategy/feature/Slopsquatting-explained-When-AI-code-turns-malicious
+- [2026-08-19] Manufacturing.net: AI Attack Targets Government Offices (while at Bugcrowd)
+  Link: https://www.manufacturing.net/cybersecurity/article/22972692/ai-attack-targets-government-offices
+- [2026-08-14] SecureWorld: Inside the First Confirmed Fully Autonomous AI Cyberattack on a Government (while at Bugcrowd)
+  Link: https://www.secureworld.io/industry-news/first-fully-autonomous-ai-cyber-attack-government
+- [2026-08-13] SC Media: Taiwan confirms AI-assisted cyberattack on government systems (while at Bugcrowd)
+  Link: https://scworld.com/news/taiwan-confirms-ai-assisted-cyberattack-on-government-systems
+- [2026-08-05] Forbes: Microsoft Says Defender Can Stop Ransomware In 128 Seconds—Here's How (while at Bugcrowd)
+  Link: https://www.forbes.com/sites/daveywinder/2026/08/05/microsoft-defender-stops-ransomware-128-seconds/
+- [2026-08-03] Security Boulevard: Google's Cyber Threat Actor Naming System Ditches Jargon, Makes Intelligence More Actionable (while at Bugcrowd)
+  Link: https://securityboulevard.com/2026/08/googles-cyber-threat-actor-naming-system-ditches-jargon-makes-intelligence-more-actionable/
+- [2026-07-30] SC Media: Critical Azure Cosmos DB flaw risked cross-tenant compromise (while at Bugcrowd)
+  Link: https://scworld.com/news/microsoft-patches-azure-cosmos-db-stopping-widespread-cross-service-attack
+- [2026-07-21] SecureWorld: The Evolution of Ransomware in 2026: Key Takeaways from Global Report (while at Bugcrowd)
+  Link: https://www.secureworld.io/industry-news/evolution-ransomware-2026
+- [2026-07-21] Security Magazine: 79% of Ransomware Attacks Start with Compromised Identities (while at Bugcrowd)
+  Link: https://www.securitymagazine.com/articles/102440-79-of-ransomware-attacks-start-with-compromised-identities
+- [2026-07-01] Dice: From Perk to Prerequisite: Cybersecurity Training Is Now an Operational Requirement (while at Bugcrowd)
+  Link: https://www.dice.com/career-advice/ai-drives-need-for-training-for-cybersecurity-professionals
+- [2026-06-29] Dark Reading: Vulnerabilities Expose Private Data in Indian Government Systems (while at Bugcrowd)
+  Link: https://www.darkreading.com/vulnerabilities-threats/vulnerabilities-private-data-indian-government-systems
+- [2026-06-12] BankInfoSecurity (ISMG): AI Reshapes Bug Bounties but Humans Still Matter (while at Bugcrowd)
+  Link: https://www.bankinfosecurity.com/ai-reshapes-bug-bounties-but-humans-still-matter-a-31855
+- [2026-06-10] Dice: Vibe Coding Puts Cybersecurity Pros' Skills to the Test (while at Bugcrowd)
+  Link: https://www.dice.com/career-advice/vibe-coding-puts-cybersecurity-pros-skills-to-the-test
+- [2026-05-21] SecureWorld: Verizon DBIR 2026: Attackers Moving Faster than Remediation Efforts (while at Bugcrowd)
+  Link: https://www.secureworld.io/industry-news/verizon-dbir-attackers-moving-faster-than-remediation
+- [2026-05-21] Information Security Buzz: Verizon DBIR 2026: What The Experts Are Saying (while at Bugcrowd)
+  Link: https://informationsecuritybuzz.com/verizon-dbir-26-the-experts-are-saying/
+- [2026-05-21] Security Magazine: Strategies, Expert Insights from the 2026 Verizon DBIR (while at Bugcrowd)
+  Link: https://www.securitymagazine.com/articles/102313-strategies-expert-insights-from-the-2026-verizon-dbir
+- [2026-05-20] Hackread: Verizon DBIR: AI Helped Hackers Exploit Vulnerabilities in 31% of Recent Breaches (while at Bugcrowd)
+  Link: https://hackread.com/verizon-dbir-ai-hackers-exploit-vulnerabilities-breaches/
+- [2026-05-12] Dark Reading: 20 Leaders Who Built the CISO Era: 2 Decades of Change (while at Bugcrowd)
+  Link: https://www.darkreading.com/cybersecurity-operations/20-leaders-ciso-era-2-decades-change
+- [2026-05-11] Dice: Cybersecurity Careers: Advice for Grads Navigating an AI-Driven Job Market (while at Bugcrowd)
+  Link: https://www.dice.com/career-advice/cybersecurity-careers-advice-for-grads-navigating-an-ai-driven-job-market
+- [2026-05-11] SC Media: Vibe coding has cybersecurity asking what AI can — and can't — replace (while at Bugcrowd)
+  Link: https://www.scworld.com/feature/vibe-coding-has-cybersecurity-asking-what-ai-can-and-cant-replace
+- [2026-05-07] Infosecurity Magazine: Cline Kanban Flaw Lets Websites Hijack AI Coding Agents (while at Bugcrowd)
+  Link: https://www.infosecurity-magazine.com/news/cline-kanban-websocket-hijack-ai/
+- [2026-05-06] Security Magazine: Security Experts Discuss Proposed Government Patching Deadlines (while at Bugcrowd)
+  Link: https://www.securitymagazine.com/articles/102292-security-experts-discuss-proposed-government-patching-deadlines
+- [2026-05-04] Information Security Buzz: DVRs Now Turning Into DDoS Attack Infrastructures (while at Bugcrowd)
+  Link: https://securitybuzz.com/cybersecurity-news/dvrs-now-turning-into-ddos-attack-infrastructures/
+- [2026-05-01] CyberTech Insights: GitHub Actions Flaw Triggers CI/CD Supply Chain Attack (while at Bugcrowd)
+  Link: https://cybertechnologyinsights.com/vulnerabilities-threats/github-actions-cicd-supply-chain-attack-explained/
+- [2026-04-21] SecureWorld: 2026 Microsoft Vulnerabilities Report: Why Less Actually Means More Risk (while at Bugcrowd)
+  Link: https://www.secureworld.io/industry-news/microsoft-vulnerabilities-report-2026
+- [2026-04-20] Infosecurity Magazine: Attackers Exploit DVR Command Injection Flaw to Deploy Mirai-Based Botnet (while at Bugcrowd)
+  Link: https://www.infosecurity-magazine.com/news/mirai-variant-dvr-flaw-iot-botnet/
+- [2026-04-17] CRN: Anthropic-OpenAI Race Obscures The Real Cybersecurity Breakdown: Analysis (while at Bugcrowd)
+  Link: https://www.crn.com/news/security/2026/anthropic-openai-race-obscures-the-real-cybersecurity-breakdown-analysis
+- [2026-04-16] SecureWorld: OpenAI Launches GPT-5.4-Cyber, Expands Trusted Access Program as AI Defense Race Heats Up (while at Bugcrowd)
+  Link: https://www.secureworld.io/industry-news/openai-launches-gpt-5.4-cyber-expands-trusted-access-program-as-ai-defense-race-heats-up
+- [2026-04-16] Security Magazine: What Are Security Experts Saying About OpenAI's GPT-5.4-Cyber? (while at Bugcrowd)
+  Link: https://www.securitymagazine.com/articles/102235-what-are-security-experts-saying-about-openais-gpt-54-cyber
+- [2026-04-15] The Record (Recorded Future News): NIST to limit work on CVE entries as submissions surge (while at Bugcrowd)
+  Link: https://therecord.media/nist-to-limit-work-on-cve-entries-surge
+- [2026-04-08] Dark Reading: AI-Led Remediation Crisis Prompts HackerOne to Pause Bug Bounties (while at Bugcrowd)
+  Link: https://www.darkreading.com/application-security/ai-led-remediation-crisis-prompts-hackerone-pause-bug-bounties
+- [2026-02-17] Dark Reading: Singapore & Its 4 Major Telcos Fend Off Chinese Hackers (while at Bugcrowd)
+  Link: https://www.darkreading.com/cyberattacks-data-breaches/singapore-major-telcos-fend-chinese-hackers
+- [2026-02-12] SecureWorld: FIRST Forecast: CVEs Expected to Surpass 50,000 in 2026 for First Time (while at Bugcrowd)
+  Link: https://www.secureworld.io/industry-news/first-forecast-cves-surpass-50k
+- [2026-01-29] Information Security Buzz: Critical Veeam Remote Code Execution Attack Highlights Risk of Trusted Backup Access (while at Bugcrowd)
+  Link: https://securitybuzz.com/cybersecurity-news/critical-veeam-remote-code-execution-attack-highlights-risk-of-trusted-backup-access/
+- [2026-01-28] CRN: How Autonomous AI Cyberattacks Will Transform Security: Experts (while at Bugcrowd)
+  Link: https://www.crn.com/news/security/2026/how-autonomous-ai-cyberattacks-will-transform-security-experts
+- [2026-01-19] SecurityWeek: Cyber Insights 2026: Information Sharing (while at Bugcrowd)
+  Link: https://www.securityweek.com/cyber-insights-2026-information-sharing/
+- [2025/2026 ] Infosecurity Magazine: Cursor Autorun Flaw Lets Repositories Execute Code Without Consent (while at Bugcrowd)
+  Link: https://www.infosecurity-magazine.com/news/cursor-autorun-flaw-repos-execute/
+- [2025-12-22] Information Security Buzz: AI Is Moving Into Operational Technology, But Critical Infrastructure Isn't Ready (while at Bugcrowd)
+  Link: https://securitybuzz.com/cybersecurity-news/ai-is-moving-into-operational-technology-but-critical-infrastructure-isnt-ready/
+- [2025-12-16] SecurityWeek: CISO Communities – Cybersecurity's Secret Weapon (while at Bugcrowd)
+  Link: https://www.securityweek.com/ciso-communities-cybersecuritys-secret-weapon/
+- [2025-12-11] Information Security Buzz: The Codex Trap: Silent Config File Hijacks Dev Workflows (while at Bugcrowd)
+  Link: https://securitybuzz.com/cybersecurity-news/the-codex-trap-silent-config-file-hijacks-dev-workflows/
+- [2025-12-03] Hackread: 7 Year Long ShadyPanda Attack Spied on 4.3M Chrome and Edge Users (while at Bugcrowd)
+  Link: https://hackread.com/shadypanda-attack-spied-chrome-edge-users/
+- [2025-11-21] Security Magazine: Logitech Confirms Data Breach, Security Leaders Respond (while at Bugcrowd)
+  Link: https://www.securitymagazine.com/articles/102016-logitech-confirms-data-breach-security-leaders-respond
+- [2025-11-21] CSO Online: Ransomware gangs seize a new hostage: your AWS S3 buckets (while at Bugcrowd)
+  Link: https://www.csoonline.com/article/4094475/ransomware-gangs-find-a-new-hostage-your-aws-s3-buckets.html
+- [2025-11-19] SecureWorld: Logitech Confirms Cl0p Extortion Attack Linked to Third-Party Zero-Day (while at Bugcrowd)
+  Link: https://www.secureworld.io/industry-news/logitech-confirms-cl0p-extortion-attack
+- [2025-10-29] Infosecurity Magazine: PHP Servers and IoT Devices Face Growing Cyber-Attack Risks (while at Bugcrowd)
+  Link: https://www.infosecurity-magazine.com/news/php-servers-and-iot-devices-cyber/
+- [2025-10-01] The Register: 'Delightful' root-access bug in Red Hat OpenShift AI allows full cluster takeover (while at Bugcrowd)
+  Link: https://www.theregister.com/special-features/2025/10/01/delightful-red-hat-openshift-ai-bug-allows-full-takeover/660674
+- [2025-09-30] Dark Reading: China Requires 1-Hour Cybersecurity-Incident Reports (while at Bugcrowd)
+  Link: https://www.darkreading.com/cybersecurity-operations/china-one-hour-reporting-rule-major-cyber-incidents
+- [2025-09-15] SecurityWeek: Zero Trust Is 15 Years Old — Why Full Adoption Is Worth the Struggle (while at Bugcrowd)
+  Link: https://www.securityweek.com/zero-trust-is-15-years-old-why-full-adoption-is-worth-the-struggle/
+- [2025-09-11] BankInfoSecurity (ISMG): CISA Unveiled a New Vision for the CVE Program. Can It Work? (while at Bugcrowd)
+  Link: https://www.bankinfosecurity.com/cisa-unveiled-new-vision-for-cve-program-work-a-29424
+- [2025-08-28] Forbes: Google Just Gave Android Users A Reason To Buy An iPhone (while at Bugcrowd)
+  Link: https://www.forbes.com/sites/zakdoffman/2025/08/28/googles-sudden-android-lockdown-i-may-as-well-buy-an-iphone/
+- [2025-08-25] Dark Reading: Hackers Lay in Wait, Then Knocked Out Iran Ship Comms (while at Bugcrowd)
+  Link: https://www.darkreading.com/cyber-risk/hackers-knocked-out-iran-ship-comms
+- [2025-08-14] SecureWorld: Aviation Cybersecurity Takes Flight: Key Market Insights (while at Bugcrowd)
+  Link: https://www.secureworld.io/industry-news/aviation-cybersecurity-market-insights
+- [2025-08-14] Dark Reading: CISA Warns N-able Bugs Under Attack, Patch Now (while at Bugcrowd)
+  Link: https://www.darkreading.com/vulnerabilities-threats/n-able-bugs-under-attack
+- [2025-08-12] CSO Online: GPT-5 jailbroken hours after launch using 'Echo Chamber' and Storytelling exploit (while at Bugcrowd)
+  Link: https://www.csoonline.com/article/4038216/gpt-5-jailbroken-hours-after-launch-using-echo-chamber-and-storytelling-exploit.html
+- [2025-08-11] Cybersecurity Dive: Cyber experts ponder a non-government future for the CVE program (while at Bugcrowd)
+  Link: https://www.cybersecuritydive.com/news/cve-program-future-cisa-def-con/757304/
+- [2025-07-29] LinuxInsider: The Year of the Linux Desktop? This Time, the Data Says Yes (while at Bugcrowd)
+  Link: https://www.linuxinsider.com/story/the-year-of-the-linux-desktop-this-time-the-data-says-yes-177571.html
+- [2025-07-25] CRN: SharePoint Attacks Should Lead Companies To 'Rethink' Risk Of On-Prem Vs. Cloud: Expert (while at Bugcrowd)
+  Link: https://www.crn.com/news/security/2025/sharepoint-attacks-should-lead-companies-to-rethink-risk-of-on-prem-vs-cloud-expert
+- [2025-07-24] SecureWorld: AI Is Outpacing Cybersecurity, Benchmark Report Shows (while at Bugcrowd)
+  Link: https://www.secureworld.io/industry-news/ai-outpacing-cybersecurity
+- [2025-07-23] SecureWorld: Microsoft Links China to Massive SharePoint Zero-Day Attacks (while at Bugcrowd)
+  Link: https://www.secureworld.io/industry-news/microsoft-google-china-sharepoint-attacks
+- [2025-07-21] CRN: 'Patching Is Not Enough' With Microsoft SharePoint Server Attacks: Experts (while at Bugcrowd)
+  Link: https://www.crn.com/news/security/2025/patching-is-not-enough-with-microsoft-sharepoint-server-attacks-experts
+- [2025-07-17] Infosecurity Magazine: AI Cloaking Tools Enable Harder-to-Detect Cyber-Attacks (while at Bugcrowd)
+  Link: https://www.infosecurity-magazine.com/news/ai-cloaking-tools-enable-complex/
+- [2025-07-08] CSO Online: How a 12-year-old bug in Sudo is still haunting Linux users (while at Bugcrowd)
+  Link: https://www.csoonline.com/article/4018715/how-a-12-year-old-bug-in-sudo-is-haunting-linux-users.html
+- [2025-07-08] Dark Reading: South Korea Imposes Penalties on SK Telecom for Breach (while at Bugcrowd)
+  Link: https://www.darkreading.com/cyberattacks-data-breaches/south-korea-imposes-penalties-sk-telecom-breach
+- [2025-06-27] CyberScoop: Microsoft security updates address CrowdStrike crash, kill 'Blue Screen of Death' (while at Bugcrowd)
+  Link: https://cyberscoop.com/microsoft-security-updates-kernel-restrictions-downtime/
+- [2025-06-22] Wall Street Journal: 'We're Not Naming Care Bears.' Hacker Code Names Are Getting Too Cute (while at Bugcrowd)
+  Link: https://www.wsj.com/tech/cyber-security-hacker-names-d15ebde7
+- [2025-06-13] Enterprise Security Tech: Fog Ransomware Hack Shows the Dark Side of "Legit" Tools (while at Bugcrowd)
+  Link: https://www.enterprisesecuritytech.com/post/fog-ransomware-hack-shows-the-dark-side-of-legit-tools-and-just-how-far-ransomware-has-evolved
+- [2025-06-13] Forbes: Google Chrome Warning—Stop Using These Extensions (while at Bugcrowd)
+  Link: https://www.forbes.com/sites/zakdoffman/2025/06/13/google-chrome-warning-issued-for-all-windows-pc-owners/
+- [2025-06-10] Security Magazine: 6 Google Chrome Extensions Expose User Information (while at Bugcrowd)
+  Link: https://www.securitymagazine.com/articles/101684-6-google-chrome-extensions-expose-user-information
+- [2025-06-06] ZDNET: Millions of AT&T customer records repackaged for sale on the dark web (while at Bugcrowd)
+  Link: https://www.zdnet.com/article/86-million-a-t-customer-records-reportedly-up-for-sale-on-the-dark-web/
+- [2025-06-05] Security Magazine: 2 Certificate Authorities Now Distrusted by Google — Due to Compliance Issues (while at Bugcrowd)
+  Link: https://www.securitymagazine.com/articles/101672-2-certificate-authorities-now-distrusted-by-google-due-to-compliance-issues
+- [2025-06-05] BankInfoSecurity (ISMG): AT&T Hit by Massive Reported Identity Data Leak - Again (while at Bugcrowd)
+  Link: https://www.bankinfosecurity.com/att-hit-by-massive-reported-identity-data-leak-again-a-28595
+- [2025-06-04] Information Security Buzz: Google Drops Trust in Chunghwa Telecom and NetLock Root Certificates Over Compliance Failures (while at Bugcrowd)
+  Link: https://informationsecuritybuzz.com/google-drops-trust-chunghwa-netlock-root-certificates/
+- [2025-06] SC Media: Trend Micro patches four 9.8 bugs in encryption PolicyServer products (while at Bugcrowd)
+  Link: https://www.scworld.com/news/trend-micro-patches-four-98-bugs-in-encryption-policyserver-products
+- [2025-05-22] Information Security Buzz: Ransomware Attack Disrupts Kettering Health, Cancels Procedures Across 14 Medical Centers (while at Bugcrowd)
+  Link: https://informationsecuritybuzz.com/ransomware-attack-disrupts-kettering-health/
+- [2025-05-09] Intelligent CIO: Expert insight: Trey Ford, CISO Americas, and Alistair Greaves, Director of Red Team Operations, Bugcrowd (while at Bugcrowd)
+  Link: https://www.intelligentcio.com/north-america/2025/05/09/expert-insight-trey-ford-ciso-americas-alistair-greaves-director-of-red-team-operations-bugcrowd/
+- [2025-05-08] Security Magazine: CISA Warns of Cyberattacks Against Critical Oil and Gas Infrastructure (while at Bugcrowd)
+  Link: https://www.securitymagazine.com/articles/101607-cisa-warns-of-cyberattacks-against-critical-oil-and-gas-infrastructure
+- [2025-05] SC Media: Small businesses falling behind in AI-powered cyber defenses (while at Bugcrowd)
+  Link: https://www.scworld.com/news/small-businesses-falling-behind-in-ai-powered-cyber-defenses
+- [2025-04-28] MSSP Alert: Bugcrowd Unveils Crowdsourced Red Team-as-a-Service Offering at RSA (while at Bugcrowd)
+  Link: https://www.msspalert.com/news/bugcrowd-unveils-crowdsourced-red-team-as-a-service-offering-at-rsa
+- [2025-04-25] Security Magazine: Verizon 2025 Data Breach Investigations Report shows rise in cyberattacks (while at Bugcrowd)
+  Link: https://www.securitymagazine.com/articles/101569-verizon-2025-data-breach-investigations-report-shows-rise-in-cyberattacks
+- [2025-04-22] Hackread: Russian Host Proton66 Tied to SuperBlack and WeaXor Ransomware (while at Bugcrowd)
+  Link: https://hackread.com/russian-host-proton66-superblack-weaxor-ransomware/
+- [2025-04-21] SC Media: Bulletproof hosting provider Proton66 steps-up malware campaigns (while at Bugcrowd)
+  Link: https://www.scworld.com/news/bulletproof-hosting-provider-proton66-steps-up-malware-campaigns
+- [2025-04] SC Media: Two senior officials resign from federal cybersecurity office, CISA (while at Bugcrowd)
+  Link: https://www.scworld.com/news/two-senior-officials-resign-from-federal-cybersecurity-office-cisa
+- [2025-04] SC Media: China's allegation that NSA hacked Asian Winter Games draws suspicion (while at Bugcrowd)
+  Link: https://www.scworld.com/news/chinas-allegation-that-nsa-hacked-asian-winter-games-draws-suspicion
+- [2025-03-20] Forbes (CIO): JD Vance Says It's Time For Government And Tech Interests To Align (while at Bugcrowd)
+  Link: https://www.forbes.com/sites/cio/2025/03/20/jd-vance-says-its-time-for-government-and-tech-interests-to-align/
+- [2025-03-17] Security Magazine: DeepSeek can develop malware, cyber experts are sharing the risks (while at Bugcrowd)
+  Link: https://www.securitymagazine.com/articles/101470-deepseek-can-develop-malware-cyber-experts-are-sharing-the-risks
+- [2025-03-13] SecureWorld: DeepSeek and AI-Generated Malware Pose New Danger for Cybersecurity (while at Bugcrowd)
+  Link: https://www.secureworld.io/industry-news/deepseek-ai-generated-malware
+- [2025-03-13] Information Security Buzz: New Bill Aims To Strengthen Cybersecurity For Federal Contractors (while at Bugcrowd)
+  Link: https://informationsecuritybuzz.com/new-bill-aims-to-strengthen-cybersecurity-for-federal-contractors/
+- [2025-03-11] Security Magazine: Cyber leaders weigh in on proposed vulnerability disclosure policy (while at Bugcrowd)
+  Link: https://www.securitymagazine.com/articles/101451-cyber-leaders-weigh-in-on-proposed-vulnerability-disclosure-policy
+- [2025-03-06] SecureWorld: Federal Contractor Cybersecurity Vulnerability Reduction Act Passes in U.S. House (while at Bugcrowd)
+  Link: https://www.secureworld.io/industry-news/federal-contractor-cybersecurity-vulnerability-reduction-act-2025
+- [2025-03-04] SecureWorld: U.S. Cyber Command Stand Down Order Sparks Security Concerns (while at Bugcrowd)
+  Link: https://www.secureworld.io/industry-news/cyber-command-stand-down-concerns
+- [2025-03-04] Dice: CTEM: How It's Changing Cybersecurity and Tech Pros' Jobs (while at Bugcrowd)
+  Link: https://www.dice.com/career-advice/ctem-how-its-changing-cybersecurity-and-tech-pros-jobs
+- [2025-03] CPO Magazine: New Vulnerability Disclosure Program for Federal Contractors Passes House (while at Bugcrowd)
+  Link: https://www.cpomagazine.com/cyber-security/new-vulnerability-disclosure-program-for-federal-contractors-passes-house/
+- [2025-03] SC Media: Should contractors disclose vulnerabilities to get government work? (while at Bugcrowd)
+  Link: https://www.scworld.com/news/should-contractors-disclose-vulnerabilities-to-get-government-work
+- [2025-02-25] Security Magazine: Open source software vulnerabilities found in 86% of codebases (while at Bugcrowd)
+  Link: https://www.securitymagazine.com/articles/101420-open-source-software-vulnerabilities-found-in-86-of-codebases
+- [2025-02-17] CSO Online: How to evaluate and mitigate risks to the global supply chain (while at Bugcrowd)
+  Link: https://www.csoonline.com/article/3819136/how-to-evaluate-and-mitigate-risks-to-the-global-supply-chain.html
+- [2025-02-13] Security Magazine: Report shows DDoS attacks increased 56% year-over-year (while at Bugcrowd)
+  Link: https://www.securitymagazine.com/articles/101380-report-shows-ddos-attacks-increased-56-year-over-year
+- [2025-02-06] Security Boulevard: Security Consolidation Improves Efficiency, Threat Mitigation (while at Bugcrowd)
+  Link: https://securityboulevard.com/2025/02/security-consolidation-improves-efficiency-threat-mitigation/
+- [2025-02-05] Dice: DeepSeek and Cybersecurity: What Tech Pros Should Know (while at Bugcrowd)
+  Link: https://www.dice.com/career-advice/deepseek-and-cybersecurity-what-tech-pros-should-know
+- [2025-02] Dark Reading: Reporting a Breach or Vuln? Be Sure Your Lawyer's on Call (while at Bugcrowd)
+  Link: https://www.darkreading.com/cyber-risk/security-researchers-whistleblowers-face-crackdowns-globally
+- [2025-01-28] Security Boulevard: Ransomware Threats, Led by FunkSec, Rise to New Heights (while at Bugcrowd)
+  Link: https://securityboulevard.com/2025/01/ransomware-threats-led-by-funksec-rise-to-new-heights
+- [2025-01-09] Dice: As Cybersecurity Matures, Leaders Need Additional Training Opportunities (while at Bugcrowd)
+  Link: https://www.dice.com/career-advice/as-cybersecurity-matures-leaders-need-additional-training-opportunities
+- [2025-01-07] SC Media: Moxa patches two flaws in its OT devices, one a critical RCE (while at Bugcrowd)
+  Link: https://www.scworld.com/news/moxa-patches-two-flaws-in-its-ot-devices-one-a-critical-rce
+- [2025-01-03] InformationWeek: New Cybersecurity Rules Coming for Health Care (while at Bugcrowd)
+  Link: https://www.informationweek.com/cyber-resilience/new-cybersecurity-rules-coming-for-health-care
+- [2025-01] SC Media: QNAP patches six Rsync bugs that could lead to RCEs on NAS devices (while at Bugcrowd)
+  Link: https://www.scworld.com/news/qnap-patches-six-rsync-bugs-that-could-lead-to-rces-on-nas-devices
+- [2025-01] SC Media: 4.2 million internet hosts hijacked via bugs in tunneling protocols (while at Bugcrowd)
+  Link: https://www.scworld.com/news/4-2-million-internet-hosts-hijacked-via-bugs-in-tunneling-protocols
+- [2024-12-12] SC Media: Krispy Kreme hit with a bellyache of a data breach (while at Bugcrowd)
+  Link: https://www.scworld.com/news/krispy-kreme-hit-with-a-bellyache-of-a-data-breach
+- [2024-12] Dark Reading: CISA Issues Guidance to Telecom Sector on Salt Typhoon Threat (while at Bugcrowd)
+  Link: https://www.darkreading.com/cyberattacks-data-breaches/cisa-issue-guidance-telecoms-salt-typhoon-threat
+- [2024-11-25] Security Magazine: Finastra investigates data breach, security leaders discuss (while at Bugcrowd)
+  Link: https://www.securitymagazine.com/articles/101205-finastra-investigates-data-breach-security-leaders-discuss
+- [2024-11-22] Dark Reading: China's Cyber Offensives Helped by Private Firms, Academia (while at Bugcrowd)
+  Link: https://www.darkreading.com/cyber-risk/private-firms-academia-china-cyber-offense-strategy
+- [2024-11-06] ExecutiveBiz: Bugcrowd names Trey Ford CISO Americas (while at Bugcrowd)
+  Link: https://executivebiz.com/2024/11/bugcrowd-trey-ford-ciso-americas/
+- [2024-11-05] Dark Reading: Bugcrowd Names Trey Ford as CISO (while at Bugcrowd)
+  Link: https://www.darkreading.com/vulnerabilities-threats/bugcrowd-names-trey-ford-as-ciso
+- [2024-11] SecurityBrief UK: Bugcrowd appoints Trey Ford, reveals new services (while at Bugcrowd)
+  Link: https://securitybrief.co.uk/story/bugcrowd-appoints-trey-ford-reveals-new-services
+- [2024-11] TechNewsWorld: Outdated Risk Management Frameworks Face Growing Criticism (while at Bugcrowd)
+  Link: https://www.technewsworld.com/story/outdated-risk-management-frameworks-face-growing-criticism-179469.html
+- [2024-04-02] BusinessWire: Deepwatch expands executive team with addition of CISO (while at Deepwatch)
+  Link: https://www.businesswire.com/news/home/20240402771678/en
+- [2023-11-28] Dark Reading: Mobb Wins Black Hat Startup Spotlight Competition (while at Vista Equity Partners)
+  Link: https://www.darkreading.com/application-security/mobb-wins-black-hat-startup-spotlight-competition
+- [2021-04-29] Infosecurity Magazine: Gone Too Soon: Dan Kaminsky, Hacker Hero (while at Salesforce/Heroku)
+  Link: https://www.infosecurity-magazine.com/news-features/gone-too-soon-dan-kaminsky-hacker/
+- [2015-11-27] ZDNET: The Target breach, two years later (while at Rapid7)
+  Link: https://www.zdnet.com/article/the-target-breach-two-years-later/
+- [2015-10-05] Threatpost: Scottrade Breach Affects 4.6 Million Customers (while at Rapid7)
+  Link: https://threatpost.com/scottrade-breach-affects-4-6-million-customers/114914/
+- [2015-10-05] PCMag: YiSpecter Malware Targets Non-Jailbroken iOS Devices (while at Rapid7)
+  Link: https://www.pcmag.com/news/yispecter-malware-targets-non-jailbroken-ios-devices
+- [2015-10-02] USA Today: 4.6 mln Scottrade clients possibly exposed in hack (while at Rapid7)
+  Link: https://www.usatoday.com/story/tech/2015/10/02/scottrade-broker-hacker-breach-46-million/73233356/
+- [2015-07-15] ZDNET: Black Hat attendee report highlights the mess we're in (while at Black Hat)
+  Link: https://www.zdnet.com/article/black-hats-first-ever-attendee-research-report/
+- [2015-05-28] The Register: Indian music streaming service Gaana hacked, site yanked offline (while at Rapid7)
+  Link: https://www.theregister.com/on-prem/2015/05/28/indian-music-streaming-service-ganaa-hacked-site-yanked-offline/1489833
+- [2015-05-20] Threatpost: SQL Attack Results in Breach of Telstra-Owned Telecom Pacnet (while at Rapid7)
+  Link: https://threatpost.com/sql-attack-results-in-breach-of-telstra-owned-telecom-pacnet/112932/
+- [2015-03-05] SecurityWeek: Mandarin Oriental Hotels Hit in Credit Card Breach (while at Rapid7)
+  Link: https://www.securityweek.com/mandarin-oriental-hotels-hit-credit-card-breach/
+- [2015-03-05] Help Net Security: Mandarin Oriental suffers credit card breach (while at Rapid7)
+  Link: https://www.helpnetsecurity.com/2015/03/05/mandarin-oriental-suffers-credit-card-breach/
+- [2015-02-20] Threatpost: Trey Ford on Mapping the Internet with Project Sonar (video interview) (while at Rapid7)
+  Link: https://threatpost.com/trey-ford-on-mapping-the-internet-with-project-sonar/111176/
+- [2015-02-19] Dark Reading: Hackin' At The Car Wash, Yeah (while at Rapid7)
+  Link: https://www.darkreading.com/vulnerabilities-threats/hackin-at-the-car-wash-yeah
+- [2015-01-14] Infosecurity Magazine: Skeleton Key Malware Unlocks Active Directory Authentication (while at Rapid7)
+  Link: https://www.infosecurity-magazine.com/news/skeleton-key-malware-unlock-active/
+- [2015-01-12] New York Times: ISIS Is Cited in Hacking of Central Command's Twitter and YouTube Accounts (while at Rapid7)
+  Link: https://www.nytimes.com/2015/01/13/us/isis-is-cited-in-hacking-of-central-commands-twitter-feed.html
+- [2015] Infosecurity Magazine: Malaysia Airlines site back after hackers (while at Rapid7)
+  Link: https://www.infosecurity-magazine.com/news/malaysia-air-site-back-hackers/
+- [2014-12] SC Media: Researchers investigate, suggest fired employees assisted in Sony hack (while at Rapid7)
+  Link: https://www.scworld.com/news/researchers-investigate-suggest-fired-employees-assisted-in-sony-hack
+- [2014-09-25] Business Insider: What You Need To Know About 'Bash:' The Dangerous Bug That's Been Hidden In The Web For 20 Years (while at Rapid7)
+  Link: https://www.businessinsider.com/bash-shell-bug-explained-2014-9
+- [2014-09-02] USA Today: Apple: nude photos leak not linked to systems breach (while at Rapid7)
+  Link: https://www.usatoday.com/story/tech/2014/09/02/apple-denies-systems-breach-caused-nude-photos-leak/14982877/
+- [2014-09 (r] Dark Reading: JPMorgan Hack: 2FA MIA In Breached Server (while at Rapid7)
+  Link: https://www.darkreading.com/perimeter/jpmorgan-hack-2fa-mia-in-breached-server
+- [2014-08-19] Threatpost: APT Gang Branches Out to Medical Espionage in Community Health Breach (while at Rapid7)
+  Link: https://threatpost.com/apt-gang-branches-out-to-medical-espionage-in-community-health-breach/107828/
+- [2014-07-10] ZDNET: Nest, Tor and more: Hot talks, cool hacks at Black Hat USA 2014 (while at Black Hat)
+  Link: https://www.zdnet.com/article/nest-tor-and-more-hot-talks-cool-hacks-at-black-hat-usa-2014/
+- [2014-06-11] Business Insider: TweetDeck Was Hacked — And This Tweet Is Getting Retweeted Over And Over Again (while at Rapid7)
+  Link: https://www.businessinsider.com/tweetdeck-major-security-vulnerability-twitter-2014-6
+- [2014-05-22] Reuters (via CNBC, Claims Journal and others): Hackers raid eBay in historic breach, access 145M records (while at Rapid7)
+  Link: https://claimsjournal.com/news/national/2014/05/22/249342.htm
+- [2014-05-21] New York Times: EBay Urges New Passwords After Breach (while at Rapid7)
+  Link: https://www.nytimes.com/2014/05/22/technology/ebay-reports-attack-on-its-computer-network.html
+- [2014-05-21] Washington Post: eBay asks 145 million users to change passwords after data breach (while at Rapid7)
+- [2014-05-21] USA Today: EBay urging users to change passwords after breach (while at Rapid7)
+- [2014-05] Infosecurity Magazine: Interview: Trey Ford, Global Security Strategist, Rapid7 (while at Rapid7)
+  Link: https://www.infosecurity-magazine.com/news/interview-trey-ford-global-security-strategist/
+- [2014-02-14] The Guardian: Thousands of Tesco.com customer accounts suspended after hacker attack (while at Rapid7)
+  Link: https://www.theguardian.com/technology/2014/feb/14/tesco-customer-accounts-suspended-hacker-attack
+- [2014-01-03] VICE (Motherboard): Barnaby Jack, Hacker of ATMs and Pacemakers, Died From an Overdose (while at Black Hat)
+  Link: https://www.vice.com/en/article/barnaby-jack-hacker-autopsy/
+- [2014] SC Media: Company news: New additions at Rapid7 and Vaultive (while at Rapid7)
+  Link: https://www.scworld.com/news/company-news-new-additions-at-rapid7-and-vaultive
+- [2013/20] CSO Online: Ten tweets with Black Hat's Trey Ford (while at Black Hat)
+  Link: https://www.csoonline.com/article/2136543/ten-tweets-with-black-hat-s-trey-ford.html
+- [2013-07-31] Las Vegas Sun: NSA chief heckled at Black Hat (while at Black Hat)
+- [2013-07-28] VICE (Motherboard): Barnaby Jack, the Hacker Who Cracked Pacemakers, Dies (while at Black Hat)
+  Link: https://www.vice.com/en/article/barnaby-jack-the-hacker-who-cracked-pacemakers-dies/
+- [2013-07-26] PCMag: Famed Hacker Barnaby Jack Dies Ahead of Black Hat Talk (while at Black Hat)
+  Link: https://www.pcmag.com/news/famed-hacker-barnaby-jack-dies-ahead-of-black-hat-talk
+- [2013-07-26] Bloomberg: Barnaby Jack, Computer Hacker, Dead at 36 (while at Black Hat)
+  Link: https://www.bloomberg.com/news/articles/2013-07-26/barnaby-jack-computer-hacker-dead-at-36
+- [2013-07-17] VICE (Motherboard): Without Def Con, the Feds Have a Hacker Recruitment Problem (while at Black Hat)
+  Link: https://www.vice.com/en/article/without-def-con-the-feds-have-a-hacker-recruitment-problem/
+- [2013-07-11] The Guardian: NSA director Keith Alexander to speak at hacker conference in Las Vegas (while at Black Hat)
+  Link: https://www.theguardian.com/world/2013/jul/11/nsa-director-black-hat-hackers-defcon
+- [2012-12-13] NBC News: Who's watching whom? Camera-equipped TV can be hacked, says researcher (while at Black Hat)
+  Link: https://www.nbcnews.com/technolog/whos-watching-whom-camera-equipped-tv-can-be-hacked-says-1C7596675
+- [2012-07-26] BBC News: Black Hat: Iris scanners 'can be tricked' by hackers (while at Black Hat)
+  Link: https://www.bbc.com/news/technology-18997580
+- [2026-08-18] CPO Magazine: Autonomous AI Cyber Attack on Taiwan Linked to Suspected Chinese Hackers (while at Bugcrowd)
+  Link: https://www.cpomagazine.com/cyber-security/autonomous-ai-cyber-attack-on-taiwan-linked-to-suspected-chinese-hackers/
+- [2026-08-15] Security Boulevard: The Agentic AI threat cluster: Seven incidents, three actors, and what they mean for your exposure (while at Bugcrowd)
+  Link: https://securityboulevard.com/2026/08/the-agentic-ai-threat-cluster-seven-incidents-three-actors-and-what-they-mean-for-your-exposure/
+- [2026-08-14] Dark Reading: Amid AI-Driven Bug-Hunt Tsunami, NIST Looks to … AI (while at Bugcrowd)
+  Link: https://www.darkreading.com/vulnerabilities-threats/ai-driven-bug-tsunami-nist-looks-to-ai
+- [2026-07-15] Infosecurity Magazine: Microsoft Patches 570 CVEs in Record Patch Tuesday (while at Bugcrowd)
+  Link: https://www.infosecurity-magazine.com/news/microsoft-570-cves-patch-tuesday/
+- [2026-07-01] Cybercrime Magazine: Black Hat USA 2026 For CISOs And Security Leaders (while at Bugcrowd)
+  Link: https://cybersecurityventures.com/black-hat-usa-2026-for-cisos-and-security-leaders/
+- [2026-06-25] Security Boulevard: Cybersecurity Gets Real at FBI Kinetic Cyber Range (while at Bugcrowd)
+  Link: https://securityboulevard.com/2026/06/cybersecurity-gets-real-at-fbi-kinetic-cyber-range/
+- [2026-05-14] CSO Online: PraisonAI vulnerability gets scanned within 4 hours of disclosure (while at Bugcrowd)
+  Link: https://www.csoonline.com/article/4171215/praisonai-vulnerability-gets-scanned-within-4-hours-of-disclosure.html
+- [2026-05-05] Dark Reading: Why Security Leadership Makes or Breaks a Pen Test (while at Bugcrowd)
+  Link: https://www.darkreading.com/vulnerabilities-threats/security-leadership-makes-breaks-penetration-tests
+- [2026-05-01] Security Boulevard: China Has its Sights Set on Scammers, Just Not Those Targeting Americans (while at Bugcrowd)
+  Link: https://securityboulevard.com/2026/05/china-has-its-sights-set-on-scammers-just-not-those-targeting-americans/
+- [2026-04-30] Security Boulevard: Ransomware Victims up 389%, TTE in Less Than Two Days: How Can Defenders Stay Ahead? (while at Bugcrowd)
+  Link: https://securityboulevard.com/2026/04/ransomware-victims-up-389-tte-in-less-than-two-days-how-can-defenders-stay-ahead/
+- [2026-04-23] Security Magazine: NIST’s New Prioritization Criteria for CVEs, Examined by Experts (while at Bugcrowd)
+  Link: https://www.securitymagazine.com/articles/102255-nists-new-prioritization-criteria-for-cves-examined-by-experts
+- [2026-04-21] Security Boulevard: Manhattan DA Bragg Pushes Meta to Put a Stop to Immigration Scams (while at Bugcrowd)
+  Link: https://securityboulevard.com/2026/04/manhattan-da-bragg-pushes-meta-to-put-a-stop-to-immigration-scams/
+- [2026-04-17] Dark Reading: Coast Guard's Cybersecurity Rules: Lessons for CISOs (while at Bugcrowd)
+  Link: https://www.darkreading.com/cybersecurity-operations/coast-guards-cybersecurity-rules-lessons-cisos
+- [2026-04-17] Security Boulevard: NIST, Overrun by Massive Numbers of Submitted CVEs, Limits Analysis Work (while at Bugcrowd)
+  Link: https://securityboulevard.com/2026/04/nist-overrun-by-massive-numbers-of-submitted-cves-limits-analysis-work/
+- [2026-04-16] Dark Reading: NIST Revamps CVE Framework, Focus on High-Impact Vulnerabilities (while at Bugcrowd)
+  Link: https://www.darkreading.com/vulnerabilities-threats/nist-revamps-cve-framework-to-focus-on-high-impact-vulnerabilities
+- [2026-04-13] Security Boulevard: Ransomware Lives On, Blending Hacktivism and Crime, Fueled by AI (while at Bugcrowd)
+  Link: https://securityboulevard.com/2026/04/ransomware-lives-on-blending-hacktivism-and-crime-fueled-by-ai/
+- [2026-03-31] SecurityWeek: Stolen Logins Are Fueling Everything From Ransomware to Nation-State Cyberattacks (while at Bugcrowd)
+  Link: https://www.securityweek.com/stolen-logins-are-fueling-everything-from-ransomware-to-nation-state-cyberattacks/
+- [2026-03-13] Security Magazine: Why Are Platform Ecosystems — Like Salesforce — Often Targeted? (while at Bugcrowd)
+  Link: https://www.securitymagazine.com/articles/102172-why-are-platform-ecosystems-like-salesforce-often-targeted
+- [2026-03-11] New West Technologies (repost): Overly permissive ‘guest’ settings put Salesforce customers at risk (while at Bugcrowd)
+  Link: https://newestek.com/?p=15942
+- [2026-03-10] Dark Reading: 'Overly Permissive' Salesforce Cloud Configs in the Crosshairs (while at Bugcrowd)
+  Link: https://www.darkreading.com/application-security/overly-permissive-salesforce-cloud-configs-crosshairs
+- [2026-02-18] Security Magazine: Global Leaders, Executives Exposed in Data Leak (while at Bugcrowd)
+  Link: https://www.securitymagazine.com/articles/102129-global-leaders-executives-exposed-in-data-leak
+- [2026-02-12] SC Media: Published CVEs could hit record-breaking 50,000-plus in 2026 (while at Bugcrowd)
+  Link: https://www.scworld.com/news/published-cves-could-hit-record-breaking-50000-plus-in-2026
+- [2026-02-05] Security Magazine: How to Protect Organizations During the Winter Olympics, According to CISOs (while at Bugcrowd)
+  Link: https://www.securitymagazine.com/articles/102115-how-to-protect-organizations-during-the-winter-olympics-according-to-cisos
+- [2026-02-03] SC Media: Microsoft Office bugs exploited by Russia-linked APT28 (while at Bugcrowd)
+  Link: https://www.scworld.com/news/microsoft-office-bugs-exploited-by-russia-linked-apt28
+- [2026-01-21] Infosecurity Magazine: Phishing and Spoofed Sites Remain Primary Entry Points For Olympics (while at Bugcrowd)
+  Link: https://www.infosecurity-magazine.com/news/phishing-spoofed-sites-olympic/
+- [2026-01-18] Security Boulevard: Who’s Stalking Whom? ICE Uses Social Media and Phone Surveillance System to Track Protesters (while at Bugcrowd)
+  Link: https://securityboulevard.com/2026/01/whos-stalking-whom-ice-uses-social-media-and-phone-surveillance-system-to-track-protesters/
+- [2026-01-12] Security Boulevard: Turkish Security Researcher Gets Nod From NASA Over Vulnerability Discoveries (while at Bugcrowd)
+  Link: https://securityboulevard.com/2026/01/turkish-security-researcher-gets-nod-from-nasa-over-vulnerability-discoveries/
+- [2026-01-12] Security Boulevard: We’re Hiring: Hacking Groups Recruit Teens While Feds Want to Ground Them (while at Bugcrowd)
+  Link: https://securityboulevard.com/2026/01/were-hiring-hacking-groups-recruit-teens-while-feds-want-to-ground-them/
+- [2025-12-12] Security Boulevard: Prompt Injection Can’t Be Fully Mitigated, NCSC Says Reduce Impact Instead (while at Bugcrowd)
+  Link: https://securityboulevard.com/2025/12/prompt-injection-cant-be-fully-mitigated-ncsc-says-reduce-impact-instead/
+- [2025-12-10] BetaNews: Cyber experts warn AI will accelerate attacks and overwhelm defenders in 2026 (while at Bugcrowd)
+  Link: https://betanews.com/2025/12/10/cyber-experts-warn-ai-will-accelerate-attacks-and-overwhelm-defenders-in-2026/
+- [2025-12-09] The Register: Porsche panic in Russia as cars mysteriously bricked (while at Bugcrowd)
+  Link: https://www.theregister.com/2025/12/09/porsche_bricked_russia/
+- [2025-12-04] Security Boulevard: CISOs, CIOs and Boards: Bridging the Cybersecurity Confidence Gap (while at Bugcrowd)
+  Link: https://securityboulevard.com/2025/12/cisos-cios-and-boards-bridging-the-cybersecurity-confidence-gap/
+- [2025-12-03] BankInfoSecurity (ISMG): Codex Bug Let Repo Files Execute Hidden Commands (while at Bugcrowd)
+  Link: https://www.bankinfosecurity.com/codex-bug-let-repo-files-execute-hidden-commands-a-30186
+- [2025-11-25] SC Media: Most non-executive directors lack confidence in cyber investments (while at Bugcrowd)
+  Link: https://www.scworld.com/news/most-non-executive-directors-lack-confidence-in-cyber-investments
+- [2025-11-21] SC Media: 2020 SolarWinds case dismissed by SEC; industry offers mixed reaction (while at Bugcrowd)
+  Link: https://www.scworld.com/news/2020-solarwinds-case-dismissed-by-sec-industry-offers-mixed-reaction
+- [2025-11-20] CPO Magazine: Logitech Confirms Data Breach After Cl0p, Linked to Oracle E-Business Suite Exploits, Takes Responsibility (while at Bugcrowd)
+  Link: https://www.cpomagazine.com/cyber-security/logitech-confirms-data-breach-after-cl0p-linked-to-oracle-e-business-suite-exploits-takes-responsibility/
+- [2025-11-19] Dark Reading: US Strike Force Targets Southeast Asian Scam Centers (while at Bugcrowd)
+  Link: https://www.darkreading.com/cyberattacks-data-breaches/us-strike-force-southeast-asian-scam-centers
+- [2025-11-14] SC Media: Anthropic reveals Claude-driven cyberattack campaign targeting 30 organizations (while at Bugcrowd)
+  Link: https://www.scworld.com/news/anthropic-reveals-claude-driven-cyberattack-campaign-targeting-30-organizations
+- [2025-11-13] SC Media: Europol takes down more than 1,000 malicious servers in Operation Endgame (while at Bugcrowd)
+  Link: https://www.scworld.com/news/europol-takes-down-more-than-1000-malicious-servers-in-operation-endgame
+- [2025-10-27] Security Boulevard: Three Factors Determine Whether a Ransomware Group is Successful (while at Bugcrowd)
+  Link: https://securityboulevard.com/2025/10/three-factors-determine-whether-a-ransomware-group-is-successful/
+- [2025-10-21] SC Media: AWS outage affecting over 1,000 organizations blamed on DNS issue (while at Bugcrowd)
+  Link: https://www.scworld.com/news/aws-outage-affecting-over-1000-organizations-blamed-on-dns-issue
+- [2025-10-13] SC Media: Novel Stealit malware ensures stealth with Node.js feature abuse (while at Bugcrowd)
+  Link: https://www.scworld.com/brief/novel-stealit-malware-ensures-stealth-with-node-js-feature-abuse
+- [2025-10-07] ReversingLabs: The Postmark MCP server attack: 5 key takeaways (while at Bugcrowd)
+  Link: https://www.reversinglabs.com/blog/postmark-mcp-attack-takeaways
+- [2025-10-03] Dark Reading: Authorities Arrest Teens for Alleged Russian Espionage (while at Bugcrowd)
+  Link: https://www.darkreading.com/cyberattacks-data-breaches/dutch-authorities-arrest-teens-pro-russian-espionage
+- [2025-09-30] SC Media: China-linked APT targets corporate SQL databases for sensitive data (while at Bugcrowd)
+  Link: https://www.scworld.com/news/china-linked-apt-targets-corporate-sql-databases-for-sensitive-intel-data
+- [2025-09-24] IT Pro: Pentesters are now a CISOs best friend as critical vulnerabilities skyrocket (while at Bugcrowd)
+  Link: https://www.itpro.com/security/pentesters-are-now-a-cisos-best-friend-as-critical-vulnerabilities-skyrocket
+- [2025-09-23] Yahoo Finance: Bugcrowd reports an 88% increase in hardware vulnerabilities and a 2x spike in network vulnerabilities, 2025 CISO Report reveals (while at Bugcrowd)
+  Link: https://finance.yahoo.com/news/bugcrowd-reports-88-increase-hardware-130000349.html
+- [2025-09-23] Security Boulevard: Secret Service Shuts Down Sprawling Hidden Telecom Network in NY (while at Bugcrowd)
+  Link: https://securityboulevard.com/2025/09/secret-service-shuts-down-sprawling-hidden-telecom-network-in-ny/
+- [2025-09-10] CSO Online: Cursor’s autorun lets hackers execute arbitrary code (while at Bugcrowd)
+  Link: https://www.csoonline.com/article/4054796/cursors-autorun-lets-hackers-execute-arbitrary-code.html
+- [2025-09-09] Infosecurity Magazine: Salty2FA Phishing Kit Unveils New Level of Sophistication (while at Bugcrowd)
+  Link: https://www.infosecurity-magazine.com/news/salty2fa-phishing-kit/
+- [2025-08-29] Security Boulevard: Help Wanted: Dark Web Job Recruitment is Up (while at Bugcrowd)
+  Link: https://securityboulevard.com/2025/08/help-wanted-dark-web-job-recruitment-is-up/
+- [2025-08-28] Dark Reading: CISA, FBI, NSA Warn of Chinese 'Global Espionage System' (while at Bugcrowd)
+  Link: https://www.darkreading.com/cybersecurity-operations/cisa-fbi-nsa-warn-chinese-global-espionage-system
+- [2025-08-28] Security Boulevard: New York Attorney General Sues Zelle Parent Over Fraud Failures, Raising Stakes for Real-Time Payment Security (while at Bugcrowd)
+  Link: https://securityboulevard.com/2025/08/new-york-attorney-general-sues-zelle-parent-over-fraud-failures-raising-stakes-for-real-time-payment-security/
+- [2025-08-26] ZENDATA Cybersecurity: Hackers Knock Out Iranian Ship Communications in Major Cyberattack (while at Bugcrowd)
+  Link: https://zendata.security/2025/08/26/hackers-knock-out-iranian-ship-communications-in-major-cyberattack/
+- [2025-08-20] Dark Reading: FBI, Cisco Warn of Russian Attacks on 7-Year Flaw (while at Bugcrowd)
+  Link: https://www.darkreading.com/cyberattacks-data-breaches/fbi-cisco-warn-russian-attacks-7-year-old-flaw
+- [2025-08-18] Dark Reading: Secure AI Use Without the Blind Spots (while at Bugcrowd)
+  Link: https://www.darkreading.com/cyber-risk/secure-ai-use-without-blind-spots
+- [2025-08-18] Security Boulevard: Organized and Criminal, Ransomware Gangs Run Up Profits (while at Bugcrowd)
+  Link: https://securityboulevard.com/2025/08/organized-and-criminal-ransomware-gangs-run-up-profits/
+- [2025-08-07] Dice: Microsoft SharePoint Vulnerability: 4 Lessons Security Pros Should Know (while at Bugcrowd)
+  Link: https://www.dice.com/career-advice/microsoft-sharepoint-vulnerability-4-lessons-security-pros-should-know
+- [2025-08-04] Security Boulevard: NHIs Continue to Outpace Human Identities and Bump Up Security Risk (while at Bugcrowd)
+  Link: https://securityboulevard.com/2025/08/nhis-continue-to-outpace-human-identities-and-bump-up-security-risk/
+- [2025-07-26] NDTV: US-Based Women-Only App 'Tea' Hacked, 72,000 Pictures Leaked Online (while at Bugcrowd)
+  Link: https://www.ndtv.com/world-news/us-based-women-only-app-tea-hacked-72-000-pictures-leaked-online-8953430
+- [2025-07-24] CSO Online: Microsoft’s incomplete SharePoint patch led to global exploits by China-linked hackers (while at Bugcrowd)
+  Link: https://www.csoonline.com/article/4027971/microsofts-incomplete-sharepoint-patch-led-to-global-exploits-by-china-linked-hackers.html
+- [2025-07-24] ZDNET: Microsoft fixes SharePoint zero-day exploits used in cyberattacks and ransomware - how to patch them (while at Bugcrowd)
+  Link: https://www.zdnet.com/article/microsoft-fixes-sharepoint-zero-day-exploits-used-in-cyberattacks-and-ransomware-how-to-patch-them/
+- [2025-07-23] SC Media: US nuclear agency hacked via critical SharePoint vulnerability (while at Bugcrowd)
+  Link: https://www.scworld.com/news/us-nuclear-agency-hacked-via-critical-sharepoint-vulnerability
+- [2025-07-18] SC Media: How did Stuxnet impact cyber operations? The US House aims to find out (while at Bugcrowd)
+  Link: https://www.scworld.com/news/how-did-stuxnet-impact-cyber-operations-the-us-house-aims-to-find-out
+- [2025-07-17] Security Magazine: Hacktivism Increasingly Targeting Critical Infrastructure (while at Bugcrowd)
+  Link: https://www.securitymagazine.com/articles/101769-hacktivism-increasingly-targeting-critical-infrastructure
+- [2025-07-09] BankInfoSecurity (ISMG): Survey: 52% of Firms Now Put CISO in Charge of OT Security (while at Bugcrowd)
+  Link: https://www.bankinfosecurity.com/embargoed-9-am-wed-july-9-survey-52-firms-now-put-ciso-in-charge-ot-security-a-28918
+- [2025-07-01] CPO Magazine: French Cybercrime Brigade Arrests Hacking Forum BreachForums Administrators — More in Custody (while at Bugcrowd)
+  Link: https://www.cpomagazine.com/cyber-security/french-cybercrime-brigade-arrests-hacking-forum-breachforums-administrators-more-in-custody/
+- [2025-06-23] Security Boulevard: WormGPT Variants Powered by Grok and Mixtral Have Emerged (while at Bugcrowd)
+  Link: https://securityboulevard.com/2025/06/wormgpt-variants-powered-by-grok-and-mixtral-have-emerged/
+- [2025-06-20] Security Boulevard: Is Your CISO Ready to Flee? (while at Bugcrowd)
+  Link: https://securityboulevard.com/2025/06/is-your-ciso-ready-to-flee/
+- [2025-05-22] Infosecurity Magazine: Kettering Health Cyber-Attack Disrupts Services (while at Bugcrowd)
+  Link: https://www.infosecurity-magazine.com/news/kettering-health-cyber-attack/
+- [2025-05-21] SC Media: Apparent ransomware attack leads to systemwide outage for Kettering Health (while at Bugcrowd)
+  Link: https://www.scworld.com/news/apparent-ransomware-attack-leads-to-systemwide-outage-for-kettering-health
+- [2025-04-27] Forbes: The 5,365 Ransomware Attack Rampage — What You Need To Know (while at Bugcrowd)
+  Link: https://www.forbes.com/sites/daveywinder/2025/04/27/the-5365-ransomware-attack-rampage---what-you-need-to-know/
+- [2025-03-18] Techspective: Google’s $32 Billion Power Move: Is Cloud Security the New Battleground for Trust? (while at Bugcrowd)
+  Link: https://techspective.net/2025/03/18/googles-32-billion-wiz-acquisition/
+- [2025-03-04] Dark Reading: Pentagon, CISA Deny Change in US Cyber Policy on Russia (while at Bugcrowd)
+  Link: https://www.darkreading.com/threat-intelligence/pentagon-cisa-deny-change-us-cyber-policy-russia
+- [2025-03-03] MSSP Alert: MSSPs to Feel Impact of Trump Halting US Cyber Operations Vs. Russia (while at Bugcrowd)
+  Link: https://www.msspalert.com/news/mssps-to-feel-impact-of-trump-halting-us-cyber-operations-vs-russia
+- [2025-03-03] SC Media: US Cyber Command Russia stand-down: Strategic diplomacy or security gamble? (while at Bugcrowd)
+  Link: https://www.scworld.com/news/us-cyber-command-russia-stand-down-strategic-diplomacy-or-security-gamble
+- [2025-02-25] SC Media: Dragos: Attackers have moved beyond mere access and reconnaissance (while at Bugcrowd)
+  Link: https://www.scworld.com/news/dragos-attackers-have-moved-beyond-mere-access-and-reconnaissance
+- [2025-02-11] SC Media: Financial sector sees 117% rise in DDoS attacks in second half of 2024 (while at Bugcrowd)
+  Link: https://www.scworld.com/news/financial-sector-sees-117-rise-in-ddos-attacks-in-q3-q4-2024
+- [2024-12-10] Dark Reading: FCC Proposes New Cybersecurity Rules for Telecoms (while at Bugcrowd)
+  Link: https://www.darkreading.com/cyberattacks-data-breaches/fcc-new-cybersecurity-rules-telecoms
+- [2024-11-27] CPO Magazine: Leading Fintech Firm Finastra May Have Lost 400 GB in Data Breach (while at Bugcrowd)
+  Link: https://www.cpomagazine.com/cyber-security/leading-fintech-firm-finastra-may-have-lost-400-gb-in-data-breach/
+- [2024-11-20] Security Boulevard: CISOs Look to Establish Additional Leadership Roles (while at Bugcrowd)
+  Link: https://securityboulevard.com/2024/11/cisos-look-to-establish-additional-leadership-roles/
+- [2024-11-13] CyberTech Insights: CyberTech Top Voice: Interview with Bugcrowd’s Trey Ford (while at Bugcrowd)
+  Link: https://cybertechnologyinsights.com/aiops/cybertech-top-voice-interview-with-bugcrowds-trey-ford/
+- [2024-11-05] SourceSecurity: Bugcrowd unveils AI platform and new cybersecurity model (while at Bugcrowd)
+  Link: https://www.sourcesecurity.com/news/bugcrowd-unveils-ai-platform-cybersecurity-model-co-1592817701-ga-co-1593000206-ga-co-1691762009-ga.1730786942.html
+- [2024-11-04] PR Newswire: Bugcrowd Names Trey Ford as CISO, Americas Amid Ongoing Business Acceleration in 2024 (while at Bugcrowd)
+  Link: https://www.prnewswire.com/news-releases/bugcrowd-names-trey-ford-as-ciso-americas-amid-ongoing-business-acceleration-in-2024-302294763.html
+- [2024-11-04] Cyber Risk Leaders: Bugcrowd Appoints New Chief Information Security Officer for the Americas. (while at Bugcrowd)
+  Link: https://cyberriskleaders.com/bugcrowd-appoints-new-chief-information-security-officer-for-the-americas/
+- [2021-10-04] CSO Online: 7 deadly sins of Salesforce security (while at Vista / Salesforce)
+  Link: https://www.csoonline.com/article/3635068/7-deadly-sins-of-salesforce-security.html
+- [2021-07-06] Wall Street Journal: Cybersecurity in Focus for Companies as Online Threats Surge (while at Vista / Salesforce)
+  Link: https://www.wsj.com/articles/cybersecurity-in-focus-for-companies-as-online-threats-surge-11625563802
+- [2016-06-14] ChannelTimes: Trey Ford To Join Salesforce.com As Security Head (while at Salesforce/Heroku)
+  Link: https://channeltimes.com/trey-ford-to-join-salesforcecom-as-security-head/
+- [2016-06-14] PYMNTS: Salesforce Bulks Up Cybersecurity (while at Salesforce/Heroku)
+  Link: https://www.pymnts.com/cybersecurity/2016/salesforce-cybersecurity-hire-trey-ford/
+- [2016-06-13] Amwal Al Ghad: Salesforce.com Inc recruits prominent hacking expert Trey Ford (while at Salesforce/Heroku)
+  Link: https://en.amwalalghad.com/salesforcecom-inc-recruits-prominent-hacking-expert-trey-ford/
+- [2016-06-13] Investing.com: Salesforce.com Inc hires prominent hacking expert Trey Ford By Reuters (while at Salesforce/Heroku)
+  Link: https://www.investing.com/news/technology-news/salesforce.com-inc-hires-prominent-hacking-expert-trey-ford-408037
+- [2016-06-13] Yahoo News: Salesforce.com Inc hires prominent hacking expert Trey Ford (while at Salesforce/Heroku)
+  Link: https://www.yahoo.com/news/salesforce-com-inc-hires-prominent-hacking-expert-trey-120405352--finance.html
+- [2015-12-24] Information Security Buzz: 2016 Security Predictions: Break Free from the Echo Chamber (while at Rapid7)
+  Link: https://informationsecuritybuzz.com/2016-security-predictions-break-free-from-the-echo-chamber/
+- [2015-10-06] ZDNET: YiSpecter malware uses technique that can bypass Apple App Store security checks (while at Rapid7)
+  Link: https://www.zdnet.com/article/yispecter-malware-can-bypass-apple-app-store-checks-to-infect-iphones-and-ipads/
+- [2015-10-05] InformationWeek: YiSpecter Malware Threatens iPhone Owners (while at Rapid7)
+  Link: https://www.informationweek.com/cyber-resilience/yispecter-malware-threatens-iphone-owners
+- [2015-10-01] Dark Reading: Stagefright 2.0 Vuln Affects Nearly All Android Devices (while at Rapid7)
+  Link: https://www.darkreading.com/vulnerabilities-threats/stagefright-2-0-vuln-affects-nearly-all-android-devices
+- [2015-06-23] SecurityWeek: Cybersecurity Has a Leadership Problem: Study (while at Rapid7)
+  Link: https://www.securityweek.com/cybersecurity-has-leadership-problem-study/
+- [2015-06-11] Help Net Security: Does size matter when it comes to cybersecurity? (while at Rapid7)
+  Link: https://www.helpnetsecurity.com/2015/06/11/does-size-matter-when-it-comes-to-cybersecurity/
+- [2015-06-10] IT Pro: Why cyber security will cost 40% more in 10 years’ time (while at Rapid7)
+  Link: https://www.itpro.com/security/24775/why-cyber-security-will-cost-40-more-in-10-years-time
+- [2015-06-01] SecurityWeek: EFI Zero-Day Exposes Macs to Rootkit Attacks: Researcher (while at Rapid7)
+  Link: https://www.securityweek.com/efi-zero-day-exposes-macs-rootkit-attacks-researcher/
+- [2015-05-15] Infosecurity Magazine: Spyware Firm Hacked: 400,000 Victims’ Data Stuck on Dark Web (while at Rapid7)
+  Link: https://www.infosecurity-magazine.com/news/spyware-firm-hacked-400000-victims/
+- [2015-05-13] ZDNET: Why a CISO's job has never been more public or chaotic (while at Rapid7)
+  Link: https://www.zdnet.com/article/the-ciso-reporting-project/
+- [2015-03-30] Forbes: When Censorship Backfires: How Blue Coat Silenced A Security Researcher (while at Rapid7)
+  Link: https://www.forbes.com/sites/thomasbrewster/2015/03/30/when-censorship-backfires-how-blue-coat-silenced-a-security-researcher/
+- [2015-03-19] The Register: OpenSSL high-severity flaw just a puny DoS risk (while at Rapid7)
+  Link: https://www.theregister.com/security/2015/03/19/openssl-high-severity-flaw-just-a-puny-dos-risk/1160041
+- [2015-02-11] SecurityWeek: Thousands of MongoDB Databases Found Exposed on the Internet (while at Rapid7)
+  Link: https://www.securityweek.com/thousands-mongodb-databases-found-exposed-internet/
+- [2015-01-14] SecurityWeek: Park 'N Fly Confirms Data Breach Impacting E-Commerce Customers (while at Rapid7)
+  Link: https://www.securityweek.com/park-n-fly-confirms-data-breach-impacting-e-commerce-customers/
+- [2014-12-31] eSecurity Planet: Researchers: Sony Hack Was Insider Breach (while at Rapid7)
+  Link: https://www.esecurityplanet.com/networks/researchers-sony-hack-was-insider-breach/
+- [2014-12-24] Threatpost: Two-Factor Snafu Opened Door to JPMorgan Breach (while at Rapid7)
+  Link: https://threatpost.com/two-factor-snafu-opened-door-to-jpmorgan-breach/110119/
+- [2014-12-23] SecurityWeek: JPMorgan Hackers Compromised Server Unprotected by Two-factor Authentication (while at Rapid7)
+  Link: https://www.securityweek.com/jpmorgan-hackers-compromised-server-unprotected-two-factor-authentication/
+- [2014-11-24] SC Media: APT operation ‘Double Tap’ exploits serious Windows OLE bug (while at Rapid7)
+  Link: https://www.scworld.com/news/apt-operation-double-tap-exploits-serious-windows-ole-bug
+- [2014-11-14] SecurityWeek: Attackers Breach Payment Card Systems at HSBC Turkey (while at Rapid7)
+  Link: https://www.securityweek.com/attackers-breach-payment-card-systems-hsbc-turkey/
+- [2014-11-14] The Register: HSBC Turkey won't reissue cards despite 2.7 million account details going AWOL (while at Rapid7)
+  Link: https://www.theregister.com/security/2014/11/14/hsbc-turkey-wont-reissue-cards-despite-27-million-account-details-going-awol/1158405
+- [2014-11-07] The Register: Home Depot: Someone's weak-ass password security led to breach (while at Rapid7)
+  Link: https://www.theregister.com/security/2014/11/07/home-depot-someones-weak-ass-password-security-led-to-breach/544212
+- [2014-09-19] SecurityWeek: Home Depot Says 56 Million Payment Cards Compromised in Data Breach (while at Rapid7)
+  Link: https://www.securityweek.com/home-depot-says-56-million-payment-cards-compromised-data-breach/
+- [2014-09-03] WLTX: Home Depot's Credit Cards May Have Been Hacked (while at Rapid7)
+  Link: https://www.wltx.com/article/money/home-depots-credit-cards-may-have-been-hacked/101-298313671
+- [2014-08-19] SecurityWeek: Hospitals Increasingly Targets of Malicious Activity: Websense (while at Rapid7)
+  Link: https://www.securityweek.com/hospitals-increasingly-targets-malicious-activity-websense/
+- [2014-08-18] Dark Reading: Community Health Systems Breach Atypical For Chinese Hackers (while at Rapid7)
+  Link: https://www.darkreading.com/cyberattacks-data-breaches/community-health-systems-breach-atypical-for-chinese-hackers
+- [2014-08-04] ZDNET: How often should you conduct penetration testing? (while at Rapid7)
+  Link: https://www.zdnet.com/article/how-often-should-you-conduct-penetration-testing/
+- [2014-06-26] Dark Reading: Decades-Old Vulnerability Threatens Internet Of Things (while at Rapid7)
+  Link: https://www.darkreading.com/cyber-risk/decades-old-vulnerability-threatens-internet-of-things
+- [2014-06-11] SecurityWeek: Twitter Fixes TweetDeck XSS Security Vulnerability (while at Rapid7)
+  Link: https://www.securityweek.com/twitter-fixes-tweetdeck-xss-security-vulnerability/
+- [2014-06-11] Threatpost: TweetDeck Taken Down in Wake of XSS Attacks (while at Rapid7)
+  Link: https://threatpost.com/tweetdeck-taken-down-in-wake-of-xss-attacks/106597/
+- [2014-05-22] Threatpost: eBay Hack Raises Password ‘Encryption’ Questions (while at Rapid7)
+  Link: https://threatpost.com/ebay-hack-raises-password-encryption-questions/106258/
+- [2014-05-21] Dark Reading: eBay Database Hacked With Stolen Employee Credentials (while at Rapid7)
+  Link: https://www.darkreading.com/cyberattacks-data-breaches/ebay-database-hacked-with-stolen-employee-credentials
+- [2014-04-03] Computerworld: Users face serious threat as hackers take aim at routers, embedded devices (while at Rapid7)
+  Link: https://www.computerworld.com/article/1516080/users-face-serious-threat-as-hackers-take-aim-at-routers-embedded-devices.html
+- [2014-01-31] eWeek: Target Hack Blamed on Stolen Credentials: Who (while at Rapid7)
+  Link: https://www.eweek.com/security/target-hack-blamed-on-stolen-credentials-who-s-at-fault/
+- [2014-01-30] SecurityWeek: Target: Attackers Used Stolen Vendor Credentials in Data Breach (while at Rapid7)
+  Link: https://www.securityweek.com/target-attackers-used-stolen-vendor-credentials-data-breach/
+- [2014-01-30] Threatpost: Report: Target Hackers Used Default Vendor Credentials; Justice Dept. Investigating (while at Rapid7)
+  Link: https://threatpost.com/report-target-hackers-used-default-vendor-credentials-justice-dept-investigating/103968/
+- [2014-01-27] Yahoo Finance: Rapid7 hires former Black Hat General Manager Trey Ford (while at Rapid7)
+  Link: https://finance.yahoo.com/news/rapid7-hires-former-black-hat-200000262.html
+- [2013-12-11] The OCD Diaries: You’re a Good Man, Trey Ford (while at Black Hat)
+  Link: https://theocddiaries.com/gratitude/youre-a-good-man-trey-ford/
+- [2013-09-20] Dark Reading: Black Hat To Launch First Regional Summit In Brazil (while at Black Hat)
+  Link: https://www.darkreading.com/cybersecurity-analytics/black-hat-to-launch-first-regional-summit-in-brazil
+- [2013-09-12] Dark Reading: Black Hat Announces First Ever West Coast Trainings Event (while at Black Hat)
+  Link: https://www.darkreading.com/cyber-risk/black-hat-announces-first-ever-west-coast-trainings-event
+- [2013-08-05] Dark Reading: Record Breaking Black Hat USA 2013 Wraps (while at Black Hat)
+  Link: https://www.darkreading.com/vulnerabilities-threats/record-breaking-black-hat-usa-2013-wraps
+- [2013-07-31] Nextgov: NSA Chief Asks Techies for Help, Not Backbench Criticism (while at Black Hat)
+  Link: https://www.nextgov.com/cybersecurity/2013/07/nsa-chief-asks-techies-help-not-sideline-criticism/67832/?oref=ge-homepage-noscript-river
+- [2013-07-31] eWeek: Why Isn't Charlie Miller Speaking at Black Hat This Year? (while at Black Hat)
+  Link: https://www.eweek.com/fr/blogs/security-watch/why-isn-t-charlie-miller-speaking-at-black-hat-this-year/
+- [2013-07-19] SC Media: Fear of prosecution hampers security research (while at Black Hat)
+  Link: https://www.scworld.com/news/fear-of-prosecution-hampers-security-research
+- [2013-06-23] eWeek: Black Hat 2013 Set to Shine Security Light on Vulnerabilities (while at Black Hat)
+  Link: https://www.eweek.com/security/black-hat-2013-set-to-shine-security-light-on-vulnerabilities/
+- [2013-06-19] SC Media: Microsoft’s new bug bounty program offers incentives (while at Black Hat)
+  Link: https://www.scworld.com/news/microsofts-new-bug-bounty-program-offers-up-to-11k-in-incentives
+- [2013-05-24] Dark Reading: Black Hat: Chief Engineer of NASA's Jet Propulsion Laboratory to Keynote Day Two of Black Hat USA 2013 (while at Black Hat)
+  Link: https://www.darkreading.com/cyber-risk/black-hat-chief-engineer-of-nasa-s-jet-propulsion-laboratory-to-keynote-day-two-of-black-hat-usa-2013
+- [2013-05-22] Dark Reading: 'Hacking' Journalists Case Dredges Up Security Research Legal Debates (while at Black Hat)
+  Link: https://www.darkreading.com/cyberattacks-data-breaches/-hacking-journalists-case-dredges-up-security-research-legal-debates
+- [2012-07-26] CSO Online: All eyes on Apple with it set to take security public (while at Black Hat)
+  Link: https://www.csoonline.com/article/536496/all-eyes-on-apple-with-it-set-to-take-security-public.html
+- [2012-07-25] Computerworld: Black Hat makes light of accidental password-reset email (while at Black Hat)
+  Link: https://www.computerworld.com/article/1547328/black-hat-makes-light-of-accidental-password-reset-email.html
+- [2012-07-25] SC Media: Pro-bono legal aid in Sin City for security researchers (while at Black Hat)
+  Link: https://www.scworld.com/news/pro-bono-legal-aid-in-sin-city-for-security-researchers
+- [2012-07-25] Route Fifty: Black Hat: If it ain’t broke, it’s just a matter of time (while at Black Hat)
+  Link: https://www.route-fifty.com/cybersecurity/2012/07/black-hat-if-it-aint-broke-its-just-a-matter-of-time/308849/
+- [2012-07-23] The Register: Self-pwned: Black Hat says soz for phishing attack scare (while at Black Hat)
+  Link: https://www.theregister.com/security/2012/07/23/self-pwned-black-hat-says-soz-for-phishing-attack-scare/1523256
+- [2012-07-23] Threatpost: Black Hat: Phishing E-Mail Scare A False Alarm (while at Black Hat)
+  Link: https://threatpost.com/black-hat-phishing-e-mail-scare-false-alarm-072212-0/76834/
+- [2012-07-23] Dark Reading: Black Hat: The phishing scare that wasn’t (while at Black Hat)
+  Link: https://www.darkreading.com/vulnerabilities-threats/black-hat-the-phishing-scare-that-wasn-t
+- [2012-07-23] SC Media: If it looks like a phish, it may not always be (while at Black Hat)
+  Link: https://www.scworld.com/news/if-it-looks-like-a-phish-it-may-not-always-be
+- [2012-07-23] CSO Online: Social engineering: Black Hat 2012 email was a prank, not phishing (while at Black Hat)
+  Link: https://www.csoonline.com/article/541744/social-engineering-blackhat2012-trey-ford-says-email-was-a-prank-not-a-phishing-attack.html
+- [2012-06-19] CSO Online: Black Hat targets the C-level (while at Black Hat)
+  Link: https://www.csoonline.com/article/536228/black-hat-targets-the-c-level.html
+- [2012-06-19] CSO Online: Trey Ford on the taming of Black Hat (while at Black Hat)
+  Link: https://www.csoonline.com/article/541700/security-leadership-trey-ford-on-the-taming-of-black-hat.html
+- [2009-07-21] Dark Reading: More Money, More Web Scams (while at WhiteHat Security)
+  Link: https://www.darkreading.com/risk/more-money-more-web-scams
+- [2009-04-27] iTnews: Businesses at risk from e-commerce vulnerabilities: WhiteHat (while at WhiteHat Security)
+  Link: https://www.itnews.com.au/news/businesses-at-risk-from-e-commerce-vulnerabilities-whitehat-143439
+- [2009-03-31] Threatpost: How to make money online without really trying (while at WhiteHat Security)
+  Link: https://threatpost.com/how-make-money-online-without-really-trying-033109/72455/
+- [2008-08-12] SC Media: Business logic flaws endanger websites (while at WhiteHat Security)
+  Link: https://www.scworld.com/news/business-logic-flaws-endanger-websites
+- [2008-08-12] eWeek: Some Net Crimes Still Easy Money (while at WhiteHat Security)
+  Link: https://www.eweek.com/blogs/security-watch/some-net-crimes-still-easy-money/
+- [2008-08-08] Dark Reading: Researchers: There's Gold in Them Thar Hacks (while at WhiteHat Security)
+  Link: https://www.darkreading.com/perimeter/researchers-there-s-gold-in-them-thar-hacks
+- [2008-07-29] Dark Reading: Hacking Without Exploits (while at WhiteHat Security)
+  Link: https://www.darkreading.com/cyber-risk/hacking-without-exploits
+- [Unknown] Information Security Buzz: Report Reveals Open Source Security Crisis (while at Bugcrowd)
+  Link: https://securitybuzz.com/cybersecurity-news/report-reveals-open-source-security-crisis/
+- [Unknown] Information Security Buzz: FIDO Isn't Broken—But PoisonSeed Found a Way Around It (while at Bugcrowd)
+  Link: https://securitybuzz.com/cybersecurity-news/fido-isnt-broken-but-poisonseed-found-a-way-around-it/
+- [Unknown] Information Security Buzz: New Vulnerability Exposes Developers to Silent Code Execution (while at Bugcrowd)
+  Link: https://securitybuzz.com/cybersecurity-news/new-vulnerability-exposes-developers-to-silent-code-execution/
+- [Unknown] SC Media: The evolving role of the CSO (video)
+  Link: https://www.scworld.com/news/the-evolving-role-of-the-cso
+- [2012-04-26] Black Hat (press release): Black Hat Expands Content Review Board (2012)
+  Link: https://blackhat.com/latestintel/04262012-black-hat-expands-content-review-board.html
+- [2025-07-31] Dark Reading: Funding the CVE Program of the Future
+  Link: https://www.darkreading.com/cybersecurity-operations/funding-cve-program-future
+- [2014-09-18] BankInfoSecurity (ISMG): Home Depot: 56 Million Cards Breached
+  Link: https://www.bankinfosecurity.com/home-depot-a-7336
+- [2016-03-23] Christian Science Monitor (Passcode): Lessons on digital security and privacy from SXSW (while at Rapid7)
+  Link: https://www.csmonitor.com/World/Passcode/2016/0323/Lessons-on-digital-security-and-privacy-from-SXSW
+- [2014-06-11] Christian Science Monitor: TweetDeck temporarily brought down by XSS hack (while at Rapid7)
+  Link: https://www.csmonitor.com/Technology/Horizons/2014/0611/TweetDeck-temporarily-brought-down-by-XSS-hack
+- [2025-08-22] Digital Ship: Hackers Disrupted Iran's Tanker Fleet (while at Bugcrowd)
+  Link: https://thedigitalship.com/news/maritime-satellite-communications/hackers-disrupted-irans-tanker-fleet/
+- [2024-12-11] Information Security Buzz: FCC Responds To Telecoms Attack Dubbed 'Worst In Our Nation's History' (while at Bugcrowd)
+  Link: https://informationsecuritybuzz.com/fcc-responds-to-telecoms-attack-dubbed/
+- [2024-11-10] The National CIO Review: 36 CIOs On the Move (while at Bugcrowd)
+  Link: https://nationalcioreview.com/articles-insights/leadership/36-cios-on-the-move/
+- [2024-06-14] CSO Online: New CISO appointments 2024 (while at Deepwatch)
+  Link: https://www.csoonline.com/article/1291069/new-ciso-appointments-2024.html
+- [2024-04-02] citybiz: Deepwatch Appoints Trey Ford CISO (while at Deepwatch)
+  Link: https://www.citybiz.co/article/539180/deepwatch-appoints-trey-ford-ciso/
+- [2015-02] SC Magazine UK: US government to create cyber-intelligence agency (while at Rapid7)
+  Link: https://www.scmagazineuk.com/us-government-create-cyber-intelligence-agency/article/1478351
+- [2015-01-16] Information Security Buzz: Skeleton Key Malware - Rapid7 Comments (while at Rapid7)
+  Link: https://informationsecuritybuzz.com/skeleton-key-malware-rapid7-comments/
+- [2015-01-12] SC Media: Pro-ISIS attackers compromise U.S. Central Command Twitter and YouTube accounts (while at Rapid7)
+  Link: https://www.scworld.com/news/pro-isis-attackers-compromise-u-s-central-command-twitter-and-youtube-accounts
+- [2015-01-07] Silicon UK: What We Learned From The Moonpig Website Bug (while at Rapid7)
+  Link: https://www.silicon.co.uk/e-marketing/learned-moonpig-website-bug-158639
+- [2014-12] SC Media: Suit: Comcast public WiFi hotspot network uses home modems, drives up customer costs (while at Rapid7)
+  Link: https://www.scworld.com/news/suit-comcast-public-wifi-hotspot-network-uses-home-modems-drives-up-customer-costs
+- [2014-08-19] Information Security Buzz: IronKey And Rapid7 Comment On BadUSB (while at Rapid7)
+  Link: https://informationsecuritybuzz.com/ironkey-rapid7-comment-badusb/
+- [2014-06-14] Tech Times: Hacked TweetDeck goes offline briefly before Twitter fixes it (while at Rapid7)
+  Link: https://www.techtimes.com/articles/8378/20140614/hacked-tweetdeck-app-goes-offline-briefly-before-getting-fixed.htm
+- [2014-06-11] Security Current: Twitter Fixes Cross-Site Scripting Flaw in TweetDeck (while at Rapid7)
+  Link: https://securitycurrent.com/twitter-fixes-cross-site-scripting-flaw-in-tweetdeck/
+- [2014-06-11] Kaspersky Daily: Serious Vulnerability in TweetDeck, Revoke Access Immediately (while at Rapid7)
+  Link: https://www.kaspersky.com/blog/serious_vulnerability_tweetdeck/5076/
+- [2014-02-20] SC Media: Trey Ford, global security strategist, Rapid7 (while at Rapid7)
+  Link: https://www.scworld.com/news/trey-ford-global-security-strategist-rapid7
+- [2013-07-12] Dark Reading: DEF CON Founder Urges Feds To Take A 'Time Out' From The Hacker Conference (while at Black Hat)
+  Link: https://www.darkreading.com/cyber-risk/def-con-founder-urges-feds-to-take-a-time-out-from-the-hacker-conference
+- [2013-07-12] Slate (Future Tense): DEF CON and Black Hat: Hacker communities treat the NSA differently (while at Black Hat)
+  Link: http://www.slate.com/blogs/future_tense/2013/07/12/def_con_and_black_hat_hacker_communities_treat_the_nsa_differently.html
+- [2013-03-20] UBM (press release): Black Hat Europe 2013 Event Wrap Up (while at Black Hat)
+  Link: https://ubmchannelnews.mediaroom.com/index.php?item=136982&s=29573
+- [2012-07-24] Cult of Mac: Apple Getting Cozy With Hackers, Attending Black Hat Security Conference For The First Time Ever This Thursday (while at Black Hat)
+  Link: https://www.cultofmac.com/news/apple-getting-cozy-with-hackers-attending-black-hat-security-conference-for-the-first-time-ever-this-thursday
+- [2012-07-18] SC Media: Podcast: Inside look at Black Hat 2012 (while at Black Hat)
+  Link: https://www.scworld.com/news/podcast-inside-look-at-black-hat-2012
+
+## Authored Works
+
+- [2026-06-03]  (Bugcrowd)
+  Link: https://www.bugcrowd.com/blog/the-economics-of-exploitation-what-the-2026-verizon-dbir-actually-tells-us/
+- [2026-05-18]  (Bugcrowd)
+  Link: https://www.bugcrowd.com/blog/continuing-our-work-to-reduce-ai-slop-submissions-and-protect-signal-quality/
+- [2026-03-10]  (Bugcrowd)
+  Link: https://www.bugcrowd.com/blog/bugcrowd-policy-changes-to-address-ai-slop-submissions/
+- [2026-03-10]  (Bugcrowd)
+  Link: https://www.bugcrowd.com/blog/three-ai-security-assumptions-that-will-break-in-2026/
+- [2025-10-28]  (Bugcrowd)
+  Link: https://www.bugcrowd.com/blog/the-cisos-challenge-measuring-security-outcomes/
+- [2025-10-14]  (Bugcrowd)
+  Link: https://www.bugcrowd.com/blog/risk-committees-for-cisos-moving-from-technical-expertise-to-executive-strategy/
+- [2025-05-05]  (Bugcrowd)
+  Link: https://www.bugcrowd.com/blog/bugcrowds-commitment-to-cisas-secure-by-design-pledge/
+- [2018-01-05]  (Heroku)
+  Link: https://www.heroku.com/blog/meltdown-and-spectre-security-update/
+- [2015-11-11]  (Rapid7)
+  Link: https://www.rapid7.com/blog/post/2015/11/11/what-is-sql-injection/
+- [2015-11-02]  (Rapid7)
+  Link: https://www.rapid7.com/blog/post/2015/11/02/security-budget-tips-from-cisos-for-cisos/
+- [2015-10-28]  (Rapid7)
+  Link: https://www.rapid7.com/blog/post/2015/10/28/where-veris-smoke-veris-fire/
+- [2015-07-30]  (Rapid7)
+  Link: https://old.rapid7.com/blog/post/2015/07/30/the-black-hat-attendee-guide-part-5a-the-magic-of-people
+- [2015-07-29]  (Rapid7)
+  Link: https://www.rapid7.com/blog/post/2015/07/29/the-black-hat-attendee-guide-part-7-your-survival-kit/
+- [2015-07-28]  (Rapid7)
+  Link: https://www.rapid7.com/blog/post/2015/07/28/the-black-hat-attendee-guide-part-6-the-sponsor-hall-arsenal-and-more/
+- [2015-07-23]  (Rapid7)
+  Link: https://www.rapid7.com/blog/post/2015/07/23/the-black-hat-attendee-guide-part-5-meaningful-introductions/
+- [2015-07-16]  (Rapid7)
+  Link: https://www.rapid7.com/blog/post/2015/07/16/the-black-hat-attendee-guide-part-2-the-briefings/
+- [2015-07-13]  (Rapid7)
+  Link: https://www.rapid7.com/blog/post/2015/07/13/the-black-hat-attendee-guide-part-1/
+- [2014-04-14]  (Rapid7)
+  Link: https://www.rapid7.com/blog/post/2014/04/14/heartbleed-war-room-product-faq/
+- [2008-05-12]  (SC Magazine)
+  Link: https://www.scworld.com/perspective/deconstructing-pci-6-6
+
+## Industry Profiles
+
+- Trey Ford, Chief Strategy and Trust Officer at Bugcrowd (as of May 2026) (cisospotlights.com)
+  Link: https://www.cisospotlights.com/profiles/trey-ford
+- Trey Ford named CISO of Deepwatch (April 2024) (CISO Tribune)
+  Link: https://www.cisotribune.com/moves/deepwatch-trey-ford
+- Mind The Sec | Trey Ford (Mind The Sec)
+  Link: https://www.mindthesec.com.br/palestrantes-2025/trey-ford
+- Trey Ford, global security strategist, Rapid7 (SC Media)
+  Link: https://www.scworld.com/news/trey-ford-global-security-strategist-rapid7
+- Trey Ford's blog, 46 posts, Apr 2008 – Sep 2010 (Security Spin Control (personal blog))
+  Link: https://treyford.wordpress.com/
+- Introducing Trey Ford on PCI, What is a Web-Facing Application? (Jeremiah Grossman's blog)
+  Link: https://blog.jeremiahgrossman.com/2008/04/introducing-trey-ford-on-pci-what-is.html
+- Trey Ford (SC Media)
+  Link: https://www.scworld.com/contributor/trey-ford
+- Trey Ford | Proof of Verified Skills (Vetted Cyber Talent)
+  Link: http://www.vetted-cyber-talent.com/individuals/trey-ford/
+- Trey Ford, General Manager, Black Hat (Flickr)
+  Link: https://www.flickr.com/photos/blackhatevents/9416039591/
+- Trey Ford | IANS Faculty (IANS)
+  Link: https://www.ians.com/faculty/trey-ford
+- Trey Ford - LinkedIn, Twitter, Facebook (Mesh)
+  Link: https://me.sh/profile/trey-ford
+- Trey Ford - Executive Bio, Work History, and Contacts - Equilar ExecAtlas (people.equilar.com)
+  Link: https://people.equilar.com/bio/person/trey-ford-bugcrowd/27110071
+- Trey Ford (RSAC Conference)
+  Link: https://www.rsaconference.com/experts/trey-ford
+- Trey Ford, DeepWatch Inc: Profile and Biography (Bloomberg.com)
+  Link: https://www.bloomberg.com/profile/person/18056588
+- Trey Ford Bio – Bugcrowd Strategy & Trust (theofficialboard.com)
+  Link: https://www.theofficialboard.com/biography/trey-ford-19e79
+- Trey Ford - Executive Director, Deputy CISO at Vista Equity Partners - Wiza (wiza.co)
+  Link: https://wiza.co/d/vista-equity-partners/0e5d/trey-ford
+- Trey Ford on about.me (about.me)
+  Link: https://about.me/treyford
+
+---
+Generated: 2026-12-12
+Source: https://media.asktrey.com/data.json

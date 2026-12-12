@@ -4,6 +4,30 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Media - Trey Ford</title>
+<meta name="description" content="Media archive for Trey Ford: 480+ press appearances, speaking engagements, and published writing spanning cybersecurity leadership from 2008 to present.">
+<meta name="author" content="Trey Ford">
+<link rel="canonical" href="https://media.asktrey.com">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Media Archive - Trey Ford">
+<meta property="og:description" content="480+ press appearances, speaking engagements, and published writing spanning cybersecurity leadership from 2008 to present.">
+<meta property="og:url" content="https://media.asktrey.com">
+<meta property="og:site_name" content="Trey Ford">
+<meta property="og:image" content="https://www.bugcrowd.com/wp-content/uploads/2022/07/Trey-Ford-Website-Headshot.webp">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="400">
+<meta property="og:image:alt" content="Trey Ford headshot">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Media Archive - Trey Ford">
+<meta name="twitter:description" content="480+ press appearances, speaking engagements, and published writing spanning cybersecurity leadership.">
+<meta name="twitter:image" content="https://www.bugcrowd.com/wp-content/uploads/2022/07/Trey-Ford-Website-Headshot.webp">
+
+<!-- AI readability -->
+<meta name="robots" content="max-image-preview:large">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -24,8 +48,6 @@ a:hover{text-decoration:underline}
 
 .wrap{max-width:1200px;margin:0 auto;padding:0 24px}
 header{padding:40px 0 32px;border-bottom:1px solid var(--border)}
-header h1{font-size:1.6rem;font-weight:700;letter-spacing:-.02em}
-header h1 span{color:var(--text2);font-weight:400}
 header p{color:var(--text2);margin-top:6px;font-size:.92rem}
 .stats{display:flex;gap:24px;margin-top:16px;flex-wrap:wrap}
 .stat{background:var(--bg2);border:1px solid var(--border);border-radius:8px;padding:12px 18px;min-width:120px}
@@ -112,6 +134,18 @@ footer{border-top:1px solid var(--border);padding:24px 0;text-align:center;color
 .back-link{display:inline-flex;align-items:center;gap:6px;color:var(--text3);font-size:.8rem;margin-bottom:12px;transition:color .15s}
 .back-link:hover{color:var(--text);text-decoration:none}
 
+.hero{display:flex;gap:24px;align-items:center;margin-top:8px}
+.hero-photo{flex-shrink:0;width:80px;height:80px;border-radius:50%;overflow:hidden;border:2px solid var(--border2);background:var(--bg3)}
+.hero-photo img{width:100%;height:100%;object-fit:cover}
+.hero-info{flex:1;min-width:0}
+.hero-info h1{font-size:1.6rem;font-weight:700;letter-spacing:-.02em}
+.hero-info h1 span{color:var(--text2);font-weight:400}
+.hero-bio{color:var(--text2);font-size:.85rem;margin-top:4px;line-height:1.5}
+.hero-links{display:flex;gap:12px;margin-top:8px;flex-wrap:wrap}
+.hero-links a{color:var(--text3);font-size:.75rem;font-family:var(--mono);transition:color .15s;display:inline-flex;align-items:center;gap:4px}
+.hero-links a:hover{color:var(--accent);text-decoration:none}
+@media(max-width:768px){.hero-photo{width:64px;height:64px}}
+
 @media(max-width:768px){
   .wrap{padding:0 16px}
   header h1{font-size:1.3rem}
@@ -133,8 +167,20 @@ footer{border-top:1px solid var(--border);padding:24px 0;text-align:center;color
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
       asktrey.com
     </a>
-    <h1>Media <span>/ Trey Ford</span></h1>
-    <p>Press coverage, speaking engagements, and published writing</p>
+    <div class="hero">
+      <div class="hero-photo">
+        <img src="https://www.bugcrowd.com/wp-content/uploads/2022/07/Trey-Ford-Website-Headshot.webp" alt="Trey Ford">
+      </div>
+      <div class="hero-info">
+        <h1>Media <span>/ Trey Ford</span></h1>
+        <div class="hero-bio">Cybersecurity executive, speaker, and industry advisor. CSTO at Bugcrowd. Black Hat Review Board. IANS Faculty.</div>
+        <div class="hero-links">
+          <a href="https://asktrey.com">asktrey.com</a>
+          <a href="https://linkedin.com/in/treyford">LinkedIn</a>
+          <a href="https://media.asktrey.com/llms.txt">llms.txt</a>
+        </div>
+      </div>
+    </div>
     <div class="stats" id="stats"></div>
   </header>
 </div>

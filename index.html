@@ -93,6 +93,15 @@ select.filter-select:focus{border-color:var(--accent)}
 
 .expand-row td{background:var(--bg2);padding:16px 20px;border-bottom:1px solid var(--border)}
 .expand-content{font-size:.85rem;line-height:1.6}
+.expand-detail{display:flex;gap:16px;align-items:flex-start}
+.expand-thumb{flex-shrink:0;width:200px;border-radius:6px;overflow:hidden;background:var(--bg3)}
+.expand-thumb a{display:block;position:relative}
+.expand-thumb img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover}
+.expand-thumb .play-btn{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.35);opacity:0;transition:opacity .2s}
+.expand-thumb a:hover .play-btn{opacity:1}
+.expand-thumb .play-btn svg{width:36px;height:36px;filter:drop-shadow(0 1px 3px rgba(0,0,0,.4))}
+.expand-text{flex:1;min-width:0}
+@media(max-width:640px){.expand-detail{flex-direction:column}.expand-thumb{width:100%;max-width:280px}}
 .expand-content .quote-block{background:var(--bg3);border-left:3px solid var(--accent);padding:12px 16px;border-radius:0 6px 6px 0;margin:8px 0;color:var(--text);font-style:italic}
 .expand-content .meta{color:var(--text3);font-size:.8rem;margin-top:8px}
 .expand-content .meta span{margin-right:16px}
@@ -160,6 +169,7 @@ async function loadData() {
 let state={section:'press',search:'',sort:{col:'d',dir:'desc'},filters:{employer:'',year:'',outlet:''},page:1,perPage:50,expandedRow:null};
 
 function esc(s){if(!s)return '';const d=document.createElement('div');d.textContent=s;return d.innerHTML}
+function getYtId(url){if(!url)return null;const m=url.match(/(?:youtube\.com\/watch\?v=|youtu\.be\/|youtube\.com\/embed\/)([a-zA-Z0-9_-]{11})/);return m?m[1]:null}
 
 function formatDate(d){
   if(!d)return '';
@@ -289,9 +299,21 @@ function renderTable(){
       html+='<tr class="expand-toggle" onclick="toggleExpand('+idx+')"><td class="col-date">'+formatDate(s.d)+'</td><td class="col-event">'+evCell+'</td><td class="col-title">'+esc(s.h)+'</td><td class="col-format">'+formatBadge(s.f)+'</td><td class="col-links">'+links+'</td></tr>';
       if(ex){
         html+='<tr class="expand-row"><td colspan="5"><div class="expand-content">';
-        if(s.su)html+='<div style="margin-bottom:8px;line-height:1.5">'+esc(s.su)+'</div>';
-        if(s.r)html+='<div class="meta"><span>'+esc(s.r)+'</span></div>';
-        if(s.t)html+='<div class="meta"><span>'+esc(s.t)+'</span></div>';
+        const ytId=getYtId(s.v);
+        if(ytId||s.su||s.r||s.t){
+          html+='<div class="expand-detail">';
+          if(ytId){
+            html+='<div class="expand-thumb"><a href="'+esc(s.v)+'" target="_blank" rel="noopener" onclick="event.stopPropagation()">';
+            html+='<img src="https://img.youtube.com/vi/'+esc(ytId)+'/hqdefault.jpg" alt="" loading="lazy">';
+            html+='<div class="play-btn"><svg viewBox="0 0 68 48"><path d="M66.5 7.7c-.8-2.9-3-5.2-5.9-6C55.3.2 34 .2 34 .2S12.7.2 7.4 1.7c-2.9.8-5.2 3-5.9 6C0 13 0 24 0 24s0 11 1.5 16.3c.8 2.9 3 5.2 5.9 6C12.7 47.8 34 47.8 34 47.8s21.3 0 26.6-1.5c2.9-.8 5.2-3 5.9-6C68 35 68 24 68 24s0-11-1.5-16.3z" fill="red"/><path d="M27 34l18-10-18-10z" fill="#fff"/></svg></div>';
+            html+='</a></div>';
+          }
+          html+='<div class="expand-text">';
+          if(s.su)html+='<div style="margin-bottom:8px;line-height:1.5">'+esc(s.su)+'</div>';
+          if(s.r)html+='<div class="meta"><span>'+esc(s.r)+'</span></div>';
+          if(s.t)html+='<div class="meta"><span>'+esc(s.t)+'</span></div>';
+          html+='</div></div>';
+        }
         html+='</div></td></tr>';
       }
     }

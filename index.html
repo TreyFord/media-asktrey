@@ -650,7 +650,7 @@ themeToggle.addEventListener('click', () => {
   const cur = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
   applyTheme(cur);
 });
-applyTheme(localStorage.getItem('tf-theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
+applyTheme(localStorage.getItem('tf-theme') || 'light');
 
 function loadData(attempt){
   fetch('data.json', {cache:'no-store'}).then(r => {

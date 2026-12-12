@@ -4005,19 +4005,17 @@
       "title": "7 episodes: AI Just Gave Every Amateur Hacker Weapon-Grade Skills; AI Just Made Every Hacker 1,000x Faster; The #1 Reason CISOs Fail; CISOs Who Say No to AI Are Getting Replaced; Everyone's a Hacker Now; AI Slop Is Drowning Bug Bounties; Why Every Company Needs an AI That's Willing to Misbehave",
       "format": "Video podcast series",
       "status": "Verified",
-      "video": "1 · 2 · 3 · 4 · 5 · 6 · 7",
-      "role": "CSTO, Bugcrowd",
-      "notes": "New from Casey's file. Posted Nov 7–16, 2026; likely segments of one recorded conversation."
+      "video": "https://www.youtube.com/watch?v=CiZ2uXtwIx8",
+      "role": "CSTO, Bugcrowd"
     },
     {
       "date": "2026-11-03",
       "event": "Bugcrowd video",
       "title": "Checkmate: What Chess Teaches Us About Preemptive Security (with Dani Woolf)",
-      "format": "Video conversation",
+      "format": "Video interview",
       "status": "Verified",
-      "video": "YouTube",
-      "role": "CSTO, Bugcrowd",
-      "notes": "Companion to your Nov 2026 blog post."
+      "video": "https://www.youtube.com/watch?v=JWDwmYTCQ-A",
+      "role": "CSTO, Bugcrowd"
     },
     {
       "date": "2026-11",
@@ -4025,10 +4023,9 @@
       "title": "It's Not a Zero Day, It's Broken Thinking",
       "format": "Conference talk",
       "status": "Verified",
-      "video": "YouTube",
-      "proof": "Event channel video",
+      "video": "https://www.youtube.com/watch?v=lzU9L8hYGSw",
       "role": "CSTO, Bugcrowd",
-      "notes": "Video posted 2026-11-13 by CYBRSECMedia. Agenda page not yet found."
+      "proof": "https://www.youtube.com/watch?v=lzU9L8hYGSw"
     },
     {
       "date": "2026-10-29",
@@ -4036,10 +4033,9 @@
       "title": "Accelerating Code Fixes (with Guy Arazi, Pi Security)",
       "format": "Webinar",
       "status": "Verified",
-      "video": "YouTube (Pi Security)",
-      "proof": "infosec-conferences listing",
+      "video": "https://www.youtube.com/watch?v=6lGt1_IzzMs",
       "role": "CSTO, Bugcrowd",
-      "notes": "Recording posted 2026-12-09 by Pi Security as \"Pi x Bugcrowd | Less Time Between 'Good Catch' and 'Fixed'\" (23 min). Not in the dossier."
+      "proof": "https://infosec-conferences.com/event/20261029-accelerating-code-fixes/"
     },
     {
       "date": "2026-09-29",
@@ -4047,9 +4043,9 @@
       "title": "The Unseen Impacts of AI on Vulnerability Research",
       "format": "Podcast",
       "status": "Verified",
-      "video": "YouTube",
-      "proof": "Episode page",
-      "role": "CSTO, Bugcrowd"
+      "video": "https://www.youtube.com/watch?v=eGEbHW6B8Gs",
+      "role": "CSTO, Bugcrowd",
+      "proof": "https://packetpushers.net/podcasts/packet-protector/pp128-the-unseen-impacts-of-ai-on-vulnerability-research/"
     },
     {
       "date": "2026-08-18",
@@ -4057,9 +4053,8 @@
       "title": "From Black Hat to AI: How Cybersecurity Is Changing",
       "format": "Podcast",
       "status": "Verified",
-      "proof": "Episode page",
       "role": "CSTO, Bugcrowd",
-      "notes": "Audio only (SoundCloud)."
+      "proof": "https://zerotrustforum.net/no-trust-podcast-trey-ford-from-blackhat-to-aihow-cybersecurity-is-changing"
     },
     {
       "date": "2026-08",
@@ -4067,8 +4062,8 @@
       "title": "Judge",
       "format": "Event role",
       "status": "Verified",
-      "proof": "Spotlight page",
-      "role": "CSTO, Bugcrowd"
+      "role": "CSTO, Bugcrowd",
+      "proof": "https://www.blackhat.com/us-26/spotlight.html"
     },
     {
       "date": "2026-06-09",
@@ -4076,9 +4071,9 @@
       "title": "The Bugpocalypse Is Here: AI, Security & the Future of Software",
       "format": "Podcast",
       "status": "Verified",
-      "video": "YouTube",
-      "proof": "Episode summary · Apple Podcasts",
-      "role": "CSTO, Bugcrowd"
+      "video": "https://www.youtube.com/watch?v=_RR-Ka0G7fE",
+      "role": "CSTO, Bugcrowd",
+      "proof": "https://podwise.ai/episodes/8799901"
     },
     {
       "date": "2026-05-14",
@@ -4086,9 +4081,8 @@
       "title": "Changing Face of Bug Hunting (with Daniel Cuthbert)",
       "format": "Webcast",
       "status": "Verified",
-      "proof": "Black Hat webcast page",
       "role": "CSTO, Bugcrowd",
-      "notes": "Date taken from the page URL. No on-demand recording link on the page. (The page heading has a typo: \"Big Hunting\".)"
+      "proof": "https://blackhat.com/html/webcast/05142026.html"
     },
     {
       "date": "2026-03-17",
@@ -4096,9 +4090,9 @@
       "title": "How Ethical Hackers Help Federal Agencies Find Hidden Cyber Vulnerabilities",
       "format": "Podcast",
       "status": "Verified",
-      "video": "YouTube · Alt upload",
-      "proof": "Episode page · Oakmont Group",
-      "role": "CSTO, Bugcrowd"
+      "video": "https://www.youtube.com/watch?v=FxYMnJpgX8g",
+      "role": "CSTO, Bugcrowd",
+      "proof": "https://sites.libsyn.com/403772/website/how-ethical-hackers-help-federal-agencies-find-hidden-cyber-vulnerabilities"
     },
     {
       "date": "2026-01-30",
@@ -4106,9 +4100,8 @@
       "title": "Software Supply Chain Security Tabletop Exercise",
       "format": "Moderator",
       "status": "Promo only",
-      "video": "Promo (YouTube)",
-      "role": "CSTO, Bugcrowd",
-      "notes": "New from Casey's file. Promo video posted Jan 14, 2026 names you as featured moderator."
+      "video": "https://www.youtube.com/watch?v=l5BxepqDNx0",
+      "role": "CSTO, Bugcrowd"
     },
     {
       "date": "2026",
@@ -4117,8 +4110,7 @@
       "format": "Conference talk",
       "status": "Verified",
       "slides": "Deck on file (29 slides, public version; cleared by Trey for publishing)",
-      "role": "CSTO, Bugcrowd",
-      "notes": "Confirmed by Trey, who shared the deck on 2026-12-10. SIRAcon keeps content inside its member community, so there's no public agenda. Trey cleared the public version of the deck for the media site."
+      "role": "CSTO, Bugcrowd"
     },
     {
       "date": "2026",
@@ -4126,9 +4118,8 @@
       "title": "Trust Is the Attack Surface: Next-Gen Supply Chain Threats in FinTech's Extended Enterprise",
       "format": "Moderator",
       "status": "Listing only",
-      "proof": "Luma event page",
       "role": "CSTO, Bugcrowd",
-      "notes": "New from Casey's file. Date not shown on the page."
+      "proof": "https://luma.com/PeerExchange"
     },
     {
       "date": "2025-12-04",
@@ -4136,9 +4127,8 @@
       "title": "CVE-2025-55182 (React Server Components RCE)",
       "format": "Video",
       "status": "Verified",
-      "video": "YouTube",
-      "role": "CISO Americas, Bugcrowd",
-      "notes": "Not in the dossier."
+      "video": "https://www.youtube.com/watch?v=pUDEpmMRkyQ",
+      "role": "CISO Americas, Bugcrowd"
     },
     {
       "date": "2025-12-02",
@@ -4146,7 +4136,7 @@
       "title": "The Hacklore Project (with Casey Ellis)",
       "format": "Video",
       "status": "Verified",
-      "video": "YouTube",
+      "video": "https://www.youtube.com/watch?v=NOfVZNM1TuE",
       "role": "CISO Americas, Bugcrowd"
     },
     {
@@ -4155,9 +4145,8 @@
       "title": "Judge",
       "format": "Event role",
       "status": "Verified",
-      "proof": "Spotlight page",
       "role": "CISO, Bugcrowd",
-      "notes": "New from Casey's file."
+      "proof": "https://blackhat.com/archive/europe/2025/spotlight.html"
     },
     {
       "date": "2025-10-26",
@@ -4165,9 +4154,8 @@
       "title": "What Can the Crowd Do for You? Cybersecurity Strength in Numbers",
       "format": "Webinar",
       "status": "Verified",
-      "video": "YouTube",
-      "role": "CSTO, Bugcrowd",
-      "notes": "New from Casey's file."
+      "video": "https://www.youtube.com/watch?v=KhO2Srw5Iq0",
+      "role": "CSTO, Bugcrowd"
     },
     {
       "date": "2025-10-23",
@@ -4175,9 +4163,8 @@
       "title": "CISO vs vCISO (with David Doyle, Dani Woolf)",
       "format": "Panel",
       "status": "Verified",
-      "video": "YouTube",
-      "role": "CISO Americas, Bugcrowd",
-      "notes": "Not in the dossier. Event confirmed by Trey; video posted by CYBRSECMedia."
+      "video": "https://www.youtube.com/watch?v=qCV2sugKd6c",
+      "role": "CISO Americas, Bugcrowd"
     },
     {
       "date": "2025-10-14",
@@ -4185,9 +4172,9 @@
       "title": "Trey Ford on the Mind of CISOs",
       "format": "Podcast",
       "status": "Verified",
-      "video": "YouTube",
-      "proof": "Episode page",
-      "role": "CISO Americas, Bugcrowd"
+      "video": "https://www.youtube.com/watch?v=lKB1MhIFaEI",
+      "role": "CISO Americas, Bugcrowd",
+      "proof": "https://dtsr.buzzsprout.com/2153215/episodes/18007520-dtsr-episode-675-trey-ford-on-the-mind-of-cisos"
     },
     {
       "date": "2025-09-25",
@@ -4195,7 +4182,7 @@
       "title": "Interview with Trey Ford, CISO, Bugcrowd",
       "format": "Video interview",
       "status": "Verified",
-      "video": "YouTube",
+      "video": "https://www.youtube.com/watch?v=ilozoagWDto",
       "role": "CISO Americas, Bugcrowd"
     },
     {
@@ -4204,9 +4191,8 @@
       "title": "CISO Risk Management: Building a Culture of Objective Feedback",
       "format": "Video interview",
       "status": "Verified",
-      "video": "YouTube",
-      "role": "CSTO, Bugcrowd",
-      "notes": "New from Casey's file."
+      "video": "https://www.youtube.com/watch?v=MMp6_h-3-kY",
+      "role": "CSTO, Bugcrowd"
     },
     {
       "date": "2025-09",
@@ -4214,9 +4200,8 @@
       "title": "Praxis of Objectivity",
       "format": "Keynote (Trends track) + Meet & Greet",
       "status": "Verified",
-      "proof": "Speaker page · Speaker announcement",
       "role": "CISO Americas, Bugcrowd",
-      "notes": "Dossier had no title. No recording found."
+      "proof": "https://www.mindthesec.com.br/palestrantes-2025/trey-ford"
     },
     {
       "date": "2025-09",
@@ -4224,8 +4209,8 @@
       "title": "Trey Ford on Research, Risk, and the Rise of Agentic AI",
       "format": "Podcast",
       "status": "Verified",
-      "proof": "Episode page",
-      "role": "CISO Americas, Bugcrowd"
+      "role": "CISO Americas, Bugcrowd",
+      "proof": "https://www.buzzsprout.com/2497520/episodes/17775455-chasing-entropy-podcast-020-trey-ford-on-research-risk-and-the-rise-of-agentic-ai"
     },
     {
       "date": "2025-08",
@@ -4233,9 +4218,9 @@
       "title": "Judge",
       "format": "Event role",
       "status": "Verified",
-      "video": "Competition video",
-      "proof": "Spotlight page",
-      "role": "CISO, Bugcrowd"
+      "video": "https://www.youtube.com/watch?v=FLCb1SHIrtk",
+      "role": "CISO, Bugcrowd",
+      "proof": "https://www.blackhat.com/us-25/spotlight.html"
     },
     {
       "date": "2025-06-26",
@@ -4243,7 +4228,7 @@
       "title": "From Chaos to Clarity: How to Modernize Vulnerability Management",
       "format": "Webinar",
       "status": "Verified",
-      "video": "YouTube",
+      "video": "https://www.youtube.com/watch?v=Bek7Y_AH7v4",
       "role": "CISO, Bugcrowd"
     },
     {
@@ -4252,9 +4237,8 @@
       "title": "Proactive security builds trust (\"Winning brands prove it\")",
       "format": "Webinar",
       "status": "Promo only",
-      "proof": "Bugcrowd post on X",
       "role": "CISO, Bugcrowd",
-      "notes": "Not in the dossier. Exact title and recording not found."
+      "proof": "https://x.com/Bugcrowd/status/1918421513889255724"
     },
     {
       "date": "2025-05-27",
@@ -4262,9 +4246,8 @@
       "title": "Why Global Cybersecurity Standards Matter (with Casey Ellis)",
       "format": "Video",
       "status": "Verified",
-      "video": "YouTube",
-      "role": "CISO, Bugcrowd",
-      "notes": "Not in the dossier."
+      "video": "https://www.youtube.com/watch?v=4U0sBksBaWI",
+      "role": "CISO, Bugcrowd"
     },
     {
       "date": "2025-05-16",
@@ -4272,9 +4255,8 @@
       "title": "The Modern CISO: Redefining What Cyber Leadership Looks Like",
       "format": "Video podcast",
       "status": "Verified",
-      "video": "YouTube",
-      "role": "CISO, Bugcrowd",
-      "notes": "New from Casey's file."
+      "video": "https://www.youtube.com/watch?v=SZIhjx18-3o",
+      "role": "CISO, Bugcrowd"
     },
     {
       "date": "2025-04-22",
@@ -4282,9 +4264,8 @@
       "title": "The Wisdom of Crowds: Why Crowdsourcing Is a Game Changer for Cybersecurity",
       "format": "Podcast",
       "status": "Verified",
-      "proof": "Episode page",
       "role": "CISO, Bugcrowd",
-      "notes": "New from Casey's file."
+      "proof": "https://www.cisonomics.com/2273767/episodes/17018824-spotlight-e24-the-wisdom-of-crowds-why-crowdsourcing-is-a-game-changer-for-cybersecurity"
     },
     {
       "date": "2025-03-07",
@@ -4292,9 +4273,9 @@
       "title": "Breaking Down H.R. 872 (with Casey Ellis)",
       "format": "Video",
       "status": "Verified",
-      "video": "YouTube",
-      "proof": "Bugcrowd blog",
-      "role": "CISO Americas, Bugcrowd"
+      "video": "https://www.youtube.com/watch?v=BVL2a2p_NRw",
+      "role": "CISO Americas, Bugcrowd",
+      "proof": "https://www.bugcrowd.com/blog/what-you-need-to-know-about-h-r-872/"
     },
     {
       "date": "2025-02-19",
@@ -4302,9 +4283,9 @@
       "title": "Defending Farmville with Trey Ford",
       "format": "Podcast",
       "status": "Verified",
-      "video": "YouTube",
-      "proof": "Episode page",
-      "role": "CISO, Bugcrowd"
+      "video": "https://www.youtube.com/watch?v=L1QCxrO3W0w",
+      "role": "CISO, Bugcrowd",
+      "proof": "https://www.buzzsprout.com/2215185/episodes/16650986-defending-farmville-with-trey-ford"
     },
     {
       "date": "2025-02-13",
@@ -4312,9 +4293,9 @@
       "title": "CFAA and Thought Crime (with Casey Ellis)",
       "format": "Video",
       "status": "Verified",
-      "video": "YouTube",
-      "proof": "Bugcrowd blog",
-      "role": "CISO Americas, Bugcrowd"
+      "video": "https://www.youtube.com/watch?v=09JDmb858L4",
+      "role": "CISO Americas, Bugcrowd",
+      "proof": "https://www.bugcrowd.com/blog/bugcrowd-security-flash-cfaa-and-thought-crime/"
     },
     {
       "date": "2025-01-16",
@@ -4322,9 +4303,8 @@
       "title": "Salt Typhoon (with Casey Ellis)",
       "format": "Video",
       "status": "Verified",
-      "video": "YouTube",
-      "role": "CISO Americas, Bugcrowd",
-      "notes": "Not in the dossier."
+      "video": "https://www.youtube.com/watch?v=dGZh10ZUdXI",
+      "role": "CISO Americas, Bugcrowd"
     },
     {
       "date": "2024-10",
@@ -4332,10 +4312,9 @@
       "title": "A CISO's First Principal Analysis of Incentive Alignment",
       "format": "Conference talk",
       "status": "Verified",
-      "video": "YouTube",
-      "proof": "CYBR.SEC.Media page",
+      "video": "https://www.youtube.com/watch?v=Of__3JR3NWM",
       "role": "CISO, Bugcrowd",
-      "notes": "Video posted 2024-10-04 by CYBRSECMedia."
+      "proof": "https://www.cybrsecmedia.com/a-cisos-first-principal-analysis-of-incentive-alignment/"
     },
     {
       "date": "2024-08",
@@ -4343,9 +4322,8 @@
       "title": "Judge",
       "format": "Event role",
       "status": "Verified",
-      "proof": "Spotlight page · Dark Reading",
       "role": "CISO & advisor",
-      "notes": "New from Casey's file."
+      "proof": "https://blackhat.com/archive/usa/2024/spotlight.html"
     },
     {
       "date": "2024-07-30",
@@ -4353,10 +4331,9 @@
       "title": "Co-host reacting to live vendor demos: RunReveal, Thinkst, Vigilocity, Pellonium, RAD Security, Nucleus, MirrorTab, Hypori, BigID, Reach Security, Push Security, Keep Aware, Scythe",
       "format": "Video podcast series",
       "status": "Verified",
-      "video": "RunReveal · Thinkst · Vigilocity · Pellonium · RAD Security · Nucleus · MirrorTab · Hypori · BigID · Reach · Push · Keep Aware · Scythe",
-      "proof": "Spotify episode (Scythe)",
+      "video": "https://www.youtube.com/watch?v=rrfw7fct-Rg",
       "role": "CISO & advisor; then CISO Americas, Bugcrowd",
-      "notes": "Expanded from Casey's file: one row for the whole series instead of 13 near-identical rows. Each episode is also on Spotify."
+      "proof": "https://podcasters.spotify.com/pod/show/rsnake/episodes/Demo-Day---Scythe-e2tjdsq"
     },
     {
       "date": "2024-07-10",
@@ -4364,9 +4341,8 @@
       "title": "A Rundown of the SIEM Marketplace & Recent Consolidations",
       "format": "Video podcast",
       "status": "Verified",
-      "video": "YouTube",
-      "role": "CISO, Deepwatch",
-      "notes": "New from Casey's file."
+      "video": "https://www.youtube.com/watch?v=VRYi8iWDCqU",
+      "role": "CISO, Deepwatch"
     },
     {
       "date": "2024-04-10",
@@ -4374,9 +4350,8 @@
       "title": "Artificial Intelligence & Machine Learning in Cybersecurity",
       "format": "Video podcast",
       "status": "Verified",
-      "video": "YouTube",
-      "role": "CISO, Deepwatch",
-      "notes": "New from Casey's file."
+      "video": "https://www.youtube.com/watch?v=2-SU-o7EZXg",
+      "role": "CISO, Deepwatch"
     },
     {
       "date": "2024-02-29",
@@ -4384,9 +4359,8 @@
       "title": "Hacking Leadership: Unlocking Cybersecurity Secrets with CISO Trey Ford",
       "format": "Video podcast",
       "status": "Verified",
-      "video": "YouTube",
-      "role": "CISO, Deepwatch",
-      "notes": "Not in the dossier."
+      "video": "https://www.youtube.com/watch?v=r62A58s9AJE",
+      "role": "CISO, Deepwatch"
     },
     {
       "date": "2024",
@@ -4394,9 +4368,8 @@
       "title": "A CISO's First Principal Analysis of Incentive Alignment",
       "format": "Keynote + post-keynote interview",
       "status": "Partly verified",
-      "video": "Interview (YouTube)",
-      "role": "CISO, Bugcrowd",
-      "notes": "Interview video confirms the keynote. Keynote recording and agenda not found."
+      "video": "https://www.youtube.com/watch?v=e9R_7PW-qzE",
+      "role": "CISO, Bugcrowd"
     },
     {
       "date": "2023-08",
@@ -4404,9 +4377,8 @@
       "title": "Judge",
       "format": "Event role",
       "status": "Verified",
-      "proof": "Spotlight page · Dark Reading",
       "role": "Deputy CISO, Vista Equity Partners",
-      "notes": "New from Casey's file."
+      "proof": "https://blackhat.com/archive/usa/2023/spotlight.html"
     },
     {
       "date": "2022-08-09",
@@ -4414,9 +4386,8 @@
       "title": "Advisory Panel Lock Note (with Wendy Nather, Saša Zdjelar, Justine Bone)",
       "format": "Panel",
       "status": "Verified",
-      "proof": "CISO Summit agenda",
       "role": "Deputy CISO, Vista Equity Partners",
-      "notes": "Not in the dossier. You are also on the CISO Summit advisory board pages 2019–2024."
+      "proof": "https://blackhat.com/archive/usa/2022/ciso-summit.html"
     },
     {
       "date": "2021-03-24",
@@ -4424,9 +4395,9 @@
       "title": "Platform Security: PaaS & Hosting",
       "format": "Video podcast",
       "status": "Verified",
-      "video": "YouTube",
-      "proof": "SC Media episode",
-      "role": "Head of Trust, Heroku"
+      "video": "https://www.youtube.com/watch?v=huHXhKHVm84",
+      "role": "Head of Trust, Heroku",
+      "proof": "https://www.scworld.com/podcast-episode/1899-wet-your-beak-esw-221"
     },
     {
       "date": "2020-11-19",
@@ -4434,9 +4405,8 @@
       "title": "Special Episode: Health Metrics at Scale",
       "format": "Podcast (co-host)",
       "status": "Verified",
-      "proof": "Episode page",
       "role": "Head of Trust, Heroku",
-      "notes": "New from Casey's file."
+      "proof": "https://www.heroku.com/codeish-podcasts/special-episode-health-metrics-at-scale/"
     },
     {
       "date": "2019-11",
@@ -4444,9 +4414,8 @@
       "title": "Public Cloud Security 101: A Primer (with Jamie Arlen)",
       "format": "Conference session (Architect Theater)",
       "status": "Verified",
-      "proof": "Heroku at Dreamforce 2019",
       "role": "Head of Trust, Heroku",
-      "notes": "Added in the 2026-12-10 enrichment pass. Dreamforce 2019 ran Nov 19–22; the page gives no session date. Recording not found."
+      "proof": "https://www.heroku.com/dreamforce/2019"
     },
     {
       "date": "2019-11",
@@ -4454,9 +4423,8 @@
       "title": "Compliance Audits Made Easy with Heroku (with Jake Silzer)",
       "format": "Conference session",
       "status": "Verified",
-      "proof": "Heroku at Dreamforce 2019",
       "role": "Head of Trust, Heroku",
-      "notes": "Added in the 2026-12-10 enrichment pass. Same page as the session above. Recording not found."
+      "proof": "https://www.heroku.com/dreamforce/2019"
     },
     {
       "date": "2019–20",
@@ -4464,9 +4432,8 @@
       "title": "Review Board member; Speaker Coach; USA CISO Summit Advisory Board (2019–2024)",
       "format": "Event role",
       "status": "Verified",
-      "proof": "Review Board · Speaker coaches · CISO Summit 2019",
       "role": "Various",
-      "notes": "Roles, not talks. Listed once here so they aren't repeated per year."
+      "proof": "https://blackhat.com/review-board.html"
     },
     {
       "date": "2019-08-06",
@@ -4474,9 +4441,8 @@
       "title": "Effective Leadership Development",
       "format": "Podcast (co-host)",
       "status": "Verified",
-      "proof": "Episode page",
       "role": "Head of Trust, Heroku",
-      "notes": "New from Casey's file."
+      "proof": "https://www.heroku.com/codeish-podcasts/28-effective-leadership-development/"
     },
     {
       "date": "2017-02",
@@ -4484,10 +4450,9 @@
       "title": "Cloud Security Assessments: You're Doing It Wrong! (with Bill Burns, Cory Scott, Jim Trovato)",
       "format": "Panel",
       "status": "Verified",
-      "video": "YouTube",
-      "proof": "RSAC library",
+      "video": "https://www.youtube.com/watch?v=giB5D1qacaA",
       "role": "Head of Trust, Heroku",
-      "notes": "Dossier calls it a presentation; it was a panel."
+      "proof": "https://www.rsaconference.com/library/presentation/usa/2017/cloud-security-assessments-youre-doing-it-wrong-3"
     },
     {
       "date": "2016",
@@ -4495,10 +4460,9 @@
       "title": "Keynote",
       "format": "Keynote",
       "status": "Verified",
-      "video": "YouTube",
-      "proof": "RVAsec video page",
+      "video": "https://www.youtube.com/watch?v=7u7LUTRa52M",
       "role": "Global Security Strategist, Rapid7",
-      "notes": "Title not given on the event page."
+      "proof": "https://rvasec.com/rva5ec-videos-trey-ford-keynote/"
     },
     {
       "date": "2015-10-21",
@@ -4506,9 +4470,8 @@
       "title": "Maturing InfoSec: Lessons from Aviation on Information Sharing",
       "format": "Keynote",
       "status": "Verified",
-      "proof": "SecTor archive · eWeek coverage",
       "role": "Global Security Strategist, Rapid7",
-      "notes": "Dossier says ~2016–17 and \"Winging It\". Records show Oct 2015 and this title."
+      "proof": "https://blackhat.com/archive/sector/presentations.html"
     },
     {
       "date": "2015-10",
@@ -4516,9 +4479,8 @@
       "title": "Maturing InfoSec: Lessons from Aviation on Information Sharing",
       "format": "Conference talk",
       "status": "Verified",
-      "video": "YouTube (Irongeek)",
-      "role": "Global Security Strategist, Rapid7",
-      "notes": "Not in the dossier. Same talk as SecTor."
+      "video": "https://www.youtube.com/watch?v=HedJr7i8WIk",
+      "role": "Global Security Strategist, Rapid7"
     },
     {
       "date": "2015-09-09",
@@ -4526,10 +4488,9 @@
       "title": "VERIS: Threat Actors; VERIS: Threat Actions",
       "format": "Training video",
       "status": "Verified",
-      "video": "Threat Actors · Threat Actions",
-      "proof": "VERIS framework page",
+      "video": "https://www.youtube.com/watch?v=STJ87WszpLY",
       "role": "Global Security Strategist, Rapid7",
-      "notes": "New from Casey's file."
+      "proof": "https://verisframework.org/webapp.html"
     },
     {
       "date": "2015-08-06",
@@ -4537,9 +4498,8 @@
       "title": "Wassenaar and Black Hat (feature interview)",
       "format": "Podcast",
       "status": "Verified",
-      "proof": "Episode page",
       "role": "Global Security Strategist, Rapid7",
-      "notes": "New from Casey's file."
+      "proof": "https://risky.biz/RB377/"
     },
     {
       "date": "2015-08-05",
@@ -4547,9 +4507,8 @@
       "title": "Panel: Getting It Right: Straight Talk on Threat & Information Sharing (with Kevin Bankston, Rebekah Brown, Brian Engle, Mark Hammell)",
       "format": "Panel",
       "status": "Verified",
-      "proof": "Black Hat briefings page · Rapid7 schedule · InfoconDB",
       "role": "Global Security Strategist, Rapid7",
-      "notes": "Dossier lists this as a briefing and, separately, as a New America panel. Trey believes they're the same session (Kevin Bankston ran New America's program), so it's one entry here."
+      "proof": "https://www.blackhat.com/us-15/briefings.html#panel-getting-it-right-straight-talk-on-threat-and-information-sharing"
     },
     {
       "date": "2015-05-28",
@@ -4557,9 +4516,8 @@
       "title": "AFF Leak and Exporting Backdoors (featured guest)",
       "format": "Video podcast",
       "status": "Verified",
-      "video": "YouTube",
-      "role": "Global Security Strategist, Rapid7",
-      "notes": "New from Casey's file."
+      "video": "https://www.youtube.com/watch?v=PJedScw-lco",
+      "role": "Global Security Strategist, Rapid7"
     },
     {
       "date": "2015-04-23",
@@ -4567,9 +4525,8 @@
       "title": "We Have Met the Future of Security and It Is Us",
       "format": "Session",
       "status": "Vendor listing only",
-      "proof": "Rapid7 RSA 2015 schedule",
       "role": "Global Security Strategist, Rapid7",
-      "notes": "Not in the dossier."
+      "proof": "https://information.rapid7.com/see-rapid7-at-rsa-2015.html"
     },
     {
       "date": "2015-04-22",
@@ -4577,9 +4534,8 @@
       "title": "Internet of Threats: What's Really Connected to the Net and Why You Care",
       "format": "Session",
       "status": "Vendor listing only",
-      "proof": "Rapid7 RSA 2015 schedule",
       "role": "Global Security Strategist, Rapid7",
-      "notes": "Not in the dossier."
+      "proof": "https://information.rapid7.com/see-rapid7-at-rsa-2015.html"
     },
     {
       "date": "2015-04-21",
@@ -4587,9 +4543,8 @@
       "title": "The CISO Reporting Project",
       "format": "Session",
       "status": "Vendor listing only",
-      "proof": "Rapid7 RSA 2015 schedule",
       "role": "Global Security Strategist, Rapid7",
-      "notes": "Not in the dossier."
+      "proof": "https://information.rapid7.com/see-rapid7-at-rsa-2015.html"
     },
     {
       "date": "2015-04-20",
@@ -4597,9 +4552,8 @@
       "title": "Information Security Leadership Development: Surviving as a Security Leader",
       "format": "Seminar",
       "status": "Vendor listing only",
-      "proof": "Rapid7 RSA 2015 schedule",
       "role": "Global Security Strategist, Rapid7",
-      "notes": "Not in the dossier. RSAC library page not found."
+      "proof": "https://information.rapid7.com/see-rapid7-at-rsa-2015.html"
     },
     {
       "date": "2015-04",
@@ -4607,9 +4561,8 @@
       "title": "Pondering the False Economy of Secrets",
       "format": "Opening talk",
       "status": "Verified",
-      "video": "YouTube (Irongeek)",
-      "role": "Global Security Strategist, Rapid7",
-      "notes": "Not in the dossier."
+      "video": "https://www.youtube.com/watch?v=cCotMFg4oG4",
+      "role": "Global Security Strategist, Rapid7"
     },
     {
       "date": "2015-02",
@@ -4617,9 +4570,8 @@
       "title": "Project Sonar: Scanning the Global Internet (talk), plus Threatpost interview",
       "format": "Conference talk + video interview",
       "status": "Verified",
-      "video": "Talk (Kaspersky) · Threatpost interview",
-      "role": "Global Security Strategist, Rapid7",
-      "notes": "Casey's file shows this was a full talk at #TheSAS2015, not just an interview."
+      "video": "https://www.youtube.com/watch?v=bAv3Whgw5PI",
+      "role": "Global Security Strategist, Rapid7"
     },
     {
       "date": "2014-08-15",
@@ -4627,9 +4579,8 @@
       "title": "Hacker Summer Camp (coordinated and responsible disclosure)",
       "format": "Video interview",
       "status": "Verified",
-      "video": "YouTube",
-      "role": "Global Security Strategist, Rapid7",
-      "notes": "New from Casey's file."
+      "video": "https://www.youtube.com/watch?v=1QrJWdi6FUs",
+      "role": "Global Security Strategist, Rapid7"
     },
     {
       "date": "2014-08-06",
@@ -4637,9 +4588,8 @@
       "title": "Responsible Disclosure Roundtable: You Mad Bro?",
       "format": "Moderator",
       "status": "Verified",
-      "proof": "Roundtables page",
       "role": "Global Security Strategist, Rapid7",
-      "notes": "New from Casey's file."
+      "proof": "https://blackhat.com/us-14/roundtables.html"
     },
     {
       "date": "2014-08",
@@ -4647,11 +4597,10 @@
       "title": "The Big Chill: Legal Landmines that Stifle Security Research and How to Disarm Them (with Marcia Hofmann, Kevin Bankston)",
       "format": "Briefing",
       "status": "Verified",
-      "video": "YouTube (Black Hat)",
-      "slides": "Slides PDF",
-      "proof": "Schedule PDF · Speaker page · InfoconDB",
+      "video": "https://www.youtube.com/watch?v=8UUIFyr-85Q",
+      "slides": "https://www.blackhat.com/docs/us-14/materials/us-14-Ford-Big-Chill.pdf",
       "role": "Global Security Strategist, Rapid7",
-      "notes": "Dossier omits Kevin Bankston as a co-presenter."
+      "proof": "https://www.blackhat.com/docs/us-14/us-14-schedules.pdf"
     },
     {
       "date": "2014-07-09",
@@ -4659,9 +4608,8 @@
       "title": "The Evolving Role of the CSO",
       "format": "Video interview",
       "status": "Verified",
-      "video": "YouTube",
-      "role": "Global Security Strategist, Rapid7",
-      "notes": "New from Casey's file."
+      "video": "https://www.youtube.com/watch?v=GiwgO_zV4SE",
+      "role": "Global Security Strategist, Rapid7"
     },
     {
       "date": "2014-05",
@@ -4669,9 +4617,8 @@
       "title": "Phishing Threats (ITProPortal interview)",
       "format": "Video interview",
       "status": "Verified",
-      "video": "YouTube",
-      "role": "Global Security Strategist, Rapid7",
-      "notes": "Not in the dossier."
+      "video": "https://www.youtube.com/watch?v=Gzy4O6ZpuPE",
+      "role": "Global Security Strategist, Rapid7"
     },
     {
       "date": "2014-04-29",
@@ -4679,9 +4626,9 @@
       "title": "Virus! Malware! and Threats! Oh My!",
       "format": "Opening keynote",
       "status": "Verified",
-      "video": "YouTube",
-      "proof": "Computerworld · Rootshell recap",
-      "role": "Global Security Strategist, Rapid7"
+      "video": "https://www.youtube.com/watch?v=I2dV7d9OOvE",
+      "role": "Global Security Strategist, Rapid7",
+      "proof": "https://www.computerworld.com/article/1506696/bsides-london-2014.html"
     },
     {
       "date": "2014-04",
@@ -4689,9 +4636,8 @@
       "title": "Heartbleed War Room: Briefing, Strategy and Q&A (with Mark Schloesser)",
       "format": "Webinar",
       "status": "Verified",
-      "proof": "Rapid7 webcast page",
       "role": "Global Security Strategist, Rapid7",
-      "notes": "Added in the 2026-12-10 enrichment pass. Page lists you and Mark Schloesser as speakers but shows no date; month inferred from the Heartbleed disclosure (April 2014). Recording not found."
+      "proof": "https://information.rapid7.com/heartbleed-war-room.html"
     },
     {
       "date": "2014-04-04",
@@ -4699,9 +4645,8 @@
       "title": "Data Breach Suits Could Have Legs (interview on Rapid7's CFAA reform push)",
       "format": "Podcast",
       "status": "Verified",
-      "proof": "Episode page",
       "role": "Global Security Strategist, Rapid7",
-      "notes": "Found via Casey's file."
+      "proof": "https://risky.biz/RB316/"
     },
     {
       "date": "2014-02-24",
@@ -4709,9 +4654,8 @@
       "title": "Two sessions: \"Influencing Policy/Gov/Mainstream Media\" and \"Legislative Realities\"",
       "format": "Conference talks",
       "status": "Verified",
-      "proof": "InfoconDB · Network Security Podcast microcast",
       "role": "Global Security Strategist, Rapid7",
-      "notes": "Not in the dossier. Titles and date from InfoconDB (found 2026-12-11). The microcast was recorded right after the talk."
+      "proof": "https://infocondb.org/presenter/trey-ford"
     },
     {
       "date": "2014-02",
@@ -4719,9 +4663,8 @@
       "title": "Computer Fraud & Abuse Act (SecureNinjaTV interview)",
       "format": "Video interview",
       "status": "Verified",
-      "video": "YouTube",
-      "role": "Global Security Strategist, Rapid7",
-      "notes": "Not in the dossier."
+      "video": "https://www.youtube.com/watch?v=5WMVPHXhOCY",
+      "role": "Global Security Strategist, Rapid7"
     },
     {
       "date": "2014",
@@ -4729,9 +4672,8 @@
       "title": "Executive Reporting in the Age of Continuous Compromise",
       "format": "Conference talk",
       "status": "Verified",
-      "video": "YouTube",
-      "role": "Global Security Strategist, Rapid7",
-      "notes": "SIRAcon 2014 (Oct 9–10, Seattle): a regular session. The archived lineup lists the keynotes as Ali Samad-Khan and Doug Hubbard. The \"Power Panel SIRACon 2014\" video (youtube 4kRQ-krxC0k) names no panelists, so Trey's part in it is unconfirmed."
+      "video": "https://www.youtube.com/watch?v=8NlFC199pN0",
+      "role": "Global Security Strategist, Rapid7"
     },
     {
       "date": "2013-07-31",
@@ -4739,9 +4681,8 @@
       "title": "Day One Keynote: Gen. Keith Alexander, NSA (introduced with Jeff Moss; moderated audience Q&A)",
       "format": "Keynote host / moderator",
       "status": "Verified",
-      "proof": "Keynote transcript (American Rhetoric) · Black Hat announcement · InfoconDB",
       "role": "General Manager, Black Hat",
-      "notes": "Added in the 2026-12-10 enrichment pass. Transcript opens with Alexander thanking \"Trey and Jeff\" for the introduction; you ran the Q&A. Las Vegas Sun photo caption (press sheet) also names you as moderator. Full keynote video not yet found."
+      "proof": "https://www.americanrhetoric.com/speeches/keithalexanderblackhat2013.htm"
     },
     {
       "date": "2012-07-18",
@@ -4749,9 +4690,8 @@
       "title": "Inside Look at Black Hat 2012",
       "format": "Podcast interview",
       "status": "Verified",
-      "proof": "SC Media page",
       "role": "General Manager, Black Hat",
-      "notes": "New from Casey's file. Only Black Hat GM-era item so far."
+      "proof": "https://www.scworld.com/news/podcast-inside-look-at-black-hat-2012"
     },
     {
       "date": "2009-07-30",
@@ -4759,11 +4699,10 @@
       "title": "Mo' Money Mo' Problems: Making A LOT More Money on the Web the Black Hat Way (with Jeremiah Grossman)",
       "format": "Briefing",
       "status": "Verified",
-      "video": "YouTube",
-      "slides": "Slides PDF",
-      "proof": "Dark Reading",
+      "video": "https://www.youtube.com/watch?v=VJnabNjj3G4",
+      "slides": "https://www.blackhat.com/presentations/bh-usa-09/GROSSMAN/BHUSA09-Grossman-MoMoneyMoProblems-SLIDES.pdf",
       "role": "Director, Solutions Architecture, WhiteHat Security",
-      "notes": "Not in the dossier."
+      "proof": "https://www.darkreading.com/risk/more-money-more-web-scams"
     },
     {
       "date": "2009-03",
@@ -4771,9 +4710,8 @@
       "title": "Get Rich or Die Trying: Making Money on the Web the Black Hat Way (Jeremiah Grossman)",
       "format": "Conference talk",
       "status": "Partly verified",
-      "video": "YouTube",
-      "role": "Director, Solutions Architecture, WhiteHat Security",
-      "notes": "Added 2026-12-10 as a line item at your request. The recording lists only Grossman as speaker; your part is unconfirmed. You plan to follow up."
+      "video": "https://www.youtube.com/watch?v=MmMip2a6DtU",
+      "role": "Director, Solutions Architecture, WhiteHat Security"
     },
     {
       "date": "2009-03",
@@ -4781,9 +4719,8 @@
       "title": "PCI workshop (half-day, 3.5 hours)",
       "format": "Workshop",
       "status": "Verified",
-      "proof": "Your blog: Links for InfoSec World workshop",
       "role": "Director, Solutions Architecture, WhiteHat Security",
-      "notes": "Added in the WhiteHat-era dig, 2026-12-10. Dark Reading's Feb 2009 webinar announcement also lists you as a speaker at CSI 2008, OWASP NYC AppSec 2008 and ITW 2008; CSI and ITW 2008 sessions not yet found."
+      "proof": "https://treyford.wordpress.com/2009/03/11/links-for-infosec-world-workshop/"
     },
     {
       "date": "2009-02-25",
@@ -4791,9 +4728,8 @@
       "title": "Affordable Website Security for the Growing Business",
       "format": "Webinar",
       "status": "Announcement only",
-      "proof": "Dark Reading announcement",
       "role": "Director, Solutions Architecture, WhiteHat Security",
-      "notes": "Not in the dossier."
+      "proof": "https://www.darkreading.com/risk/whitehat-webinar-affordable-website-security-for-the-growing-business"
     },
     {
       "date": "2009-02",
@@ -4801,9 +4737,8 @@
       "title": "Get Rich or Die Trying: Making Money on the Web the Black Hat Way (with Jeremiah Grossman)",
       "format": "Briefing",
       "status": "Verified",
-      "proof": "Speakers page",
       "role": "Director, Solutions Architecture, WhiteHat Security",
-      "notes": "Title matched via the abstract in Casey's file. The YouTube video once linked here (SIMF8bp5-qg) is tagged Black Hat USA 2008 and went up Feb 10, 2009, before this event, so it moved to the BH USA 2008 row. No DC 2009 recording found."
+      "proof": "https://blackhat.com/html/bh-dc-09/bh-dc-09-speakers.html"
     },
     {
       "date": "2008 (like",
@@ -4811,9 +4746,8 @@
       "title": "Title unknown (web application security, possibly PCI)",
       "format": "Conference talk",
       "status": "Partly verified",
-      "proof": "Dark Reading speaker bio (Feb 2009)",
       "role": "Director, Solutions Architecture, WhiteHat Security",
-      "notes": "Added 2026-12-10. Only proof is your bio in a 2009 WhiteHat webinar announcement listing you as a speaker at CSI 2008. You recall it was on web app security, possibly PCI. Agenda and exact date not found; your blog doesn't mention it."
+      "proof": "https://www.darkreading.com/risk/whitehat-webinar-affordable-website-security-for-the-growing-business"
     },
     {
       "date": "2008-09-24",
@@ -4821,10 +4755,9 @@
       "title": "Get Rich or Die Trying: Making Money on the Web, the Black Hat Way (with Tom Brennan, Jeremiah Grossman)",
       "format": "Conference talk",
       "status": "Verified",
-      "video": "YouTube",
-      "proof": "OWASP agenda",
+      "video": "https://www.youtube.com/watch?v=ickrJcB6mxM",
       "role": "Director, Solutions Architecture, WhiteHat Security",
-      "notes": "Not in the dossier."
+      "proof": "https://wiki.owasp.org/index.php/OWASP_NYC_AppSec_2008_Conference"
     },
     {
       "date": "2008-08",
@@ -4832,11 +4765,10 @@
       "title": "Get Rich or Die Trying: Making Money on the Web, the Black Hat Way (with Jeremiah Grossman)",
       "format": "Briefing",
       "status": "Verified",
-      "video": "YouTube (Grossman, 55 min) · Help Net Security post",
-      "slides": "Slides PDF",
-      "proof": "BH USA 2008 archive · Dark Reading recap · SC Media recap",
+      "video": "https://www.youtube.com/watch?v=SIMF8bp5-qg",
+      "slides": "https://blackhat.com/presentations/bh-usa-08/Grossman/bh-usa-08-grossman-evans-getrich.pdf",
       "role": "Director, Solutions Architecture, WhiteHat Security",
-      "notes": "Web 2.0 track. You're on stage with Grossman in the video (confirmed by you 2026-12-10); its description includes both bios and tags it Black Hat USA 2008. Slides PDF is credited to Grossman and Arian Evans. Dark Reading, SC Media and eWeek also report you co-presented (you demoed the ticket-scalping attack)."
+      "proof": "https://blackhat.com/html/bh-usa-08/bh-usa-08-archive.html"
     },
     {
       "date": "2008-07",
@@ -4844,10 +4776,9 @@
       "title": "Business Logic Vulnerabilities",
       "format": "Chapter talk",
       "status": "Verified",
-      "slides": "Slides PDF",
-      "proof": "Your blog: Good times in Toronto",
+      "slides": "https://wiki.owasp.org/images/7/7b/2008.07.17.OWASP.ppt.pdf",
       "role": "Director, Solutions Architecture, WhiteHat Security",
-      "notes": "Not in the dossier. Slides dated July 17, 2008. Chapter identified in the WhiteHat-era dig from your own blog post of the same day; the post also mentions a Cincinnati stop."
+      "proof": "https://treyford.wordpress.com/2008/07/17/good-times-in-toronto/"
     },
     {
       "date": "2008-05-21",
@@ -4855,9 +4786,8 @@
       "title": "PCI Requirement 6.6",
       "format": "Webinar",
       "status": "Verified",
-      "proof": "Your blog: PCI 6.6 webinar tomorrow",
       "role": "Director, Solutions Architecture, WhiteHat Security",
-      "notes": "Added in the WhiteHat-era dig, 2026-12-10. Announced on your blog; recording not found."
+      "proof": "https://treyford.wordpress.com/2008/05/20/pci-66-webinar-tomorrow/"
     },
     {
       "date": "2008-05-01",
@@ -4865,9 +4795,8 @@
       "title": "PCI 6.6 and WAF integration (with Jeremiah Grossman)",
       "format": "Customer event talk",
       "status": "Verified",
-      "proof": "Your blog: Instant alibi",
       "role": "Director, Solutions Architecture, WhiteHat Security",
-      "notes": "Added in the WhiteHat-era dig, 2026-12-10. Private customer event; source is your own blog."
+      "proof": "https://treyford.wordpress.com/2008/05/14/instant_alibi/"
     },
     {
       "date": "2008-05",
@@ -4875,9 +4804,8 @@
       "title": "F5 + WhiteHat integration (with Jeremiah Grossman)",
       "format": "Partner event talk",
       "status": "Verified",
-      "proof": "Your blog: Quiet week, well sorta",
       "role": "Director, Solutions Architecture, WhiteHat Security",
-      "notes": "Added in the WhiteHat-era dig, 2026-12-10. Private partner event; source is your own blog. Exact date not given."
+      "proof": "https://treyford.wordpress.com/2008/05/12/quiet-week-well-sorta/"
     },
     {
       "date": "2008 (like",
@@ -4885,9 +4813,8 @@
       "title": "Title unknown (web application security, possibly PCI)",
       "format": "Conference talk",
       "status": "Partly verified",
-      "proof": "Dark Reading speaker bio (Feb 2009)",
       "role": "Director, Solutions Architecture, WhiteHat Security",
-      "notes": "Added 2026-12-10. Only proof is your bio in a 2009 WhiteHat webinar announcement listing you as a speaker at ITW 2008. You recall it was on web app security, possibly PCI. Agenda and exact date not found; your blog (from Apr 2008) doesn't mention it."
+      "proof": "https://www.darkreading.com/risk/whitehat-webinar-affordable-website-security-for-the-growing-business"
     },
     {
       "date": "2008–2009 ",
@@ -4895,8 +4822,7 @@
       "title": "Guest lecture on blind SQL injection and web application security (with Jeremiah Grossman)",
       "format": "Guest lecture",
       "status": "Not yet found",
-      "role": "Director, Solutions Architecture, WhiteHat Security",
-      "notes": "Added 2026-12-10 from your own account: you and Grossman lectured on blind SQL injection and related topics. Year inferred from your WhiteHat tenure. Web search and your blog found no public record (Harvard hits were Trey Herr). Needs a syllabus, invite email or Grossman blog post as proof."
+      "role": "Director, Solutions Architecture, WhiteHat Security"
     },
     {
       "date": "2024–20",
@@ -4904,17 +4830,15 @@
       "title": "Guest lectures (topics unknown)",
       "format": "Guest lectures (recurring)",
       "status": "Partly verified",
-      "proof": "Your LinkedIn profile",
       "role": "CISO, Deepwatch; then Bugcrowd",
-      "notes": "Added 2026-12-10 from your own account: recurring guest lectures in the MSISP program over the last couple of years. Proof is your LinkedIn, which I can't read without signing in; no UT page names you. Topics and dates to confirm."
+      "proof": "https://www.linkedin.com/in/treyford/"
     },
     {
       "date": "Year unknown",
       "event": "Georgetown University, Washington DC",
       "title": "Guest lecture (topic unknown)",
       "format": "Guest lecture",
-      "status": "Not yet found",
-      "notes": "Added 2026-12-10 from your own account. Web search found no public record. Needs year, course or program, and a proof link."
+      "status": "Not yet found"
     },
     {
       "date": "2016-03",
@@ -4922,10 +4846,9 @@
       "title": "Accident & Incident Data: CyberSecurity or Aviation?",
       "format": "Conference talk",
       "status": "Verified",
-      "video": "YouTube (CS Monitor)",
-      "proof": "CS Monitor Passcode SXSW recap",
+      "video": "https://www.youtube.com/watch?v=4XDJyvdcmaA",
       "role": "Global Security Strategist, Rapid7",
-      "notes": "Found from Trey's lead 2026-12-11. 17-minute talk, video posted 2016-03-16 by CS Monitor. It extends the SecTor 2015 aviation and info-sharing theme (VERIS, NTSB-style board). Trey remembers a co-panel too; the official SXSW 2016 session pages are offline, so that isn't confirmed yet."
+      "proof": "https://www.csmonitor.com/World/Passcode/2016/0323/Lessons-on-digital-security-and-privacy-from-SXSW"
     },
     {
       "date": "2025-06",
@@ -4933,9 +4856,8 @@
       "title": "AI Panel (moderated by John Marler; with Justin Hutchens, Clint Bodungen, Ron Chichester)",
       "format": "Panel",
       "status": "Verified",
-      "video": "YouTube (CYBRSECMedia)",
-      "role": "CISO, Bugcrowd",
-      "notes": "Found in the 2026-12-11 sweep. Video posted 2025-06-16; the description lists Trey as a panelist. Agenda page not yet found."
+      "video": "https://www.youtube.com/watch?v=-IQocN36yp0",
+      "role": "CISO, Bugcrowd"
     },
     {
       "date": "2025-07-30",
@@ -4943,19 +4865,8 @@
       "title": "Funding the CVE Program of the Future (with Adam Shostack, Brian Martin)",
       "format": "Podcast",
       "status": "Verified",
-      "proof": "Dark Reading page · Apple Podcasts",
       "role": "CISO, Bugcrowd",
-      "notes": "Found in the 2026-12-11 sweep. Also on the press Sheet as an interview."
-    },
-    {
-      "date": "Current",
-      "event": "IANS Research",
-      "title": "IANS Faculty member",
-      "format": "Event role",
-      "status": "Verified",
-      "proof": "IANS faculty page",
-      "role": "CSTO, Bugcrowd",
-      "notes": "Found in the 2026-12-11 sweep. The faculty page lists no specific sessions; IANS forums and webinars are members-only. The bio also mentions Black Hat trainer and (ISC)² North American Advisory Board 2014–2019."
+      "proof": "https://www.darkreading.com/cybersecurity-operations/funding-cve-program-future"
     },
     {
       "date": "2015-10-08",
@@ -4963,9 +4874,8 @@
       "title": "Maturing InfoSec: Lessons from Aviation on Information Sharing",
       "format": "Keynote",
       "status": "Verified",
-      "proof": "SIRAcon 2015 listing",
       "role": "Global Security Strategist, Rapid7",
-      "notes": "Confirmed by Trey 2026-12-11: the keynote at the Detroit SIRAcon (2015) was this talk, the same one given at SecTor 2015 two weeks later. The BusyConf schedule wasn't archived and SIRA posted no 2015 videos, so Trey's confirmation is the proof. See the SecTor and HouSecCon rows for video and coverage."
+      "proof": "https://jwgoerlich.com/event/siracon-2015/"
     }
   ],
   "authored": [

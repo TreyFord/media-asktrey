@@ -121,6 +121,12 @@ button{font-family:inherit;cursor:pointer}
 .card-media img{width:100%;height:100%;object-fit:cover;display:block}
 .card-tile{width:100%;height:100%;display:flex;align-items:center;justify-content:center;position:relative}
 .card-tile .initials{font-family:var(--serif);font-weight:700;font-size:2.4rem;letter-spacing:-.02em;opacity:0.9}
+.card-tile-logo{background:#fff;padding:22px}
+.card-tile-logo img{max-width:72%;max-height:58%;object-fit:contain;filter:grayscale(100%) brightness(0.2)}
+.favicon-wrap{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;width:100%;height:100%;padding:0 16px}
+.favicon-badge{width:52px;height:52px;border-radius:13px;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(2,6,23,0.1)}
+.favicon-badge img{width:28px;height:28px;object-fit:contain}
+.favicon-wrap .outlet-name{font-family:var(--mono);font-size:0.76rem;font-weight:600;letter-spacing:.01em;max-width:100%;text-align:center;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;opacity:0.9}
 .card-badge{position:absolute;top:10px;right:10px;font-family:var(--mono);font-size:0.62rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:4px 9px;border-radius:999px;background:rgba(255,255,255,0.88);backdrop-filter:blur(4px)}
 [data-theme="dark"] .card-badge{background:rgba(11,13,15,0.75)}
 .card-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:7px;flex:1}
@@ -249,6 +255,123 @@ const PALETTE = [
   ['#e0f2fe','#075985'],['#fef9c3','#854d0e']
 ];
 
+const OUTLET_DOMAINS = {
+  "Amwal Al Ghad": "amwalalghad.com",
+  "BBC News": "bbc.com",
+  "BankInfoSecurity (ISMG)": "bankinfosecurity.com",
+  "BetaNews": "betanews.com",
+  "Bloomberg": "bloomberg.com",
+  "Bloomberg.com": "bloomberg.com",
+  "Bugcrowd": "bugcrowd.com",
+  "Business Insider": "businessinsider.com",
+  "CISO Tribune": "cisotribune.com",
+  "CPO Magazine": "cpomagazine.com",
+  "CRN": "crn.com",
+  "CSO Online": "csoonline.com",
+  "Christian Science Monitor": "csmonitor.com",
+  "Christian Science Monitor (Passcode)": "csmonitor.com",
+  "Computerworld": "computerworld.com",
+  "Cult of Mac": "cultofmac.com",
+  "Cyber Risk Leaders": "cyberriskleaders.com",
+  "CyberScoop": "cyberscoop.com",
+  "CyberTech Insights": "cybertechinsights.com",
+  "Cybercrime Magazine": "cybersecurityventures.com",
+  "Cybersecurity Dive": "cybersecuritydive.com",
+  "Dark Reading": "darkreading.com",
+  "DevOps.com": "devops.com",
+  "Dice": "dice.com",
+  "Enterprise Security Tech": "enterprisesecuritytech.com",
+  "Forbes": "forbes.com",
+  "Forbes (CIO)": "forbes.com",
+  "Hackread": "hackread.com",
+  "Help Net Security": "helpnetsecurity.com",
+  "Heroku": "heroku.com",
+  "IANS": "iansresearch.com",
+  "IT Pro": "itpro.com",
+  "Information Security Buzz": "informationsecuritybuzz.com",
+  "InformationWeek": "informationweek.com",
+  "Infosecurity Magazine": "infosecurity-magazine.com",
+  "Intelligent CIO": "intelligentcio.com",
+  "Investing.com": "investing.com",
+  "Kaspersky Daily": "kaspersky.com",
+  "Las Vegas Sun": "lasvegassun.com",
+  "LinuxInsider": "linuxinsider.com",
+  "MSSP Alert": "msspalert.com",
+  "Manufacturing.net": "manufacturing.net",
+  "NBC News": "nbcnews.com",
+  "NDTV": "ndtv.com",
+  "New York Times": "nytimes.com",
+  "Nextgov": "nextgov.com",
+  "PCMag": "pcmag.com",
+  "PYMNTS": "pymnts.com",
+  "RSAC Conference": "rsaconference.com",
+  "Rapid7": "rapid7.com",
+  "ReversingLabs": "reversinglabs.com",
+  "Route Fifty": "route-fifty.com",
+  "SC Magazine": "scmagazine.com",
+  "SC Magazine UK": "scmagazineuk.com",
+  "SC Media": "scmedia.com",
+  "SecureWorld": "secureworldexpo.com",
+  "Security Boulevard": "securityboulevard.com",
+  "Security Current": "securitycurrent.com",
+  "Security Magazine": "securitymagazine.com",
+  "SecurityBrief UK": "securitybrief.co.uk",
+  "SecurityWeek": "securityweek.com",
+  "Silicon UK": "silicon.co.uk",
+  "Slate (Future Tense)": "slate.com",
+  "SourceSecurity": "sourcesecurity.com",
+  "Tech Times": "techtimes.com",
+  "TechNewsWorld": "technewsworld.com",
+  "TechTarget": "techtarget.com",
+  "Techspective": "techspective.net",
+  "The Guardian": "theguardian.com",
+  "The Record (Recorded Future News)": "therecord.media",
+  "The Register": "theregister.com",
+  "Threatpost": "threatpost.com",
+  "USA Today": "usatoday.com",
+  "VICE (Motherboard)": "vice.com",
+  "Wall Street Journal": "wsj.com",
+  "Washington Post": "washingtonpost.com",
+  "Yahoo Finance": "finance.yahoo.com",
+  "Yahoo News": "news.yahoo.com",
+  "ZDNET": "zdnet.com",
+  "ZENDATA Cybersecurity": "zendata.dev",
+  "cisospotlights.com": "cisospotlights.com",
+  "eSecurity Planet": "esecurityplanet.com",
+  "eWeek": "eweek.com",
+  "iTnews": "itnews.com.au"
+};
+
+const EVENT_LOGO_PATTERNS = [
+  [/black\s*hat/i, 'logos/black-hat.png'],
+  [/\brsa\b/i, 'logos/rsac.png'],
+  [/def\s*con/i, 'logos/defcon.png'],
+  [/owasp/i, 'logos/owasp.png'],
+  [/b-?sides/i, 'logos/bsides.png'],
+  [/sxsw/i, 'logos/sxsw.png']
+];
+
+function eventLogo(name){
+  for (const [pat, file] of EVENT_LOGO_PATTERNS){
+    if (pat.test(name||'')) return file;
+  }
+  return null;
+}
+
+function faviconUrl(outlet){
+  const domain = OUTLET_DOMAINS[outlet];
+  return domain ? `https://www.google.com/s2/favicons?domain=${domain}&sz=128` : null;
+}
+
+function handleFaviconError(img){
+  const outlet = img.dataset.outlet || '';
+  const tile = img.closest('.card-tile') || img.closest('.detail-media');
+  if (!tile) return;
+  const [bg,fg] = PALETTE[hashCode(outlet) % PALETTE.length];
+  tile.style.background = bg;
+  tile.innerHTML = `<span class="initials" style="color:${fg}">${esc(initials(outlet))}</span>`;
+}
+
 let ITEMS = [];
 let state = { route: '', year: 'all', q: '', sort: 'newest', page: 1 };
 
@@ -313,7 +436,20 @@ function cardTile(item){
   if (item.image){
     return `<img src="${esc(item.image)}" alt="" loading="lazy">`;
   }
+  const logo = eventLogo(item.outlet);
+  if (logo){
+    return `<div class="card-tile card-tile-logo"><img src="${esc(logo)}" alt="${esc(item.outlet)}" loading="lazy" data-outlet="${esc(item.outlet)}" onerror="handleFaviconError(this)"></div>`;
+  }
+  const favicon = faviconUrl(item.outlet);
   const [bg,fg] = PALETTE[hashCode(item.outlet||'') % PALETTE.length];
+  if (favicon){
+    return `<div class="card-tile" style="background:${bg}">
+      <div class="favicon-wrap" style="color:${fg}">
+        <div class="favicon-badge"><img src="${favicon}" alt="" loading="lazy" data-outlet="${esc(item.outlet)}" onerror="handleFaviconError(this)"></div>
+        <span class="outlet-name">${esc(item.outlet)}</span>
+      </div>
+    </div>`;
+  }
   return `<div class="card-tile" style="background:${bg};color:${fg}"><span class="initials">${esc(initials(item.outlet))}</span></div>`;
 }
 
@@ -349,11 +485,14 @@ function getFiltered(){
     const q = state.q.toLowerCase();
     list = list.filter(i => (i.title+' '+i.outlet+' '+i.desc+' '+i.topics).toLowerCase().includes(q));
   }
+  function sortKey(d){ return /^\d{4}/.test(d||'') ? d : null; }
   list = list.slice().sort((a,b) => {
-    if (state.sort === 'newest') return (b.date||'').localeCompare(a.date||'');
-    if (state.sort === 'oldest') return (a.date||'').localeCompare(b.date||'');
     if (state.sort === 'az') return a.title.localeCompare(b.title);
-    return 0;
+    const da = sortKey(a.date), db = sortKey(b.date);
+    if (da === null && db === null) return 0;
+    if (da === null) return 1;
+    if (db === null) return -1;
+    return state.sort === 'oldest' ? da.localeCompare(db) : db.localeCompare(da);
   });
   return list;
 }

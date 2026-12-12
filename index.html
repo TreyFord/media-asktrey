@@ -282,15 +282,14 @@ function renderTable(){
     for(let i=0;i<pageItems.length;i++){
       const s=pageItems[i];const idx=start+i;const ex=state.expandedRow===idx;
       let links='';
-      if(s.v&&s.v.startsWith('http'))links+='<a href="'+esc(s.v)+'" target="_blank" rel="noopener" onclick="event.stopPropagation()">Video</a> ';
-      if(s.sl&&s.sl.startsWith('http'))links+='<a href="'+esc(s.sl)+'" target="_blank" rel="noopener" onclick="event.stopPropagation()">Slides</a> ';
-      if(s.p&&s.p.startsWith('http'))links+='<a href="'+esc(s.p)+'" target="_blank" rel="noopener" onclick="event.stopPropagation()">Proof</a>';
+      if(s.v&&s.v.startsWith('http'))links+='<a href="'+esc(s.v)+'" target="_blank" rel="noopener" onclick="event.stopPropagation()">Watch</a> ';
+      if(s.sl&&s.sl.startsWith('http'))links+='<a href="'+esc(s.sl)+'" target="_blank" rel="noopener" onclick="event.stopPropagation()">Deck</a> ';
+      if(s.p&&s.p.startsWith('http'))links+='<a href="'+esc(s.p)+'" target="_blank" rel="noopener" onclick="event.stopPropagation()">Source</a>';
       html+='<tr class="expand-toggle" onclick="toggleExpand('+idx+')"><td class="col-date">'+formatDate(s.d)+'</td><td class="col-event">'+esc(s.ev)+'</td><td class="col-title">'+esc(s.h)+'</td><td class="col-format">'+formatBadge(s.f)+'</td><td class="col-links">'+links+'</td></tr>';
       if(ex){
         html+='<tr class="expand-row"><td colspan="5"><div class="expand-content">';
-        if(s.r)html+='<div class="meta"><span>Role: '+esc(s.r)+'</span></div>';
-        if(s.n)html+='<div class="meta"><span>Notes: '+esc(s.n)+'</span></div>';
-        if(s.t)html+='<div class="meta"><span>Topics: '+esc(s.t)+'</span></div>';
+        if(s.r)html+='<div class="meta"><span>'+esc(s.r)+'</span></div>';
+        if(s.t)html+='<div class="meta"><span>'+esc(s.t)+'</span></div>';
         html+='</div></td></tr>';
       }
     }

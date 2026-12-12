@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Media - Trey Ford</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#0b0d0f;--bg2:#12151a;--bg3:#1a1e25;--bg4:#232830;
+  --border:#2a2f38;--border2:#363c47;
+  --text:#e8eaed;--text2:#9aa0ab;--text3:#6b7280;
+  --accent:#60a5fa;--accent2:#3b82f6;
+  --green:#34d399;--amber:#fbbf24;--red:#f87171;
+  --sans:'DM Sans',system-ui,sans-serif;
+  --mono:'DM Mono','Fira Code',monospace;
+}
+html{font-size:14px;background:var(--bg);color:var(--text);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+body{min-height:100vh}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+header{padding:40px 0 32px;border-bottom:1px solid var(--border)}
+header h1{font-size:1.6rem;font-weight:700;letter-spacing:-.02em}
+header h1 span{color:var(--text2);font-weight:400}
+header p{color:var(--text2);margin-top:6px;font-size:.92rem}
+.stats{display:flex;gap:24px;margin-top:16px;flex-wrap:wrap}
+.stat{background:var(--bg2);border:1px solid var(--border);border-radius:8px;padding:12px 18px;min-width:120px}
+.stat .num{font-size:1.5rem;font-weight:700;font-family:var(--mono);color:var(--accent)}
+.stat .label{font-size:.75rem;color:var(--text3);text-transform:uppercase;letter-spacing:.05em;margin-top:2px}
+
+.nav{position:sticky;top:0;z-index:100;background:var(--bg);border-bottom:1px solid var(--border);padding:12px 0}
+.nav-inner{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.nav-tab{background:var(--bg2);border:1px solid var(--border);border-radius:6px;padding:8px 16px;font-size:.85rem;color:var(--text2);cursor:pointer;transition:all .15s;font-family:var(--sans);white-space:nowrap}
+.nav-tab:hover{border-color:var(--border2);color:var(--text)}
+.nav-tab.active{background:var(--accent2);border-color:var(--accent2);color:#fff}
+.nav-tab .count{font-family:var(--mono);font-size:.75rem;opacity:.7;margin-left:4px}
+
+.controls{padding:16px 0;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.search-box{flex:1;min-width:200px;max-width:400px;position:relative}
+.search-box input{width:100%;background:var(--bg2);border:1px solid var(--border);border-radius:6px;padding:8px 12px 8px 36px;color:var(--text);font-size:.85rem;font-family:var(--sans);outline:none;transition:border-color .15s}
+.search-box input:focus{border-color:var(--accent)}
+.search-box svg{position:absolute;left:10px;top:50%;transform:translateY(-50%);width:16px;height:16px;color:var(--text3)}
+select.filter-select{background:var(--bg3);border:1px solid var(--border);border-radius:6px;padding:5px 10px;color:var(--text2);font-size:.8rem;font-family:var(--sans);cursor:pointer;outline:none}
+select.filter-select:focus{border-color:var(--accent)}
+.filter-group{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.filter-chip{background:var(--bg3);border:1px solid var(--border);border-radius:16px;padding:4px 12px;font-size:.75rem;color:var(--text2);cursor:pointer;transition:all .15s;white-space:nowrap}
+.filter-chip:hover{border-color:var(--border2);color:var(--text)}
+.filter-chip.active{background:var(--accent2);border-color:var(--accent2);color:#fff}
+.filter-label{font-size:.7rem;color:var(--text3);text-transform:uppercase;letter-spacing:.06em;margin-right:4px}
+
+.results-info{padding:8px 0;font-size:.8rem;color:var(--text3);display:flex;justify-content:space-between;align-items:center}
+
+.media-table{width:100%;border-collapse:collapse}
+.media-table th{text-align:left;font-size:.7rem;color:var(--text3);text-transform:uppercase;letter-spacing:.06em;padding:8px 12px;border-bottom:1px solid var(--border);position:sticky;top:52px;background:var(--bg);z-index:10;cursor:pointer;user-select:none;white-space:nowrap}
+.media-table th:hover{color:var(--text2)}
+.media-table th .sort-arrow{margin-left:4px;font-size:.65rem}
+.media-table td{padding:10px 12px;border-bottom:1px solid var(--border);font-size:.85rem;vertical-align:top}
+.media-table tr:hover td{background:var(--bg2)}
+.media-table .col-date{width:90px;white-space:nowrap;color:var(--text2);font-family:var(--mono);font-size:.8rem}
+.media-table .col-outlet{width:140px;font-weight:500}
+.media-table .col-headline{min-width:200px}
+.media-table .col-headline a{color:var(--text);transition:color .15s}
+.media-table .col-headline a:hover{color:var(--accent)}
+.media-table .col-employer{width:100px;font-size:.8rem;color:var(--text3)}
+.media-table .col-status{width:80px}
+.media-table .col-format{width:120px}
+.media-table .col-event{min-width:160px}
+.media-table .col-title{min-width:200px}
+.media-table .col-links{width:80px;white-space:nowrap}
+
+.badge{display:inline-block;padding:2px 8px;border-radius:10px;font-size:.7rem;font-weight:500;white-space:nowrap}
+.badge-quoted{background:rgba(52,211,153,.12);color:var(--green)}
+.badge-mention{background:rgba(251,191,36,.12);color:var(--amber)}
+.badge-interview{background:rgba(96,165,250,.12);color:var(--accent)}
+.badge-appt{background:rgba(167,139,250,.12);color:#a78bfa}
+.badge-likely{background:rgba(107,114,128,.12);color:var(--text3)}
+.badge-podcast{background:rgba(244,114,182,.12);color:#f472b6}
+.badge-keynote{background:rgba(251,191,36,.12);color:var(--amber)}
+.badge-video{background:rgba(96,165,250,.12);color:var(--accent)}
+.badge-panel{background:rgba(167,139,250,.12);color:#a78bfa}
+.badge-webinar{background:rgba(52,211,153,.12);color:var(--green)}
+.badge-talk{background:rgba(96,165,250,.12);color:var(--accent)}
+
+.pagination{display:flex;gap:6px;justify-content:center;padding:20px 0 40px;align-items:center}
+.page-btn{background:var(--bg2);border:1px solid var(--border);border-radius:6px;padding:6px 12px;color:var(--text2);cursor:pointer;font-size:.8rem;font-family:var(--sans);transition:all .15s}
+.page-btn:hover{border-color:var(--border2);color:var(--text)}
+.page-btn.active{background:var(--accent2);border-color:var(--accent2);color:#fff}
+.page-btn:disabled{opacity:.3;cursor:default}
+
+.expand-row td{background:var(--bg2);padding:16px 20px;border-bottom:1px solid var(--border)}
+.expand-content{font-size:.85rem;line-height:1.6}
+.expand-content .quote-block{background:var(--bg3);border-left:3px solid var(--accent);padding:12px 16px;border-radius:0 6px 6px 0;margin:8px 0;color:var(--text);font-style:italic}
+.expand-content .meta{color:var(--text3);font-size:.8rem;margin-top:8px}
+.expand-content .meta span{margin-right:16px}
+.expand-toggle{cursor:pointer}
+.expand-toggle:hover{background:rgba(26,30,37,.5)}
+
+footer{border-top:1px solid var(--border);padding:24px 0;text-align:center;color:var(--text3);font-size:.75rem}
+.back-link{display:inline-flex;align-items:center;gap:6px;color:var(--text3);font-size:.8rem;margin-bottom:12px;transition:color .15s}
+.back-link:hover{color:var(--text);text-decoration:none}
+
+@media(max-width:768px){
+  .wrap{padding:0 16px}
+  header h1{font-size:1.3rem}
+  .stats{gap:12px}
+  .stat{padding:8px 12px;min-width:90px}
+  .stat .num{font-size:1.2rem}
+  .controls{flex-direction:column;align-items:stretch}
+  .search-box{max-width:none}
+  .media-table{display:block;overflow-x:auto}
+  .nav-inner{overflow-x:auto;flex-wrap:nowrap;-webkit-overflow-scrolling:touch}
+  .filter-group{overflow-x:auto;flex-wrap:nowrap;padding-bottom:4px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a href="https://asktrey.com" class="back-link">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+      asktrey.com
+    </a>
+    <h1>Media <span>/ Trey Ford</span></h1>
+    <p>Press coverage, speaking engagements, and published writing</p>
+    <div class="stats" id="stats"></div>
+  </header>
+</div>
+<div class="nav"><div class="wrap"><div class="nav-inner" id="navTabs"></div></div></div>
+<div class="wrap">
+  <div class="controls" id="controls"></div>
+  <div class="results-info" id="resultsInfo"></div>
+  <div id="tableWrap"></div>
+  <div class="pagination" id="pagination"></div>
+</div>
+<footer><div class="wrap">&copy; 2026 Trey Ford</div></footer>
+
+<script>
+let DATA = {};
+
+async function loadData() {
+  try {
+    const resp = await fetch('data.json');
+    DATA = await resp.json();
+    // Remap to short keys for the rendering code
+    DATA.press = DATA.press.map(p => ({d:p.date,o:p.outlet,h:p.headline,q:p.quote,s:p.status,e:p.employer,r:p.role,a:p.author,l:p.link,t:p.topics,su:p.summary,n:p.notes}));
+    DATA.speaking = DATA.speaking.map(s => ({d:s.date,ev:s.event,h:s.title,f:s.format,s:s.status,v:s.video,sl:s.slides,p:s.proof,r:s.role,n:s.notes,su:s.summary,t:s.topics}));
+    DATA.authored = DATA.authored.map(a => ({d:a.date,o:a.outlet,h:a.headline,l:a.link,s:a.status,e:a.employer,r:a.role,su:a.summary,t:a.topics}));
+    DATA.profiles = DATA.profiles.map(p => ({d:p.date,o:p.outlet,h:p.headline,l:p.link,s:p.status,e:p.employer,r:p.role,su:p.summary,t:p.topics}));
+    render();
+  } catch(e) {
+    document.getElementById('tableWrap').innerHTML = '<p style="color:var(--red);padding:40px 0">Failed to load data. Please refresh.</p>';
+  }
+}
+
+
+let state={section:'press',search:'',sort:{col:'d',dir:'desc'},filters:{employer:'',year:'',outlet:''},page:1,perPage:50,expandedRow:null};
+
+function esc(s){if(!s)return '';const d=document.createElement('div');d.textContent=s;return d.innerHTML}
+
+function formatDate(d){
+  if(!d)return '';
+  const months=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  if(d.length===10){const p=d.split('-');return months[parseInt(p[1])-1]+' '+parseInt(p[2])+', '+p[0]}
+  if(d.length===7){const p=d.split('-');return months[parseInt(p[1])-1]+' '+p[0]}
+  return d;
+}
+
+function getYear(d){return d&&d.length>=4?d.substring(0,4):''}
+
+function statusBadge(s){
+  if(!s)return '';
+  if(s.includes('quoted'))return '<span class="badge badge-quoted">Quoted</span>';
+  if(s.includes('interview'))return '<span class="badge badge-interview">Interview</span>';
+  if(s.includes('mention'))return '<span class="badge badge-mention">Mention</span>';
+  if(s.includes('Appointment'))return '<span class="badge badge-appt">Appointment</span>';
+  if(s.includes('Likely'))return '<span class="badge badge-likely">Likely</span>';
+  return '<span class="badge">'+esc(s)+'</span>';
+}
+
+function formatBadge(f){
+  if(!f)return '';
+  const fl=f.toLowerCase();
+  if(fl.includes('podcast'))return '<span class="badge badge-podcast">'+esc(f)+'</span>';
+  if(fl.includes('keynote'))return '<span class="badge badge-keynote">'+esc(f)+'</span>';
+  if(fl.includes('video'))return '<span class="badge badge-video">'+esc(f)+'</span>';
+  if(fl.includes('panel')||fl.includes('moderator'))return '<span class="badge badge-panel">'+esc(f)+'</span>';
+  if(fl.includes('webinar')||fl.includes('webcast'))return '<span class="badge badge-webinar">'+esc(f)+'</span>';
+  if(fl.includes('talk')||fl.includes('conference')||fl.includes('session'))return '<span class="badge badge-talk">'+esc(f)+'</span>';
+  return '<span class="badge">'+esc(f)+'</span>';
+}
+
+function getFilteredData(){
+  let items;
+  switch(state.section){
+    case 'press':items=[...DATA.press];break;
+    case 'speaking':items=[...DATA.speaking];break;
+    case 'authored':items=[...DATA.authored];break;
+    case 'profiles':items=[...DATA.profiles];break;
+    default:items=[...DATA.press];
+  }
+  if(state.search){
+    const q=state.search.toLowerCase();
+    items=items.filter(i=>Object.values(i).join(' ').toLowerCase().includes(q));
+  }
+  if(state.filters.employer&&(state.section==='press'))items=items.filter(i=>i.e===state.filters.employer);
+  if(state.filters.year)items=items.filter(i=>getYear(i.d)===state.filters.year);
+  if(state.filters.outlet&&(state.section==='press'||state.section==='authored'))items=items.filter(i=>i.o===state.filters.outlet);
+  
+  const col=state.sort.col;const dir=state.sort.dir==='asc'?1:-1;
+  items.sort((a,b)=>{const va=(a[col]||'').toLowerCase();const vb=(b[col]||'').toLowerCase();if(va<vb)return -1*dir;if(va>vb)return 1*dir;return 0});
+  return items;
+}
+
+function renderStats(){
+  document.getElementById('stats').innerHTML=
+    '<div class="stat"><div class="num">'+DATA.press.length+'</div><div class="label">Press Quotes</div></div>'+
+    '<div class="stat"><div class="num">'+DATA.speaking.length+'</div><div class="label">Speaking</div></div>'+
+    '<div class="stat"><div class="num">'+DATA.authored.length+'</div><div class="label">Articles</div></div>'+
+    '<div class="stat"><div class="num">'+DATA.profiles.length+'</div><div class="label">Profiles</div></div>'+
+    '<div class="stat"><div class="num">'+(DATA.press.length+DATA.speaking.length+DATA.authored.length+DATA.profiles.length)+'</div><div class="label">Total</div></div>';
+}
+
+function renderNav(){
+  const tabs=[{id:'press',label:'Press',count:DATA.press.length},{id:'speaking',label:'Speaking',count:DATA.speaking.length},{id:'authored',label:'Writing',count:DATA.authored.length},{id:'profiles',label:'Profiles',count:DATA.profiles.length}];
+  document.getElementById('navTabs').innerHTML=tabs.map(t=>'<button class="nav-tab '+(state.section===t.id?'active':'')+'" onclick="switchSection(\''+t.id+'\')">'+t.label+'<span class="count">'+t.count+'</span></button>').join('');
+}
+
+function renderControls(){
+  let html='<div class="search-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><input type="text" placeholder="Search '+state.section+'..." value="'+esc(state.search)+'" oninput="onSearch(this.value)"></div>';
+  
+  if(state.section==='press'){
+    const years=[...new Set(DATA.press.map(p=>getYear(p.d)).filter(Boolean))].sort().reverse();
+    html+='<select class="filter-select" onchange="setFilter(\'year\',this.value)"><option value="">All years</option>'+years.map(y=>'<option value="'+y+'"'+(state.filters.year===y?' selected':'')+'>'+y+'</option>').join('')+'</select>';
+    const employers=[...new Set(DATA.press.map(p=>p.e).filter(Boolean))].sort();
+    html+='<select class="filter-select" onchange="setFilter(\'employer\',this.value)"><option value="">All eras</option>'+employers.map(e=>'<option value="'+esc(e)+'"'+(state.filters.employer===e?' selected':'')+'>'+esc(e)+'</option>').join('')+'</select>';
+    const topOutlets=['Dark Reading','SC Media','SecurityWeek','CSO Online','Forbes','Infosecurity Magazine','Security Boulevard','SecureWorld','Threatpost','ZDNET'];
+    html+='<div class="filter-group"><span class="filter-label">Outlet</span>'+topOutlets.map(o=>'<span class="filter-chip '+(state.filters.outlet===o?'active':'')+'" onclick="toggleOutlet(\''+o+'\')">'+o+'</span>').join('')+'</div>';
+  }
+  if(state.section==='speaking'||state.section==='authored'){
+    const src=state.section==='speaking'?DATA.speaking:DATA.authored;
+    const years=[...new Set(src.map(s=>getYear(s.d)).filter(Boolean))].sort().reverse();
+    html+='<select class="filter-select" onchange="setFilter(\'year\',this.value)"><option value="">All years</option>'+years.map(y=>'<option value="'+y+'"'+(state.filters.year===y?' selected':'')+'>'+y+'</option>').join('')+'</select>';
+  }
+  document.getElementById('controls').innerHTML=html;
+}
+
+function renderTable(){
+  const items=getFilteredData();
+  const total=items.length;
+  const start=(state.page-1)*state.perPage;
+  const pageItems=items.slice(start,start+state.perPage);
+  const totalPages=Math.ceil(total/state.perPage);
+
+  document.getElementById('resultsInfo').innerHTML='<span>Showing '+(total?start+1:0)+' - '+Math.min(start+state.perPage,total)+' of '+total+'</span><span>'+state.perPage+' per page</span>';
+
+  let html='<table class="media-table">';
+  const sa=col=>state.sort.col===col?(state.sort.dir==='asc'?'<span class="sort-arrow">&#9650;</span>':'<span class="sort-arrow">&#9660;</span>'):'';
+
+  if(state.section==='press'){
+    html+='<thead><tr><th class="col-date" onclick="toggleSort(\'d\')">Date'+sa('d')+'</th><th class="col-outlet" onclick="toggleSort(\'o\')">Outlet'+sa('o')+'</th><th class="col-headline">Headline</th><th class="col-status" onclick="toggleSort(\'s\')">Type'+sa('s')+'</th><th class="col-employer" onclick="toggleSort(\'e\')">Era'+sa('e')+'</th></tr></thead><tbody>';
+    for(let i=0;i<pageItems.length;i++){
+      const p=pageItems[i];const idx=start+i;const ex=state.expandedRow===idx;
+      html+='<tr class="expand-toggle" onclick="toggleExpand('+idx+')"><td class="col-date">'+formatDate(p.d)+'</td><td class="col-outlet">'+esc(p.o)+'</td><td class="col-headline">'+(p.l?'<a href="'+esc(p.l)+'" target="_blank" rel="noopener" onclick="event.stopPropagation()">'+esc(p.h)+'</a>':esc(p.h))+'</td><td class="col-status">'+statusBadge(p.s)+'</td><td class="col-employer">'+esc(p.e)+'</td></tr>';
+      if(ex){
+        html+='<tr class="expand-row"><td colspan="5"><div class="expand-content">';
+        if(p.q)html+='<div class="quote-block">"'+esc(p.q)+'"</div>';
+        html+='<div class="meta">';
+        if(p.r)html+='<span>Role: '+esc(p.r)+'</span>';
+        if(p.a)html+='<span>Author: '+esc(p.a)+'</span>';
+        if(p.t)html+='<span>Topics: '+esc(p.t)+'</span>';
+        html+='</div>';
+        if(p.l)html+='<div class="meta"><a href="'+esc(p.l)+'" target="_blank" rel="noopener">Read article &rarr;</a></div>';
+        html+='</div></td></tr>';
+      }
+    }
+  } else if(state.section==='speaking'){
+    html+='<thead><tr><th class="col-date" onclick="toggleSort(\'d\')">Date'+sa('d')+'</th><th class="col-event" onclick="toggleSort(\'ev\')">Event'+sa('ev')+'</th><th class="col-title">Title</th><th class="col-format" onclick="toggleSort(\'f\')">Format'+sa('f')+'</th><th class="col-links">Links</th></tr></thead><tbody>';
+    for(let i=0;i<pageItems.length;i++){
+      const s=pageItems[i];const idx=start+i;const ex=state.expandedRow===idx;
+      let links='';
+      if(s.v&&s.v.startsWith('http'))links+='<a href="'+esc(s.v)+'" target="_blank" rel="noopener" onclick="event.stopPropagation()">Video</a> ';
+      if(s.sl&&s.sl.startsWith('http'))links+='<a href="'+esc(s.sl)+'" target="_blank" rel="noopener" onclick="event.stopPropagation()">Slides</a> ';
+      if(s.p&&s.p.startsWith('http'))links+='<a href="'+esc(s.p)+'" target="_blank" rel="noopener" onclick="event.stopPropagation()">Proof</a>';
+      html+='<tr class="expand-toggle" onclick="toggleExpand('+idx+')"><td class="col-date">'+formatDate(s.d)+'</td><td class="col-event">'+esc(s.ev)+'</td><td class="col-title">'+esc(s.h)+'</td><td class="col-format">'+formatBadge(s.f)+'</td><td class="col-links">'+links+'</td></tr>';
+      if(ex){
+        html+='<tr class="expand-row"><td colspan="5"><div class="expand-content">';
+        if(s.r)html+='<div class="meta"><span>Role: '+esc(s.r)+'</span></div>';
+        if(s.n)html+='<div class="meta"><span>Notes: '+esc(s.n)+'</span></div>';
+        if(s.t)html+='<div class="meta"><span>Topics: '+esc(s.t)+'</span></div>';
+        html+='</div></td></tr>';
+      }
+    }
+  } else if(state.section==='authored'){
+    html+='<thead><tr><th class="col-date" onclick="toggleSort(\'d\')">Date'+sa('d')+'</th><th class="col-outlet" onclick="toggleSort(\'o\')">Published on'+sa('o')+'</th><th class="col-headline">Title</th></tr></thead><tbody>';
+    for(const a of pageItems){
+      html+='<tr><td class="col-date">'+formatDate(a.d)+'</td><td class="col-outlet">'+esc(a.o)+'</td><td class="col-headline">'+(a.l?'<a href="'+esc(a.l)+'" target="_blank" rel="noopener">'+esc(a.h)+'</a>':esc(a.h))+'</td></tr>';
+    }
+  } else if(state.section==='profiles'){
+    html+='<thead><tr><th class="col-date" onclick="toggleSort(\'d\')">Date'+sa('d')+'</th><th class="col-outlet" onclick="toggleSort(\'o\')">Source'+sa('o')+'</th><th class="col-headline">Title</th></tr></thead><tbody>';
+    for(const p of pageItems){
+      html+='<tr><td class="col-date">'+formatDate(p.d)+'</td><td class="col-outlet">'+esc(p.o)+'</td><td class="col-headline">'+(p.l?'<a href="'+esc(p.l)+'" target="_blank" rel="noopener">'+esc(p.h)+'</a>':esc(p.h))+'</td></tr>';
+    }
+  }
+
+  html+='</tbody></table>';
+  document.getElementById('tableWrap').innerHTML=html;
+
+  // Pagination
+  const pag=document.getElementById('pagination');
+  if(totalPages<=1){pag.innerHTML='';return}
+  let ph='<button class="page-btn" onclick="goPage('+(state.page-1)+')"'+(state.page===1?' disabled':'')+'>&#171; Prev</button>';
+  const max=7;let sp=Math.max(1,state.page-3);let ep=Math.min(totalPages,sp+max-1);
+  if(ep-sp<max-1)sp=Math.max(1,ep-max+1);
+  if(sp>1)ph+='<button class="page-btn" onclick="goPage(1)">1</button>';
+  if(sp>2)ph+='<span style="color:var(--text3)">...</span>';
+  for(let p=sp;p<=ep;p++)ph+='<button class="page-btn '+(p===state.page?'active':'')+'" onclick="goPage('+p+')">'+p+'</button>';
+  if(ep<totalPages-1)ph+='<span style="color:var(--text3)">...</span>';
+  if(ep<totalPages)ph+='<button class="page-btn" onclick="goPage('+totalPages+')">'+totalPages+'</button>';
+  ph+='<button class="page-btn" onclick="goPage('+(state.page+1)+')"'+(state.page===totalPages?' disabled':'')+'> Next &#187;</button>';
+  pag.innerHTML=ph;
+}
+
+function switchSection(s){state.section=s;state.page=1;state.search='';state.filters={employer:'',year:'',outlet:''};state.expandedRow=null;render()}
+function onSearch(v){state.search=v;state.page=1;state.expandedRow=null;renderTable()}
+function toggleSort(col){if(state.sort.col===col)state.sort.dir=state.sort.dir==='asc'?'desc':'asc';else{state.sort.col=col;state.sort.dir=col==='d'?'desc':'asc'}state.expandedRow=null;renderTable()}
+function setFilter(key,val){state.filters[key]=val;state.page=1;state.expandedRow=null;renderTable()}
+function toggleOutlet(o){state.filters.outlet=state.filters.outlet===o?'':o;state.page=1;state.expandedRow=null;renderControls();renderTable()}
+function goPage(p){const items=getFilteredData();const tp=Math.ceil(items.length/state.perPage);if(p<1||p>tp)return;state.page=p;state.expandedRow=null;renderTable();document.getElementById('tableWrap').scrollIntoView({behavior:'smooth',block:'start'})}
+function toggleExpand(idx){state.expandedRow=state.expandedRow===idx?null:idx;renderTable()}
+function render(){renderStats();renderNav();renderControls();renderTable()}
+loadData();
+</script>
+</body>
+</html>

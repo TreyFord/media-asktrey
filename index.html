@@ -156,7 +156,7 @@ async function loadData() {
     DATA = await resp.json();
     // Remap to short keys for the rendering code
     DATA.press = DATA.press.map(p => ({d:p.date,o:p.outlet,h:p.headline,q:p.quote,s:p.status,e:p.employer,r:p.role,a:p.author,l:p.link,t:p.topics,su:p.summary,n:p.notes}));
-    DATA.speaking = DATA.speaking.map(s => ({d:s.date,ev:s.event,h:s.title,f:s.format,s:s.status,v:s.video,sl:s.slides,p:s.proof,r:s.role,n:s.notes,su:s.summary,t:s.topics}));
+    DATA.speaking = DATA.speaking.map(s => ({d:s.date,ev:s.event,h:s.title,f:s.format,s:s.status,v:s.video,sl:s.slides,p:s.proof,r:s.role,n:s.notes,su:s.summary,t:s.topics,im:s.image}));
     DATA.authored = DATA.authored.map(a => ({d:a.date,o:a.outlet,h:a.headline,l:a.link,s:a.status,e:a.employer,r:a.role,su:a.summary,t:a.topics}));
     DATA.profiles = DATA.profiles.map(p => ({d:p.date,o:p.outlet,h:p.headline,l:p.link,s:p.status,e:p.employer,r:p.role,su:p.summary,t:p.topics}));
     render();
@@ -300,13 +300,20 @@ function renderTable(){
       if(ex){
         html+='<tr class="expand-row"><td colspan="5"><div class="expand-content">';
         const ytId=getYtId(s.v);
-        if(ytId||s.su||s.r||s.t){
+        if(ytId||s.im||s.su||s.r||s.t){
           html+='<div class="expand-detail">';
           if(ytId){
             html+='<div class="expand-thumb"><a href="'+esc(s.v)+'" target="_blank" rel="noopener" onclick="event.stopPropagation()">';
             html+='<img src="https://img.youtube.com/vi/'+esc(ytId)+'/hqdefault.jpg" alt="" loading="lazy">';
             html+='<div class="play-btn"><svg viewBox="0 0 68 48"><path d="M66.5 7.7c-.8-2.9-3-5.2-5.9-6C55.3.2 34 .2 34 .2S12.7.2 7.4 1.7c-2.9.8-5.2 3-5.9 6C0 13 0 24 0 24s0 11 1.5 16.3c.8 2.9 3 5.2 5.9 6C12.7 47.8 34 47.8 34 47.8s21.3 0 26.6-1.5c2.9-.8 5.2-3 5.9-6C68 35 68 24 68 24s0-11-1.5-16.3z" fill="red"/><path d="M27 34l18-10-18-10z" fill="#fff"/></svg></div>';
             html+='</a></div>';
+          } else if(s.im){
+            const thumbLink=s.p&&s.p.startsWith('http')?s.p:(s.v&&s.v.startsWith('http')?s.v:null);
+            html+='<div class="expand-thumb">';
+            if(thumbLink)html+='<a href="'+esc(thumbLink)+'" target="_blank" rel="noopener" onclick="event.stopPropagation()">';
+            html+='<img src="'+esc(s.im)+'" alt="" loading="lazy">';
+            if(thumbLink)html+='</a>';
+            html+='</div>';
           }
           html+='<div class="expand-text">';
           if(s.su)html+='<div style="margin-bottom:8px;line-height:1.5">'+esc(s.su)+'</div>';

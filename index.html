@@ -284,10 +284,12 @@ function renderTable(){
       let links='';
       if(s.v&&s.v.startsWith('http'))links+='<a href="'+esc(s.v)+'" target="_blank" rel="noopener" onclick="event.stopPropagation()">Watch</a> ';
       if(s.sl&&s.sl.startsWith('http'))links+='<a href="'+esc(s.sl)+'" target="_blank" rel="noopener" onclick="event.stopPropagation()">Deck</a> ';
-      if(s.p&&s.p.startsWith('http'))links+='<a href="'+esc(s.p)+'" target="_blank" rel="noopener" onclick="event.stopPropagation()">Source</a>';
-      html+='<tr class="expand-toggle" onclick="toggleExpand('+idx+')"><td class="col-date">'+formatDate(s.d)+'</td><td class="col-event">'+esc(s.ev)+'</td><td class="col-title">'+esc(s.h)+'</td><td class="col-format">'+formatBadge(s.f)+'</td><td class="col-links">'+links+'</td></tr>';
+      // Source link removed — event name now links directly to the event page
+      const evCell=s.p&&s.p.startsWith('http')?'<a href="'+esc(s.p)+'" target="_blank" rel="noopener" onclick="event.stopPropagation()">'+esc(s.ev)+'</a>':esc(s.ev);
+      html+='<tr class="expand-toggle" onclick="toggleExpand('+idx+')"><td class="col-date">'+formatDate(s.d)+'</td><td class="col-event">'+evCell+'</td><td class="col-title">'+esc(s.h)+'</td><td class="col-format">'+formatBadge(s.f)+'</td><td class="col-links">'+links+'</td></tr>';
       if(ex){
         html+='<tr class="expand-row"><td colspan="5"><div class="expand-content">';
+        if(s.su)html+='<div style="margin-bottom:8px;line-height:1.5">'+esc(s.su)+'</div>';
         if(s.r)html+='<div class="meta"><span>'+esc(s.r)+'</span></div>';
         if(s.t)html+='<div class="meta"><span>'+esc(s.t)+'</span></div>';
         html+='</div></td></tr>';

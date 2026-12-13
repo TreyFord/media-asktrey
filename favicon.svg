@@ -1,1 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="326 112 287 287"><path d="M 336,256 A 134,134 0 1 1 604,256 A 134,134 0 1 1 336,256 Z M 358,256 A 112,112 0 1 0 582,256 A 112,112 0 1 0 358,256 Z" fill="#0f172a" fill-rule="evenodd"/><path d="M 417.6,162.0 L 522.4,162.0 L 514.0,198.0 L 426.0,198.0 Z M 456.0,198.0 L 484.0,198.0 L 484.0,346.0 L 470.0,363.0 L 456.0,346.0 Z M 484.0,218.0 L 563.7,218.0 L 551.7,242.0 L 484.0,242.0 Z M 484.0,267.0 L 550.4,267.0 L 540.4,289.0 L 484.0,289.0 Z" fill="#0f172a"/></svg>
+<svg viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg">
+<rect x="1.75" y="1.75" width="216.5" height="216.5" rx="40" fill="#ffffff" stroke="#0f172a" stroke-width="3.5"/>
+<text x="110.0" y="110.0" font-family="Source Serif 4 ExtraBold" font-size="92.39999999999999"
+      fill="#0f172a" text-anchor="middle" dominant-baseline="central"
+      letter-spacing="-0.02em">TF.</text>
+</svg>

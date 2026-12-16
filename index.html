@@ -165,6 +165,8 @@ button{font-family:inherit;cursor:pointer}
 .cta-btn{display:inline-flex;align-items:center;gap:9px;padding:13px 24px;border-radius:11px;background:var(--ink);color:var(--bg);font-weight:600;font-size:0.92rem;transition:all .15s}
 .cta-btn:hover{background:var(--accent);color:#fff}
 .cta-btn svg{width:15px;height:15px}
+.archive-link{display:inline-block;margin-left:16px;font-family:var(--mono);font-size:0.8rem;color:var(--ink3);text-decoration:underline}
+.archive-link:hover{color:var(--accent)}
 
 /* ---- Empty state ---- */
 .empty{padding:60px 0;text-align:center;color:var(--ink3);font-family:var(--mono);font-size:0.9rem}
@@ -393,17 +395,18 @@ function normalize(data){
     items.push({
       id, category:'press', title:p.headline, outlet:p.outlet, date:p.date,
       desc: p.quote ? `"${p.quote}"` : `Trey Ford is quoted in this article by ${p.outlet}.`,
-      link:p.link, image:null, topics:p.topics||''
+      link:p.link, archive:p.archive||null, image:null, topics:p.topics||''
     });
   });
   (data.speaking||[]).forEach(s => {
     id++;
     const fmt=(s.format||'').toLowerCase();
     const isAV = !!s.video || /video|podcast|webinar|webcast/.test(fmt);
+    const linkField = s.video ? 'video' : s.proof ? 'proof' : s.slides ? 'slides' : null;
     items.push({
       id, category: isAV?'audio-video':'stage', title:s.title, outlet:s.event, date:s.date,
       desc: s.summary || `${s.format||'Appearance'} at ${s.event}.`,
-      link: s.video||s.proof||s.slides||'#', image: s.image||ytThumb(s.video), topics:s.topics||''
+      link: linkField ? s[linkField] : '#', archive: linkField ? (s[linkField+'_archive']||null) : null, image: s.image||ytThumb(s.video), topics:s.topics||''
     });
   });
   (data.authored||[]).forEach(a => {
@@ -411,7 +414,7 @@ function normalize(data){
     items.push({
       id, category:'by-trey', title:a.headline, outlet:a.outlet, date:a.date,
       desc: `An article written by Trey Ford, published by ${a.outlet}.`,
-      link:a.link, image:null, topics:a.topics||''
+      link:a.link, archive:a.archive||null, image:null, topics:a.topics||''
     });
   });
   (data.profiles||[]).forEach(p => {
@@ -419,7 +422,7 @@ function normalize(data){
     items.push({
       id, category:'profiles', title:p.headline, outlet:p.outlet, date:p.date,
       desc: `A biographical profile of Trey Ford published by ${p.outlet}.`,
-      link:p.link, image:null, topics:p.topics||''
+      link:p.link, archive:p.archive||null, image:null, topics:p.topics||''
     });
   });
   return items;
@@ -572,6 +575,7 @@ function renderDetail(id){
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><path d="M15 3h6v6M10 14L21 3"/></svg>
       View source
     </a>
+    ${item.archive ? `<a class="archive-link" href="${esc(item.archive)}" target="_blank" rel="noopener" title="Snapshot saved by the Internet Archive Wayback Machine">Archived copy</a>` : ''}
   </div>`;
 }
 

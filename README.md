@@ -1,2 +1,11 @@
 # media-asktrey
 media page for asktrey.com
+
+## Archived copies
+
+Items carry an Internet Archive snapshot beside their original link (`archive`
+for `link`; `video_archive`, `proof_archive`, `slides_archive` on speaking).
+The page shows it as a small "Archived copy" link next to "View source".
+After a new Wayback run, refresh them with:
+
+    python3 scripts/apply_wayback.py wayback_snapshots.csv [more_rounds.csv ...]

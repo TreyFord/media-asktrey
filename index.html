@@ -168,6 +168,23 @@ button{font-family:inherit;cursor:pointer}
 .archive-link{display:inline-block;margin-left:16px;font-family:var(--mono);font-size:0.8rem;color:var(--ink3);text-decoration:underline}
 .archive-link:hover{color:var(--accent)}
 
+/* ---- Black Hat card ---- */
+.bh-card{max-width:760px;margin:36px 0 56px;border:1px solid var(--line);border-radius:18px;padding:28px;background:var(--bg);box-shadow:var(--shadow)}
+.bh-top{display:flex;align-items:center;gap:18px;padding-bottom:20px;border-bottom:1px solid var(--line)}
+.bh-logo{width:64px;height:64px;flex-shrink:0;border-radius:12px;border:1px solid var(--line);background:#fff;display:flex;align-items:center;justify-content:center;padding:8px}
+.bh-logo img{max-width:100%;max-height:100%;object-fit:contain;filter:grayscale(100%) brightness(0.2)}
+.bh-top h1{font-family:var(--serif);font-size:1.6rem;font-weight:700;letter-spacing:-.02em;line-height:1.2}
+.bh-top p{color:var(--ink3);font-size:0.9rem;margin-top:4px}
+.bh-card h2{font-family:var(--mono);font-size:0.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink3);margin:22px 0 8px}
+.bh-roles{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px 20px}
+.bh-year{display:grid;grid-template-columns:56px 1fr;gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.bh-year:first-of-type{border-top:none}
+.bh-label{font-family:var(--mono);font-size:0.82rem;color:var(--accent);padding-top:2px}
+.bh-item+.bh-item{margin-top:10px}
+.bh-item a{color:var(--ink);font-size:0.95rem;line-height:1.4;text-decoration:underline;text-decoration-color:var(--line-strong);text-underline-offset:3px}
+.bh-item a:hover{color:var(--accent)}
+.bh-role{color:var(--ink3);font-size:0.82rem;line-height:1.4}
+
 /* ---- Empty state ---- */
 .empty{padding:60px 0;text-align:center;color:var(--ink3);font-family:var(--mono);font-size:0.9rem}
 
@@ -503,11 +520,12 @@ function getFiltered(){
 
 function renderHero(){
   const slot = document.getElementById('hero-slot');
+  if (state.blackHat){ slot.innerHTML = ''; return; }
   if (!state.route && !state.itemId){
     slot.innerHTML = `<div class="hero">
       <div class="eyebrow"><span class="dot"></span>MEDIA ARCHIVE</div>
       <h1>Trey Ford, <span class="accent">on the record.</span></h1>
-      <p>${ITEMS.length}+ verified appearances across press, podcasts and video, speaking engagements, profiles, and published writing. Trey is IANS Faculty and former Black Hat GM.</p>
+      <p>${ITEMS.length}+ verified appearances across press, podcasts and video, speaking engagements, profiles, and published writing. Trey is IANS Faculty and former <a href="#/black-hat">Black Hat</a> GM.</p>
       <div class="search-row">
         <input type="search" id="search-input" placeholder="Search title, publisher, topic&hellip;" value="${esc(state.q)}">
       </div>
@@ -526,7 +544,7 @@ function renderHero(){
 
 function renderFilters(){
   const slot = document.getElementById('filter-slot');
-  if (state.itemId){ slot.innerHTML=''; return; }
+  if (state.itemId || state.blackHat){ slot.innerHTML=''; return; }
   const counts = {};
   ITEMS.forEach(i => counts[i.category] = (counts[i.category]||0)+1);
   const cats = ['','press','audio-video','stage','profiles','by-trey'];
@@ -535,7 +553,7 @@ function renderFilters(){
     const count = c ? counts[c] : ITEMS.length;
     const active = state.route === c ? 'active' : '';
     return `<a class="pill ${active}" href="#/${c}" style="text-decoration:none">${label}<span class="count">${count}</span></a>`;
-  }).join('');
+  }).join('') + '<a class="pill" href="#/black-hat" style="text-decoration:none">Black Hat record</a>';
 
   const years = {};
   const catFiltered = state.route ? ITEMS.filter(i => i.category === state.route) : ITEMS;
@@ -587,6 +605,41 @@ function renderDetail(id){
   </div>`;
 }
 
+function bhItem(entry){
+  return `<div class="bh-item"><a href="${esc(entry.url)}" target="_blank" rel="noopener">${esc(entry.what)}</a>
+    ${entry.role ? `<div class="bh-role">${esc(entry.role)}</div>` : ''}</div>`;
+}
+
+function blackHatHTML(record){
+  const total = record.years.reduce((n, y) => n + y.items.length, 0);
+  return `<div class="bh-card">
+    <div class="bh-top">
+      <div class="bh-logo"><img src="logos/black-hat.png" alt="Black Hat"></div>
+      <div><h1>Trey Ford at Black Hat</h1><p>${total} appearances since ${esc(record.years[record.years.length-1].year)}, each with a public link.</p></div>
+    </div>
+    <h2>Roles</h2>
+    <div class="bh-roles">${record.roles.map(bhItem).join('')}</div>
+    <h2>On the record, by year</h2>
+    ${record.years.map(y => `<div class="bh-year"><div class="bh-label">${esc(y.year)}</div><div>${y.items.map(bhItem).join('')}</div></div>`).join('')}
+  </div>`;
+}
+
+let blackHatRecord = null;
+async function renderBlackHat(){
+  const slot = document.getElementById('content-slot');
+  try {
+    if (!blackHatRecord){
+      slot.innerHTML = `<div class="empty">Loading&hellip;</div>`;
+      const r = await fetch('black-hat.json', {cache:'no-store'});
+      if (!r.ok) throw new Error('HTTP '+r.status);
+      blackHatRecord = await r.json();
+    }
+    if (state.blackHat) slot.innerHTML = `<div class="detail" style="padding-bottom:0"><a class="back" href="#/" style="margin-bottom:0">&larr; all items</a></div>` + blackHatHTML(blackHatRecord);
+  } catch (err) {
+    if (state.blackHat) slot.innerHTML = `<div class="empty">Could not load the Black Hat record &mdash; ${esc(err.message)}.</div>`;
+  }
+}
+
 function renderGrid(){
   const slot = document.getElementById('content-slot');
   const filtered = getFiltered();
@@ -628,7 +681,9 @@ function renderGrid(){
 function render(){
   renderHero();
   renderFilters();
-  if (state.itemId){
+  if (state.blackHat){
+    renderBlackHat();
+  } else if (state.itemId){
     renderDetail(state.itemId);
   } else {
     renderGrid();
@@ -638,6 +693,7 @@ function render(){
 function parseHash(){
   const h = location.hash.replace(/^#\/?/, '');
   const parts = h.split('/').filter(Boolean);
+  state.blackHat = parts[0] === 'black-hat';
   if (parts[0] === 'item' && parts[1]){
     state.itemId = parseInt(parts[1],10);
     return;

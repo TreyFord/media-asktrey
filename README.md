@@ -24,3 +24,6 @@ goes in. Item pages are addressed by it (`#/item/ID`), so never change or
 reuse one. Then rebuild `llms.txt` and `feed.xml`:
 
     python3 scripts/build_text_files.py
+
+The Black Hat card at `#/black-hat` is built from `black-hat.json`. When a Black
+Hat session is added to `data.json`, add it there too.

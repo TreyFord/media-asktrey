@@ -18,11 +18,11 @@ He is a faculty member at IANS Research.
 
 ## Corpus Summary
 
-- 118 speaking engagements (2008-2026)
+- 121 speaking engagements (2008-2026)
 - 671 press appearances (2008-2026)
 - 24 authored works
 - 17 industry profiles
-- Total: 830 items
+- Total: 833 items
 
 ## Speaking Engagements
 
@@ -46,6 +46,9 @@ He is a faculty member at IANS Research.
 - [2026-08-18] No Trust Podcast (Jaye Tillson, John Spiegel): From Black Hat to AI: How Cybersecurity Is Changing (Podcast)
   Source: https://zerotrustforum.net/no-trust-podcast-trey-ford-from-blackhat-to-aihow-cybersecurity-is-changing
   Summary: No Trust Podcast interview with Jaye Tillson and John Spiegel tracing Trey Ford's path from Black Hat to AI-era security and how the field is changing.
+- [2026-08-04] Black Hat USA 2026, First Timers track, Las Vegas: So, You're at Black Hat - Now What? Lessons from Former First Timers (Panel)
+  Source: https://blackhat.com/us-26/features/schedule/index.html#so-youre-at-black-hat---now-what-lessons-from-former-first-timers-56413
+  Summary: Trey Ford spoke on a Black Hat USA 2026 panel helping first-time attendees get the most from the event.
 - [2026-08] Black Hat USA 2026 Startup Spotlight: Judge (Event role)
   Source: https://www.blackhat.com/us-26/spotlight.html
   Summary: Trey Ford served as a judge for the Black Hat USA 2026 Startup Spotlight competition.
@@ -68,6 +71,9 @@ He is a faculty member at IANS Research.
 - [2026] Peer Exchange dinner, San Francisco (Bugcrowd co-sponsor): Trust Is the Attack Surface: Next-Gen Supply Chain Threats in FinTech's Extended Enterprise (Moderator)
   Source: https://luma.com/PeerExchange
   Summary: Trey Ford moderated a San Francisco Peer Exchange dinner on supply chain threats across fintech companies' extended enterprise.
+- [2025-12-09] Black Hat Europe 2025, Financial Services Security Summit, London: When Trust Becomes the Threat: Next-Gen Supply Chain Attacks in FinTech's Extended Enterprise (Summit session)
+  Source: https://blackhat.com/archive/europe/2025/summit-sessions/schedule/index.html#when-trust-becomes-the-threat-next-gen-supply-chain-attacks-in-fintechs-extended-enterprise-49650
+  Summary: Trey Ford spoke at the Black Hat Europe 2025 Financial Services Security Summit. Held under the Chatham House Rule.
 - [2025-12-04] Bugcrowd Security Flash: CVE-2025-55182 (React Server Components RCE) (Video)
   Video: https://www.youtube.com/watch?v=pUDEpmMRkyQ
   Summary: Bugcrowd Security Flash video breaking down CVE-2025-55182, a remote code execution flaw in React Server Components.
@@ -174,9 +180,9 @@ He is a faculty member at IANS Research.
 - [2023-08] Black Hat USA 2023 Startup Spotlight: Judge (Event role)
   Source: https://blackhat.com/archive/usa/2023/spotlight.html
   Summary: Trey Ford judged the Black Hat USA 2023 Startup Spotlight competition, won by Mobb.
-- [2022-08-09] Black Hat USA 2022 CISO Summit: Advisory Panel Lock Note (with Wendy Nather, Saša Zdjelar, Justine Bone) (Panel)
+- [2022-08-09] Black Hat USA 2022 CISO Summit: Advisory Panel Lock Note (Panel)
   Source: https://blackhat.com/archive/usa/2022/ciso-summit.html
-  Summary: Black Hat USA 2022 CISO Summit closing 'lock note' panel with Wendy Nather, Saša Zdjelar and Justine Bone.
+  Summary: Trey Ford joined the closing panel at the Black Hat USA 2022 CISO Summit. Held under the Chatham House Rule.
 - [2022-08] Black Hat USA 2022 Innovation Spotlight: Judge (Event role)
   Source: https://www.darkreading.com/cyber-risk/supply-chain-security-startup-phylum-wins-the-first-black-hat-innovation-spotlight
   Summary: Trey Ford judged the first Black Hat Innovation Spotlight startup competition.
@@ -328,7 +334,12 @@ He is a faculty member at IANS Research.
 - [2014] SIRAcon 2014: Executive Reporting in the Age of Continuous Compromise (Conference talk)
   Video: https://www.youtube.com/watch?v=8NlFC199pN0
   Summary: SIRAcon 2014 talk on reporting security to executives in an era of continuous compromise.
+- [2013-08-01] Black Hat USA 2013, Las Vegas: Day Two Opening Remarks (before Brian Muirhead's keynote, "Take Risk, Don't Fail") (Keynote host)
+  Video: https://www.youtube.com/watch?v=X_j_WYjhNxE
+  Source: https://blackhat.com/latestintel/05232013-black-hat-usa-day-two-keynote-announced.html
+  Summary: Trey Ford, as Black Hat's general manager, opened day two of Black Hat USA 2013 ahead of Brian Muirhead's keynote.
 - [2013-07-31] Black Hat USA 2013, Las Vegas: Day One Keynote: Gen. Keith Alexander, NSA (introduced with Jeff Moss; moderated audience Q&A) (Keynote host / moderator)
+  Video: https://www.youtube.com/watch?v=xvVIZ4OyGnQ
   Source: https://www.americanrhetoric.com/speeches/keithalexanderblackhat2013.htm
   Summary: Trey Ford, as Black Hat's general manager, introduced NSA Director Gen. Keith Alexander's day-one keynote at Black Hat USA 2013 with Jeff Moss and moderated the audience Q&A, weeks after the Snowden disclosures.
 - [2012-07-18] SC Magazine podcast: Inside Look at Black Hat 2012 (Podcast interview)

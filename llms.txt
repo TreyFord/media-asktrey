@@ -7,7 +7,7 @@
 ## About Trey Ford
 
 Trey Ford is a cybersecurity executive, public speaker, and industry advisor.
-He serves as Chief Security & Trust Officer at Bugcrowd, where he leads security strategy,
+He serves as Chief Strategy and Trust Officer at Bugcrowd, where he leads security strategy,
 trust architecture, and customer-facing security programs. He holds a seat on the Black Hat
 global review board, leads Black Hat's CISO summit, and judges the Innovation Spotlight competition.
 He is a faculty member at IANS Research.

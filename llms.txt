@@ -18,11 +18,11 @@ He is a faculty member at IANS Research.
 
 ## Corpus Summary
 
-- 121 speaking engagements (2008-2026)
+- 122 speaking engagements (2008-2026)
 - 671 press appearances (2008-2026)
 - 24 authored works
 - 17 industry profiles
-- Total: 833 items
+- Total: 834 items
 
 ## Speaking Engagements
 
@@ -342,6 +342,9 @@ He is a faculty member at IANS Research.
   Video: https://www.youtube.com/watch?v=xvVIZ4OyGnQ
   Source: https://www.americanrhetoric.com/speeches/keithalexanderblackhat2013.htm
   Summary: Trey Ford, as Black Hat's general manager, introduced NSA Director Gen. Keith Alexander's day-one keynote at Black Hat USA 2013 with Jeff Moss and moderated the audience Q&A, weeks after the Snowden disclosures.
+- [2012-12-05] Black Hat Abu Dhabi 2012, Emirates Palace, Abu Dhabi: Welcome and introduction of keynote speaker Jeff Moss (Keynote host)
+  Source: https://blackhat.com/ad-12/schedule/briefings-5.html
+  Summary: Trey Ford, as Black Hat's general manager, introduced keynote speaker Jeff Moss at Black Hat Abu Dhabi 2012.
 - [2012-07-18] SC Magazine podcast: Inside Look at Black Hat 2012 (Podcast interview)
   Source: https://www.scworld.com/news/podcast-inside-look-at-black-hat-2012
   Summary: SC Magazine podcast preview of Black Hat USA 2012 with Trey Ford as Black Hat's general manager.

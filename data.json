@@ -10404,6 +10404,18 @@
       "proof": "https://blackhat.com/latestintel/05232013-black-hat-usa-day-two-keynote-announced.html",
       "summary": "Trey Ford, as Black Hat's general manager, opened day two of Black Hat USA 2013 ahead of Brian Muirhead's keynote.",
       "topics": "Black Hat & conferences"
+    },
+    {
+      "id": 834,
+      "date": "2012-12-05",
+      "event": "Black Hat Abu Dhabi 2012, Emirates Palace, Abu Dhabi",
+      "title": "Welcome and introduction of keynote speaker Jeff Moss",
+      "format": "Keynote host",
+      "status": "Partly verified",
+      "role": "General Manager, Black Hat",
+      "proof": "https://blackhat.com/ad-12/schedule/briefings-5.html",
+      "summary": "Trey Ford, as Black Hat's general manager, introduced keynote speaker Jeff Moss at Black Hat Abu Dhabi 2012.",
+      "topics": "Black Hat & conferences"
     }
   ],
   "authored": [

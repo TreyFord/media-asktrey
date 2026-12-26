@@ -1,0 +1,191 @@
+{
+  "roles": [
+    {
+      "what": "General Manager",
+      "role": "2012 to 2014",
+      "url": "https://blackhat.com/us-14/speakers/Trey-Ford.html"
+    },
+    {
+      "what": "Review Board",
+      "role": "Listed since 2014",
+      "url": "https://blackhat.com/review-board.html"
+    },
+    {
+      "what": "USA CISO Summit Advisory Board",
+      "role": "2019 to 2024",
+      "url": "https://blackhat.com/archive/usa/2024/ciso-summit.html"
+    },
+    {
+      "what": "Speaker Coach",
+      "role": "",
+      "url": "https://blackhat.com/html/speaker-coaches.html"
+    }
+  ],
+  "years": [
+    {
+      "year": "2026",
+      "items": [
+        {
+          "what": "Startup Spotlight, USA",
+          "role": "Judge",
+          "url": "https://www.blackhat.com/us-26/spotlight.html"
+        },
+        {
+          "what": "So, You're at Black Hat - Now What?, USA",
+          "role": "Panelist",
+          "url": "https://blackhat.com/us-26/features/schedule/index.html#so-youre-at-black-hat---now-what-lessons-from-former-first-timers-56413"
+        },
+        {
+          "what": "Changing Face of Bug Hunting",
+          "role": "Webcast with Daniel Cuthbert",
+          "url": "https://blackhat.com/html/webcast/05142026.html"
+        }
+      ]
+    },
+    {
+      "year": "2025",
+      "items": [
+        {
+          "what": "When Trust Becomes the Threat, Financial Services Security Summit, Europe",
+          "role": "Speaker, under the Chatham House Rule",
+          "url": "https://blackhat.com/archive/europe/2025/summit-sessions/schedule/index.html#when-trust-becomes-the-threat-next-gen-supply-chain-attacks-in-fintechs-extended-enterprise-49650"
+        },
+        {
+          "what": "Startup Spotlight, Europe",
+          "role": "Judge",
+          "url": "https://blackhat.com/archive/europe/2025/spotlight.html"
+        },
+        {
+          "what": "Startup Spotlight, USA",
+          "role": "Judge",
+          "url": "https://blackhat.com/archive/usa/2025/spotlight.html"
+        }
+      ]
+    },
+    {
+      "year": "2024",
+      "items": [
+        {
+          "what": "Startup Spotlight, USA",
+          "role": "Judge",
+          "url": "https://blackhat.com/archive/usa/2024/spotlight.html"
+        }
+      ]
+    },
+    {
+      "year": "2023",
+      "items": [
+        {
+          "what": "Startup Spotlight, USA",
+          "role": "Judge",
+          "url": "https://blackhat.com/archive/usa/2023/spotlight.html"
+        }
+      ]
+    },
+    {
+      "year": "2022",
+      "items": [
+        {
+          "what": "CISO Summit Advisory Panel Lock Note, USA",
+          "role": "Panelist, under the Chatham House Rule",
+          "url": "https://blackhat.com/archive/usa/2022/ciso-summit.html"
+        },
+        {
+          "what": "Innovation Spotlight, USA",
+          "role": "Judge",
+          "url": "https://www.darkreading.com/cyber-risk/supply-chain-security-startup-phylum-wins-the-first-black-hat-innovation-spotlight"
+        }
+      ]
+    },
+    {
+      "year": "2016",
+      "items": [
+        {
+          "what": "How to Survive Black Hat, USA Day Zero",
+          "role": "Talk",
+          "url": "https://blackhat.com/us-16/day-zero.html"
+        }
+      ]
+    },
+    {
+      "year": "2015",
+      "items": [
+        {
+          "what": "Getting It Right: Straight Talk on Threat & Information Sharing, USA",
+          "role": "Panel",
+          "url": "https://www.blackhat.com/us-15/briefings.html#panel-getting-it-right-straight-talk-on-threat-and-information-sharing"
+        },
+        {
+          "what": "Academic Welcome Breakfast preview, USA",
+          "role": "Announced, with Steve Wylie",
+          "url": "https://blackhat.com/latestintel/07292015-its-all-about-community.html"
+        }
+      ]
+    },
+    {
+      "year": "2014",
+      "items": [
+        {
+          "what": "The Big Chill: Legal Landmines that Stifle Security Research, USA",
+          "role": "Briefing",
+          "url": "https://www.youtube.com/watch?v=8UUIFyr-85Q"
+        },
+        {
+          "what": "Responsible Disclosure Roundtable: You Mad Bro?, USA",
+          "role": "Moderator",
+          "url": "https://blackhat.com/us-14/roundtables.html"
+        }
+      ]
+    },
+    {
+      "year": "2013",
+      "items": [
+        {
+          "what": "Day Two opening remarks, USA",
+          "role": "Keynote host",
+          "url": "https://www.youtube.com/watch?v=X_j_WYjhNxE"
+        },
+        {
+          "what": "Gen. Keith Alexander keynote, USA",
+          "role": "Introduction and Q&A",
+          "url": "https://www.youtube.com/watch?v=xvVIZ4OyGnQ"
+        }
+      ]
+    },
+    {
+      "year": "2012",
+      "items": [
+        {
+          "what": "Welcome and Jeff Moss keynote, Abu Dhabi",
+          "role": "Introduced the keynote speaker",
+          "url": "https://blackhat.com/ad-12/schedule/briefings-5.html"
+        }
+      ]
+    },
+    {
+      "year": "2009",
+      "items": [
+        {
+          "what": "Mo' Money Mo' Problems, USA",
+          "role": "Briefing with Jeremiah Grossman",
+          "url": "https://www.youtube.com/watch?v=VJnabNjj3G4"
+        },
+        {
+          "what": "Get Rich or Die Trying, DC",
+          "role": "Briefing with Jeremiah Grossman",
+          "url": "https://blackhat.com/html/bh-dc-09/bh-dc-09-speakers.html"
+        }
+      ]
+    },
+    {
+      "year": "2008",
+      "items": [
+        {
+          "what": "Get Rich or Die Trying, USA",
+          "role": "Briefing with Jeremiah Grossman",
+          "url": "https://www.youtube.com/watch?v=SIMF8bp5-qg"
+        }
+      ]
+    }
+  ]
+}

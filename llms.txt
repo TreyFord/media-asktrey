@@ -18,11 +18,11 @@ He is a faculty member at IANS Research.
 
 ## Corpus Summary
 
-- 122 speaking engagements (2008-2026)
+- 128 speaking engagements (2008-2026)
 - 671 press appearances (2008-2026)
 - 24 authored works
 - 17 industry profiles
-- Total: 834 items
+- Total: 840 items
 
 ## Speaking Engagements
 
@@ -300,6 +300,9 @@ He is a faculty member at IANS Research.
 - [2014-07-09] SC Magazine video (with Danielle Walker): The Evolving Role of the CSO (Video interview)
   Video: https://www.youtube.com/watch?v=GiwgO_zV4SE
   Summary: SC Magazine video interview with Danielle Walker on the evolving role of the chief security officer.
+- [2014-05-13] Secure360 2014: Viruses, Malware and Threats (Conference talk)
+  Source: https://web.archive.org/web/20140518013419/http://secure360.org/schedule/viruses-malware-and-threats/
+  Summary: Trey Ford's Secure360 2014 talk covered five decades of threat history and tactics for detection and containment.
 - [2014-05] Infosecurity Europe 2014, London: Phishing Threats (ITProPortal interview) (Video interview)
   Video: https://www.youtube.com/watch?v=Gzy4O6ZpuPE
   Summary: ITProPortal video interview at Infosecurity Europe 2014 on phishing threats.
@@ -348,6 +351,9 @@ He is a faculty member at IANS Research.
 - [2012-07-18] SC Magazine podcast: Inside Look at Black Hat 2012 (Podcast interview)
   Source: https://www.scworld.com/news/podcast-inside-look-at-black-hat-2012
   Summary: SC Magazine podcast preview of Black Hat USA 2012 with Trey Ford as Black Hat's general manager.
+- [2009-09-23] Hacker Halted USA 2009 (EC-Council), Miami: Hacker Halted USA 2009 speaker (Conference talk)
+  Source: https://web.archive.org/web/20090831094507/http://www.hackerhalted.com/Conference/ProgramAgenda/tabid/83/Default.aspx
+  Summary: Trey Ford was on the agenda for day one of Hacker Halted USA 2009 in Miami.
 - [2009-08-17] WhiteHat Security webinar: Mo' Money Mo' Problems: Making A LOT More Money on the Web the Black Hat Way (with Jeremiah Grossman) (Webinar)
   Source: https://web.archive.org/web/2010/http://www.whitehatsec.com/home/resource/presentation.html
   Summary: WhiteHat webinar version of the Black Hat 2009 talk on abusing website business logic for money.
@@ -359,6 +365,9 @@ He is a faculty member at IANS Research.
 - [2009-07-30] Network Security Podcast (Martin McKeay): Black Hat Microcast 5: Jeremiah Grossman and Trey Ford (Podcast)
   Source: https://web.archive.org/web/20090815/http://netsecpodcast.com/
   Summary: Short interview with Jeremiah Grossman and Trey Ford recorded at Black Hat USA 2009.
+- [2009-05-13] Secure360 2009 (Upper Midwest Security Alliance), Minnesota: Get Rich or Die Trying: Making Money on The Web, The Black Hat Way (Conference talk)
+  Source: https://web.archive.org/web/20090618225546/http://www.secure360.org/node/89
+  Summary: Trey Ford was a featured speaker at Secure360 2009, on how criminals make money from flaws in website business logic.
 - [2009-03-11] InfoSec World 2009: Best Practices for PCI 6.6 Compliance (half-day workshop, 3.5 hours) (Workshop)
   Source: https://treyford.wordpress.com/2009/03/11/links-for-infosec-world-workshop/
   Summary: A three-and-a-half-hour InfoSec World workshop led by Trey Ford on achieving and keeping PCI DSS compliance, with a reading list he posted for attendees.
@@ -376,9 +385,18 @@ He is a faculty member at IANS Research.
   Summary: WhiteHat webinar on its quarterly website vulnerability statistics.
 - [2008–2009 (likely)] Harvard University: Guest lecture on blind SQL injection and web application security (with Jeremiah Grossman) (Guest lecture)
   Summary: Trey Ford and Jeremiah Grossman of WhiteHat Security gave a guest lecture at Harvard on blind SQL injection and other web application attacks.
+- [2008-11-17] CSI 2008 (Computer Security Institute annual conference): Title unknown (web application security, possibly PCI) (Conference talk)
+  Source: https://www.darkreading.com/risk/whitehat-webinar-affordable-website-security-for-the-growing-business
+  Summary: Trey Ford spoke at the Computer Security Institute's 2008 conference while at WhiteHat Security, most likely on web application security and PCI compliance.
 - [2008-11] WhiteHat Security webinar: Lowering Web Application Security Total Cost of Ownership (TCO) (Webinar)
   Source: https://web.archive.org/web/200901/http://www.whitehatsec.com/home/resource/presentation.html
   Summary: WhiteHat webinar on reducing the cost of web application security.
+- [2008-10-29] Rochester Security Summit 2008 (ISSA Rochester chapter), Fairport, NY: Rochester Security Summit 2008 speaker (Conference talk)
+  Source: https://web.archive.org/web/20090503040828/http://www.rochestersecurity.org/speakers.html
+  Summary: Trey Ford spoke at the 2008 Rochester Security Summit, hosted by the ISSA Rochester chapter.
+- [2008-10-22] Information Technology in the Workplace (ITW) 2008: Title unknown (web application security, possibly PCI) (Conference talk)
+  Source: https://www.darkreading.com/risk/whitehat-webinar-affordable-website-security-for-the-growing-business
+  Summary: Trey Ford spoke at ITW 2008 while at WhiteHat Security, most likely on web application security and PCI compliance.
 - [2008-09-24] OWASP NYC AppSec 2008: Get Rich or Die Trying: Making Money on the Web, the Black Hat Way (with Tom Brennan, Jeremiah Grossman) (Conference talk)
   Video: https://www.youtube.com/watch?v=ickrJcB6mxM
   Source: https://wiki.owasp.org/index.php/OWASP_NYC_AppSec_2008_Conference
@@ -392,6 +410,9 @@ He is a faculty member at IANS Research.
   Source: https://treyford.wordpress.com/2008/07/17/good-times-in-toronto/
   Slides: https://wiki.owasp.org/images/7/7b/2008.07.17.OWASP.ppt.pdf
   Summary: OWASP chapter talk on business logic vulnerabilities in web applications.
+- [2008-06-19] ISACA Greater Houston Chapter meeting, Houston: Website Security Trends and Statistics, with a follow-up session on PCI 6.6 (Chapter talk)
+  Source: https://web.archive.org/web/20080927225828/http://isacahouston.org/meetingarchives.php
+  Summary: Trey Ford spoke to the ISACA Greater Houston chapter on website security trends and statistics, then on PCI 6.6.
 - [2008-05-21] WhiteHat Security webinar: PCI Requirement 6.6 (with Mark Meyer) (Webinar)
   Source: https://treyford.wordpress.com/2008/05/20/pci-66-webinar-tomorrow/
   Summary: A WhiteHat Security webinar in which Trey Ford walked through PCI DSS Requirement 6.6 and the choice between code review and web application firewalls for card-handling websites.
@@ -401,12 +422,9 @@ He is a faculty member at IANS Research.
 - [2008-05] F5 partner event, Seattle: F5 + WhiteHat integration (with Jeremiah Grossman) (Partner event talk)
   Source: https://treyford.wordpress.com/2008/05/12/quiet-week-well-sorta/
   Summary: At an F5 partner event in Seattle, Trey Ford and Jeremiah Grossman presented the integration between WhiteHat's website scanning and F5's web application firewall.
-- [2008 (likely spring)] InfoSec World 2008 (ITW): Title unknown (web application security, possibly PCI) (Conference talk)
-  Source: https://www.darkreading.com/risk/whitehat-webinar-affordable-website-security-for-the-growing-business
-  Summary: Trey Ford spoke at InfoSec World 2008 while at WhiteHat Security, most likely on web application security and PCI compliance.
-- [2008 (likely Nov)] CSI 2008 (Computer Security Institute annual conference): Title unknown (web application security, possibly PCI) (Conference talk)
-  Source: https://www.darkreading.com/risk/whitehat-webinar-affordable-website-security-for-the-growing-business
-  Summary: Trey Ford spoke at the Computer Security Institute's 2008 conference while at WhiteHat Security, most likely on web application security and PCI compliance.
+- [2008-04-22] TRISC 2008 (Texas Regional Infrastructure Security Conference), San Antonio: Top Website Vulnerabilities: Trends, Business Effects, How to Fight Them (Conference talk)
+  Source: https://web.archive.org/web/20080509123015/http://www.trisc.org/agenda/
+  Summary: Trey Ford's TRISC 2008 talk covered the most common website vulnerabilities, their business effects and how to fight them.
 - [Year unknown] Georgetown University, Washington DC: Guest lecture (topic unknown) (Guest lecture)
   Summary: Trey Ford gave a guest lecture at Georgetown University in Washington, DC.
 - [Current] IANS Research: IANS Faculty member (Event role)

@@ -16,3 +16,11 @@ The page puts quotation marks around a press item's `quote`, so that field
 holds Trey's exact words only. Paraphrases, captions and research notes go in
 `note`, which the page does not display. When `quote` is empty, the page shows
 a plain description based on `status`.
+
+## Adding items
+
+Give each new record in `data.json` the next unused `id`, whichever list it
+goes in. Item pages are addressed by it (`#/item/ID`), so never change or
+reuse one. Then rebuild `llms.txt` and `feed.xml`:
+
+    python3 scripts/build_text_files.py

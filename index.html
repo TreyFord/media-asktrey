@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Media Archive — Trey Ford</title>
-<meta name="description" content="Trey Ford's media archive: 480+ press appearances, speaking engagements, interviews, and published writing, searchable by category and year.">
+<meta name="description" content="Trey Ford's media archive: 800+ press appearances, speaking engagements, interviews, and published writing, searchable by category and year.">
 <meta name="author" content="Trey Ford">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -13,7 +13,7 @@
 <link rel="canonical" href="https://media.asktrey.com">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Media Archive — Trey Ford">
-<meta property="og:description" content="480+ press appearances, speaking engagements, interviews, and published writing.">
+<meta property="og:description" content="800+ press appearances, speaking engagements, interviews, and published writing.">
 <meta property="og:url" content="https://media.asktrey.com">
 <meta property="og:site_name" content="Trey Ford Media Archive">
 <meta property="og:image" content="https://media.asktrey.com/headshot.jpg">
@@ -353,8 +353,11 @@ function eventLogo(name){
   return null;
 }
 
-function faviconUrl(outlet){
-  const domain = OUTLET_DOMAINS[outlet];
+function faviconUrl(outlet, link){
+  let domain = OUTLET_DOMAINS[outlet];
+  if (!domain && link){
+    try { domain = new URL(link).hostname; } catch { /* no usable link */ }
+  }
   return domain ? `https://www.google.com/s2/favicons?domain=${domain}&sz=128` : null;
 }
 
@@ -399,38 +402,33 @@ function pressFallback(p){
 
 function normalize(data){
   const items = [];
-  let id = 0;
   (data.press||[]).forEach(p => {
-    id++;
     items.push({
-      id, category:'press', title:p.headline, outlet:p.outlet, date:p.date,
+      id:p.id, category:'press', title:p.headline, outlet:p.outlet, date:p.date,
       desc: p.quote ? `"${p.quote}"` : pressFallback(p),
       link:p.link, archive:p.archive||null, image:null, topics:p.topics||''
     });
   });
   (data.speaking||[]).forEach(s => {
-    id++;
     const fmt=(s.format||'').toLowerCase();
     const isAV = !!s.video || /video|podcast|webinar|webcast/.test(fmt);
     const linkField = s.video ? 'video' : s.proof ? 'proof' : s.slides ? 'slides' : null;
     items.push({
-      id, category: isAV?'audio-video':'stage', title:s.title, outlet:s.event, date:s.date,
+      id:s.id, category: isAV?'audio-video':'stage', title:s.title, outlet:s.event, date:s.date,
       desc: s.summary || `${s.format||'Appearance'} at ${s.event}.`,
       link: linkField ? s[linkField] : '#', archive: linkField ? (s[linkField+'_archive']||null) : null, image: s.image||ytThumb(s.video), topics:s.topics||''
     });
   });
   (data.authored||[]).forEach(a => {
-    id++;
     items.push({
-      id, category:'by-trey', title:a.headline, outlet:a.outlet, date:a.date,
+      id:a.id, category:'by-trey', title:a.headline, outlet:a.outlet, date:a.date,
       desc: `An article written by Trey Ford, published by ${a.outlet}.`,
       link:a.link, archive:a.archive||null, image:null, topics:a.topics||''
     });
   });
   (data.profiles||[]).forEach(p => {
-    id++;
     items.push({
-      id, category:'profiles', title:p.headline, outlet:p.outlet, date:p.date,
+      id:p.id, category:'profiles', title:p.headline, outlet:p.outlet, date:p.date,
       desc: `A biographical profile of Trey Ford published by ${p.outlet}.`,
       link:p.link, archive:p.archive||null, image:null, topics:p.topics||''
     });
@@ -446,7 +444,7 @@ function cardTile(item){
   if (logo){
     return `<div class="card-tile card-tile-logo"><img src="${esc(logo)}" alt="${esc(item.outlet)}" loading="lazy" data-outlet="${esc(item.outlet)}" onerror="handleFaviconError(this)"></div>`;
   }
-  const favicon = faviconUrl(item.outlet);
+  const favicon = faviconUrl(item.outlet, ['press','by-trey'].includes(item.category) ? item.link : null);
   const [bg,fg] = PALETTE[hashCode(item.outlet||'') % PALETTE.length];
   if (favicon){
     return `<div class="card-tile" style="background:${bg}">

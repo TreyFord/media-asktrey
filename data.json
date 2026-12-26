@@ -9383,13 +9383,13 @@
       "id": 390,
       "date": "2022-08-09",
       "event": "Black Hat USA 2022 CISO Summit",
-      "title": "Advisory Panel Lock Note (with Wendy Nather, Saša Zdjelar, Justine Bone)",
+      "title": "Advisory Panel Lock Note",
       "format": "Panel",
       "status": "Verified",
       "role": "Deputy CISO, Vista Equity Partners",
       "proof": "https://blackhat.com/archive/usa/2022/ciso-summit.html",
       "proof_archive": "https://web.archive.org/web/20261216020813/https://blackhat.com/archive/usa/2022/ciso-summit.html",
-      "summary": "Black Hat USA 2022 CISO Summit closing 'lock note' panel with Wendy Nather, Saša Zdjelar and Justine Bone.",
+      "summary": "Trey Ford joined the closing panel at the Black Hat USA 2022 CISO Summit. Held under the Chatham House Rule.",
       "topics": "CISO leadership; Black Hat & conferences"
     },
     {
@@ -9814,6 +9814,7 @@
       "title": "Day One Keynote: Gen. Keith Alexander, NSA (introduced with Jeff Moss; moderated audience Q&A)",
       "format": "Keynote host / moderator",
       "status": "Verified",
+      "video": "https://www.youtube.com/watch?v=xvVIZ4OyGnQ",
       "role": "General Manager, Black Hat",
       "proof": "https://www.americanrhetoric.com/speeches/keithalexanderblackhat2013.htm",
       "summary": "Trey Ford, as Black Hat's general manager, introduced NSA Director Gen. Keith Alexander's day-one keynote at Black Hat USA 2013 with Jeff Moss and moderated the audience Q&A, weeks after the Snowden disclosures.",
@@ -10366,6 +10367,43 @@
       "proof": "https://web.archive.org/web/200901/http://www.whitehatsec.com/home/resource/presentation.html",
       "summary": "WhiteHat webinar on reducing the cost of web application security.",
       "topics": "Security strategy"
+    },
+    {
+      "id": 831,
+      "date": "2026-08-04",
+      "event": "Black Hat USA 2026, First Timers track, Las Vegas",
+      "title": "So, You're at Black Hat - Now What? Lessons from Former First Timers",
+      "format": "Panel",
+      "status": "Verified",
+      "role": "CSTO, Bugcrowd",
+      "proof": "https://blackhat.com/us-26/features/schedule/index.html#so-youre-at-black-hat---now-what-lessons-from-former-first-timers-56413",
+      "summary": "Trey Ford spoke on a Black Hat USA 2026 panel helping first-time attendees get the most from the event.",
+      "topics": "Black Hat & conferences; Careers & workforce"
+    },
+    {
+      "id": 832,
+      "date": "2025-12-09",
+      "event": "Black Hat Europe 2025, Financial Services Security Summit, London",
+      "title": "When Trust Becomes the Threat: Next-Gen Supply Chain Attacks in FinTech's Extended Enterprise",
+      "format": "Summit session",
+      "status": "Verified",
+      "role": "CISO, Bugcrowd",
+      "proof": "https://blackhat.com/archive/europe/2025/summit-sessions/schedule/index.html#when-trust-becomes-the-threat-next-gen-supply-chain-attacks-in-fintechs-extended-enterprise-49650",
+      "summary": "Trey Ford spoke at the Black Hat Europe 2025 Financial Services Security Summit. Held under the Chatham House Rule.",
+      "topics": "Software supply chain security; Black Hat & conferences"
+    },
+    {
+      "id": 833,
+      "date": "2013-08-01",
+      "event": "Black Hat USA 2013, Las Vegas",
+      "title": "Day Two Opening Remarks (before Brian Muirhead's keynote, \"Take Risk, Don't Fail\")",
+      "format": "Keynote host",
+      "status": "Verified",
+      "video": "https://www.youtube.com/watch?v=X_j_WYjhNxE",
+      "role": "General Manager, Black Hat",
+      "proof": "https://blackhat.com/latestintel/05232013-black-hat-usa-day-two-keynote-announced.html",
+      "summary": "Trey Ford, as Black Hat's general manager, opened day two of Black Hat USA 2013 ahead of Brian Muirhead's keynote.",
+      "topics": "Black Hat & conferences"
     }
   ],
   "authored": [

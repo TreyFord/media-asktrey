@@ -5,7 +5,7 @@
   <link>https://media.asktrey.com</link>
   <description>Press appearances, speaking engagements, interviews, and published writing.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 26 Dec 2026 01:44:07 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 02:57:31 +0000</lastBuildDate>
   <item>
     <title>The cyber disclosure dilemma: Enterprises want researchers, but laws may deter them</title>
     <link>https://www.csoonline.com/article/4259764/the-cyber-disclosure-dilemma-enterprises-want-researchers-but-laws-may-deter-them.html</link>
@@ -201,6 +201,13 @@
     <guid isPermaLink="false">https://www.forbes.com/sites/daveywinder/2026/08/05/microsoft-defender-stops-ransomware-128-seconds/-2026-08-05</guid>
     <pubDate>Wed, 05 Aug 2026 00:00:00 +0000</pubDate>
     <description>Includes comments from Trey Ford, published by Forbes.</description>
+  </item>
+  <item>
+    <title>So, You're at Black Hat - Now What? Lessons from Former First Timers</title>
+    <link>https://blackhat.com/us-26/features/schedule/index.html#so-youre-at-black-hat---now-what-lessons-from-former-first-timers-56413</link>
+    <guid isPermaLink="false">https://blackhat.com/us-26/features/schedule/index.html#so-youre-at-black-hat---now-what-lessons-from-former-first-timers-56413-2026-08-04</guid>
+    <pubDate>Tue, 04 Aug 2026 00:00:00 +0000</pubDate>
+    <description>Trey Ford spoke on a Black Hat USA 2026 panel helping first-time attendees get the most from the event.</description>
   </item>
   <item>
     <title>Google's Cyber Threat Actor Naming System Ditches Jargon, Makes Intelligence More Actionable</title>
@@ -418,13 +425,6 @@
     <guid isPermaLink="false">https://securityboulevard.com/2026/04/ransomware-victims-up-389-tte-in-less-than-two-days-how-can-defenders-stay-ahead/-2026-04-30</guid>
     <pubDate>Thu, 30 Apr 2026 00:00:00 +0000</pubDate>
     <description>Includes comments from Trey Ford, published by Security Boulevard.</description>
-  </item>
-  <item>
-    <title>NIST’s New Prioritization Criteria for CVEs, Examined by Experts</title>
-    <link>https://www.securitymagazine.com/articles/102255-nists-new-prioritization-criteria-for-cves-examined-by-experts</link>
-    <guid isPermaLink="false">https://www.securitymagazine.com/articles/102255-nists-new-prioritization-criteria-for-cves-examined-by-experts-2026-04-23</guid>
-    <pubDate>Thu, 23 Apr 2026 00:00:00 +0000</pubDate>
-    <description>Includes comments from Trey Ford, published by Security Magazine.</description>
   </item>
 </channel>
 </rss>

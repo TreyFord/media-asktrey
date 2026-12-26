@@ -387,6 +387,16 @@ function ytThumb(url){
   return m ? `https://img.youtube.com/vi/${m[1]}/hqdefault.jpg` : null;
 }
 
+// Shown when a press item has no exact quote. `note` is never displayed.
+function pressFallback(p){
+  const status = (p.status||'').toLowerCase();
+  if (status.includes('interview')) return `An interview with Trey Ford, published by ${p.outlet}.`;
+  if (status.includes('mention')) return `Trey Ford is mentioned in this coverage by ${p.outlet}.`;
+  if (status.includes('appointment')) return `News of Trey Ford's new role, reported by ${p.outlet}.`;
+  if (status.includes('not confirmed')) return `Coverage by ${p.outlet}.`;
+  return `Includes comments from Trey Ford, published by ${p.outlet}.`;
+}
+
 function normalize(data){
   const items = [];
   let id = 0;
@@ -394,7 +404,7 @@ function normalize(data){
     id++;
     items.push({
       id, category:'press', title:p.headline, outlet:p.outlet, date:p.date,
-      desc: p.quote ? `"${p.quote}"` : `Trey Ford is quoted in this article by ${p.outlet}.`,
+      desc: p.quote ? `"${p.quote}"` : pressFallback(p),
       link:p.link, archive:p.archive||null, image:null, topics:p.topics||''
     });
   });

@@ -9,3 +9,10 @@ The page shows it as a small "Archived copy" link next to "View source".
 After a new Wayback run, refresh them with:
 
     python3 scripts/apply_wayback.py wayback_snapshots.csv [more_rounds.csv ...]
+
+## Press quotes
+
+The page puts quotation marks around a press item's `quote`, so that field
+holds Trey's exact words only. Paraphrases, captions and research notes go in
+`note`, which the page does not display. When `quote` is empty, the page shows
+a plain description based on `status`.

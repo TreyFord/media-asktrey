@@ -27,3 +27,10 @@ reuse one. Then rebuild `llms.txt` and `feed.xml`:
 
 The Black Hat card at `#/black-hat` is built from `black-hat.json`. When a Black
 Hat session is added to `data.json`, add it there too.
+
+## Navigation bar
+
+The bar at the top is asktrey.com's own: the page loads `nav.css` and `nav.js`
+from https://asktrey.com, so edit the menu there and it changes here too. A
+short script at the end of `index.html` points the menu's relative links back
+at asktrey.com.

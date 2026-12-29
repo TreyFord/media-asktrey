@@ -18,11 +18,11 @@ He is a faculty member at IANS Research.
 
 ## Corpus Summary
 
-- 128 speaking engagements (2008-2026)
-- 671 press appearances (2008-2026)
+- 129 speaking engagements (2008-2026)
+- 672 press appearances (2008-2026)
 - 24 authored works
 - 17 industry profiles
-- Total: 840 items
+- Total: 842 items
 
 ## Speaking Engagements
 
@@ -394,6 +394,9 @@ He is a faculty member at IANS Research.
 - [2008-10-29] Rochester Security Summit 2008 (ISSA Rochester chapter), Fairport, NY: Rochester Security Summit 2008 speaker (Conference talk)
   Source: https://web.archive.org/web/20090503040828/http://www.rochestersecurity.org/speakers.html
   Summary: Trey Ford spoke at the 2008 Rochester Security Summit, hosted by the ISSA Rochester chapter.
+- [2008-10-23] Risk, Protection, and Access: Mastering Today's Security Threats (Dark Reading and InformationWeek virtual conference): Ten Security Threats Your Organization May Be Unable to Prevent (with Rich Mogull, HD Moore) (Virtual panel)
+  Source: https://securosis.com/blog/friday-update-its-0day-week/
+  Summary: Trey Ford joined Rich Mogull of Securosis and HD Moore of Metasploit on a panel about security threats that organizations may be unable to prevent, at a virtual conference run by Dark Reading and InformationWeek.
 - [2008-10-22] Information Technology in the Workplace (ITW) 2008: Title unknown (web application security, possibly PCI) (Conference talk)
   Source: https://www.darkreading.com/risk/whitehat-webinar-affordable-website-security-for-the-growing-business
   Summary: Trey Ford spoke at ITW 2008 while at WhiteHat Security, most likely on web application security and PCI compliance.
@@ -1755,6 +1758,8 @@ He is a faculty member at IANS Research.
   Link: https://www.itnews.com.au/news/businesses-at-risk-from-e-commerce-vulnerabilities-whitehat-143439
 - [2009-03-31] Threatpost: How to make money online without really trying (while at WhiteHat Security)
   Link: https://threatpost.com/how-make-money-online-without-really-trying-033109/72455/
+- [2008-08-13] iTnews: Business logic flaws endanger websites (while at WhiteHat Security)
+  Link: https://www.itnews.com.au/news/business-logic-flaws-endanger-websites-119453
 - [2008-08-12] SC Media: Business logic flaws endanger websites (while at WhiteHat Security)
   Link: https://www.scworld.com/news/business-logic-flaws-endanger-websites
 - [2008-08-12] eWeek: Some Net Crimes Still Easy Money (while at WhiteHat Security)
@@ -1865,5 +1870,5 @@ He is a faculty member at IANS Research.
   Link: https://about.me/treyford
 
 ---
-Generated: 2026-12-26
+Generated: 2026-12-29
 Source: https://media.asktrey.com/data.json

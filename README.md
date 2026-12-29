@@ -27,8 +27,7 @@ plain sentences in `record_note`, which appears on the item page and in
 - Detail never documented: "The session title is not on record."
 - No link: "A direct link to this coverage is not on file."
 - Original confirmed gone: "The original show notes are no longer online."
-- No public source: "Listed from Trey's own recollection. No public record has
-  been found."
+- No public source: "No public record of this lecture has been found."
 
 Say something is no longer online only after checking. When an item's main link
 is a web.archive.org copy, the page adds "Source page preserved by the

@@ -386,7 +386,7 @@ He is a faculty member at IANS Research.
   Summary: WhiteHat webinar on its quarterly website vulnerability statistics.
 - [2008–2009 (approx.)] Harvard University: Guest lecture on blind SQL injection and web application security (with Jeremiah Grossman) (Guest lecture)
   Summary: Trey Ford and Jeremiah Grossman of WhiteHat Security gave a guest lecture at Harvard on blind SQL injection and other web application attacks.
-  Record: Listed from Trey's own recollection. No public record has been found.
+  Record: No public record of this lecture has been found.
 - [2008-11-17] CSI 2008 (Computer Security Institute annual conference): CSI 2008 speaker (Conference talk)
   Source: https://www.darkreading.com/risk/whitehat-webinar-affordable-website-security-for-the-growing-business
   Summary: Trey Ford spoke at the Computer Security Institute's 2008 conference while at WhiteHat Security, most likely on web application security and PCI compliance.
@@ -435,7 +435,7 @@ He is a faculty member at IANS Research.
   Summary: Trey Ford's TRISC 2008 talk covered the most common website vulnerabilities, their business effects and how to fight them.
 - Georgetown University, Washington DC: Guest lecture (Guest lecture)
   Summary: Trey Ford gave a guest lecture at Georgetown University in Washington, DC.
-  Record: Listed from Trey's own recollection. The date and topic are not on record, and no public record has been found.
+  Record: The date and topic are not on record, and no public record of this lecture has been found.
 - [Current] IANS Research: IANS Faculty member (Event role)
   Source: https://www.ians.com/faculty/trey-ford
   Summary: Trey Ford is on the IANS Research faculty, advising security leaders through IANS forums and briefings.

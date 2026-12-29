@@ -26,8 +26,8 @@ Explain a gap in `record_note`, which appears on the item page and in
 
 - Lost records: "The original record is no longer online." Be specific where
   you can: "The original show notes are no longer online."
-- A recent event with no public page: "No public record of this lecture has
-  been found."
+- Never public: say who it was for, such as "Lecture for a master's program,
+  available only to enrolled students."
 
 Look for the original before adding a note, and link it if it turns up. When an
 item's main link is a web.archive.org copy, the page adds "Source page preserved

@@ -38,7 +38,7 @@ He is a faculty member at IANS Research.
   Summary: Conference talk at CYBR.SEC.CON 2026 in Houston arguing that many breaches stem from flawed reasoning and assumptions rather than novel zero-day exploits.
 - [2026-11] Georgetown University, Washington DC: Lectured on Research, Disclosure, AI, and Bounty Program Strategy (Guest lecture)
   Summary: Trey Ford lectured at Georgetown University in Washington, DC on security research, disclosure, AI, and bounty program strategy.
-  Record: No public record of this lecture has been found.
+  Record: Lecture for a master's program, available only to enrolled students.
 - [2026-10-29] Bugcrowd webinar with Pi Security: Accelerating Code Fixes (with Guy Arazi, Pi Security) (Webinar)
   Video: https://www.youtube.com/watch?v=6lGt1_IzzMs
   Source: https://infosec-conferences.com/event/20261029-accelerating-code-fixes/

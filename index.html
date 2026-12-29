@@ -164,6 +164,7 @@ button{font-family:inherit;cursor:pointer}
 .detail .body-text{color:var(--ink2);font-size:1.02rem;line-height:1.75;margin-bottom:28px}
 .detail .topics{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
 .detail .topic-chip{font-family:var(--mono);font-size:0.72rem;padding:5px 11px;border-radius:999px;border:1px solid var(--line);color:var(--ink3)}
+.record-note{color:var(--ink3);font-size:0.9rem;line-height:1.6;border-left:2px solid var(--line-strong);padding-left:14px;margin-bottom:28px}
 .cta-btn{display:inline-flex;align-items:center;gap:9px;padding:13px 24px;border-radius:11px;background:var(--ink);color:var(--bg);font-weight:600;font-size:0.92rem;transition:all .15s}
 .cta-btn:hover{background:var(--accent);color:#fff}
 .cta-btn svg{width:15px;height:15px}
@@ -417,7 +418,7 @@ function normalize(data){
   const items = [];
   (data.press||[]).forEach(p => {
     items.push({
-      id:p.id, category:'press', title:p.headline, outlet:p.outlet, date:p.date,
+      id:p.id, recordNote:p.record_note||'', category:'press', title:p.headline, outlet:p.outlet, date:p.date,
       desc: p.quote ? `"${p.quote}"` : pressFallback(p),
       link:p.link, archive:p.archive||null, image:null, topics:p.topics||''
     });
@@ -427,9 +428,9 @@ function normalize(data){
     const isAV = !!s.video || /video|podcast|webinar|webcast/.test(fmt);
     const linkField = s.video ? 'video' : s.proof ? 'proof' : s.slides ? 'slides' : null;
     items.push({
-      id:s.id, category: isAV?'audio-video':'stage', title:s.title, outlet:s.event, date:s.date,
+      id:s.id, recordNote:s.record_note||'', category: isAV?'audio-video':'stage', title:s.title, outlet:s.event, date:s.date,
       desc: s.summary || `${s.format||'Appearance'} at ${s.event}.`,
-      link: linkField ? s[linkField] : '#', archive: linkField ? (s[linkField+'_archive']||null) : null, image: s.image||ytThumb(s.video), topics:s.topics||''
+      link: linkField ? s[linkField] : null, archive: linkField ? (s[linkField+'_archive']||null) : null, image: s.image||ytThumb(s.video), topics:s.topics||''
     });
   });
   (data.authored||[]).forEach(a => {
@@ -480,17 +481,23 @@ function cardHTML(item){
       <div class="card-cat">${esc(CAT_LABEL[item.category])}</div>
       <div class="card-title">${esc(item.title)}</div>
       <div class="card-desc">${esc(item.desc)}</div>
-      <div class="card-foot">${esc(item.outlet)} &middot; ${fmtDate(item.date)}</div>
+      <div class="card-foot">${byline(item)}</div>
     </div>
   </div>`;
 }
 
 function fmtDate(d){
   if(!d) return '';
-  const dt = new Date(d+'T00:00:00');
+  if (/^\d{4}$/.test(d)) return d;
+  const monthOnly = /^\d{4}-\d\d$/.test(d); // no day on record, so don't show one
+  const dt = new Date(d+(monthOnly ? '-01' : '')+'T00:00:00');
   if (isNaN(dt)) return d;
+  if (monthOnly) return dt.toLocaleDateString('en-US',{month:'short',year:'numeric'});
   return dt.toLocaleDateString('en-US',{day:'2-digit',month:'short',year:'numeric'});
 }
+
+// Undated items show the outlet alone.
+function byline(item){ return [esc(item.outlet), fmtDate(item.date)].filter(Boolean).join(' &middot; '); }
 
 function yearOf(d){ const m = (d||'').match(/^\d{4}/); return m ? m[0] : ''; }
 
@@ -585,18 +592,22 @@ function renderDetail(id){
   const media = item.image ? `<div class="detail-media"><img src="${esc(item.image)}" alt=""></div>` : '';
   const topics = (item.topics||'').split(';').map(t=>t.trim()).filter(Boolean)
     .map(t => `<span class="topic-chip">${esc(t)}</span>`).join('');
+  // Some originals survive only as an Internet Archive copy, so that is the main link.
+  const archiveOnly = /^https?:\/\/web\.archive\.org\//.test(item.link||'');
+  const note = [item.recordNote, archiveOnly ? 'Source page preserved by the Internet Archive.' : ''].filter(Boolean).join(' ');
   slot.innerHTML = `<div class="detail">
     <a class="back" href="#/${state.route}">&larr; ${state.route ? esc(CAT_LABEL[state.route]) : 'all items'}</a>
     ${media}
     <span class="cat-tag tag-${item.category}">${esc(CAT_LABEL[item.category])}</span>
     <h1>${esc(item.title)}</h1>
-    <div class="byline">${esc(item.outlet)} &middot; ${fmtDate(item.date)}</div>
+    <div class="byline">${byline(item)}</div>
     <p class="body-text">${esc(item.desc)}</p>
     ${topics ? `<div class="topics">${topics}</div>` : ''}
-    <a class="cta-btn" href="${esc(item.link)}" target="_blank" rel="noopener">
+    ${note ? `<p class="record-note">${esc(note)}</p>` : ''}
+    ${item.link ? `<a class="cta-btn" href="${esc(item.link)}" target="_blank" rel="noopener">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><path d="M15 3h6v6M10 14L21 3"/></svg>
-      View source
-    </a>
+      ${archiveOnly ? 'View archived copy' : 'View source'}
+    </a>` : ''}
     ${item.archive ? `<a class="archive-link" href="${esc(item.archive)}" target="_blank" rel="noopener" title="Snapshot saved by the Internet Archive Wayback Machine">Archived copy</a>` : ''}
   </div>`;
 }

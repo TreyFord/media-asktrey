@@ -151,7 +151,7 @@ He is a faculty member at IANS Research.
 - [2025-01-16] Bugcrowd Security Flash: Salt Typhoon (with Casey Ellis) (Video)
   Video: https://www.youtube.com/watch?v=dGZh10ZUdXI
   Summary: Bugcrowd Security Flash with Casey Ellis on the Salt Typhoon intrusions into U.S. telecom carriers.
-- [2024–2026] University of Texas at Austin, School of Information, MS in Information Security and Privacy (MSISP): Guest lectures (topics unknown) (Guest lectures (recurring))
+- [2024–2026] University of Texas at Austin, School of Information, MS in Information Security and Privacy (MSISP): Guest lectures, information security and privacy (Guest lectures (recurring))
   Source: https://www.linkedin.com/in/treyford/
   Summary: Trey Ford has given recurring guest lectures in UT Austin's Master of Science in Information Security and Privacy program at the School of Information.
 - [2024-10] HOU.SEC.CON 2024, Houston: A CISO's First Principal Analysis of Incentive Alignment (Conference talk)
@@ -354,6 +354,7 @@ He is a faculty member at IANS Research.
 - [2009-09-23] Hacker Halted USA 2009 (EC-Council), Miami: Hacker Halted USA 2009 speaker (Conference talk)
   Source: https://web.archive.org/web/20090831094507/http://www.hackerhalted.com/Conference/ProgramAgenda/tabid/83/Default.aspx
   Summary: Trey Ford was on the agenda for day one of Hacker Halted USA 2009 in Miami.
+  Record: The session title is not on record.
 - [2009-08-17] WhiteHat Security webinar: Mo' Money Mo' Problems: Making A LOT More Money on the Web the Black Hat Way (with Jeremiah Grossman) (Webinar)
   Source: https://web.archive.org/web/2010/http://www.whitehatsec.com/home/resource/presentation.html
   Summary: WhiteHat webinar version of the Black Hat 2009 talk on abusing website business logic for money.
@@ -383,23 +384,27 @@ He is a faculty member at IANS Research.
 - [2009-02] WhiteHat Security webinar: Fourth Quarter 2008 Website Security Statistics (Webinar)
   Source: https://web.archive.org/web/2010/http://www.whitehatsec.com/home/resource/presentation.html
   Summary: WhiteHat webinar on its quarterly website vulnerability statistics.
-- [2008–2009 (likely)] Harvard University: Guest lecture on blind SQL injection and web application security (with Jeremiah Grossman) (Guest lecture)
+- [2008–2009 (approx.)] Harvard University: Guest lecture on blind SQL injection and web application security (with Jeremiah Grossman) (Guest lecture)
   Summary: Trey Ford and Jeremiah Grossman of WhiteHat Security gave a guest lecture at Harvard on blind SQL injection and other web application attacks.
-- [2008-11-17] CSI 2008 (Computer Security Institute annual conference): Title unknown (web application security, possibly PCI) (Conference talk)
+  Record: Listed from Trey's own recollection. No public record has been found.
+- [2008-11-17] CSI 2008 (Computer Security Institute annual conference): CSI 2008 speaker (Conference talk)
   Source: https://www.darkreading.com/risk/whitehat-webinar-affordable-website-security-for-the-growing-business
   Summary: Trey Ford spoke at the Computer Security Institute's 2008 conference while at WhiteHat Security, most likely on web application security and PCI compliance.
+  Record: The session title is not on record. The appearance is listed in Trey's 2009 speaker bio.
 - [2008-11] WhiteHat Security webinar: Lowering Web Application Security Total Cost of Ownership (TCO) (Webinar)
   Source: https://web.archive.org/web/200901/http://www.whitehatsec.com/home/resource/presentation.html
   Summary: WhiteHat webinar on reducing the cost of web application security.
 - [2008-10-29] Rochester Security Summit 2008 (ISSA Rochester chapter), Fairport, NY: Rochester Security Summit 2008 speaker (Conference talk)
   Source: https://web.archive.org/web/20090503040828/http://www.rochestersecurity.org/speakers.html
   Summary: Trey Ford spoke at the 2008 Rochester Security Summit, hosted by the ISSA Rochester chapter.
+  Record: The session title is not on record.
 - [2008-10-23] Risk, Protection, and Access: Mastering Today's Security Threats (Dark Reading and InformationWeek virtual conference): Ten Security Threats Your Organization May Be Unable to Prevent (with Rich Mogull, HD Moore) (Virtual panel)
   Source: https://securosis.com/blog/friday-update-its-0day-week/
   Summary: Trey Ford joined Rich Mogull of Securosis and HD Moore of Metasploit on a panel about security threats that organizations may be unable to prevent, at a virtual conference run by Dark Reading and InformationWeek.
-- [2008-10-22] Information Technology in the Workplace (ITW) 2008: Title unknown (web application security, possibly PCI) (Conference talk)
+- [2008-10-22] Information Technology in the Workplace (ITW) 2008: ITW 2008 speaker (Conference talk)
   Source: https://www.darkreading.com/risk/whitehat-webinar-affordable-website-security-for-the-growing-business
   Summary: Trey Ford spoke at ITW 2008 while at WhiteHat Security, most likely on web application security and PCI compliance.
+  Record: The session title is not on record. The appearance is listed in Trey's 2009 speaker bio.
 - [2008-09-24] OWASP NYC AppSec 2008: Get Rich or Die Trying: Making Money on the Web, the Black Hat Way (with Tom Brennan, Jeremiah Grossman) (Conference talk)
   Video: https://www.youtube.com/watch?v=ickrJcB6mxM
   Source: https://wiki.owasp.org/index.php/OWASP_NYC_AppSec_2008_Conference
@@ -428,8 +433,9 @@ He is a faculty member at IANS Research.
 - [2008-04-22] TRISC 2008 (Texas Regional Infrastructure Security Conference), San Antonio: Top Website Vulnerabilities: Trends, Business Effects, How to Fight Them (Conference talk)
   Source: https://web.archive.org/web/20080509123015/http://www.trisc.org/agenda/
   Summary: Trey Ford's TRISC 2008 talk covered the most common website vulnerabilities, their business effects and how to fight them.
-- [Year unknown] Georgetown University, Washington DC: Guest lecture (topic unknown) (Guest lecture)
+- Georgetown University, Washington DC: Guest lecture (Guest lecture)
   Summary: Trey Ford gave a guest lecture at Georgetown University in Washington, DC.
+  Record: Listed from Trey's own recollection. The date and topic are not on record, and no public record has been found.
 - [Current] IANS Research: IANS Faculty member (Event role)
   Source: https://www.ians.com/faculty/trey-ford
   Summary: Trey Ford is on the IANS Research faculty, advising security leaders through IANS forums and briefings.
@@ -625,8 +631,6 @@ He is a faculty member at IANS Research.
   Link: https://securityboulevard.com/2026/01/were-hiring-hacking-groups-recruit-teens-while-feds-want-to-ground-them/
 - [2026] ComputerWeekly.de: KI-Code: Die Risiken von Slopsquatting und Gegenmaßnahmen (while at Bugcrowd)
   Link: https://www.computerweekly.com/de/feature/KI-Code-Die-Risiken-von-Slopsquatting-und-Gegenmassnahmen
-- [2025/2026 ] Infosecurity Magazine: Cursor Autorun Flaw Lets Repositories Execute Code Without Consent (while at Bugcrowd)
-  Link: https://www.infosecurity-magazine.com/news/cursor-autorun-flaw-repos-execute/
 - [2025-12-22] Information Security Buzz: AI Is Moving Into Operational Technology, But Critical Infrastructure Isn't Ready (while at Bugcrowd)
   Link: https://securitybuzz.com/cybersecurity-news/ai-is-moving-into-operational-technology-but-critical-infrastructure-isnt-ready/
 - [2025-12-16] SecurityWeek: CISO Communities – Cybersecurity's Secret Weapon (while at Bugcrowd)
@@ -713,6 +717,8 @@ He is a faculty member at IANS Research.
   Link: https://www.scworld.com/news/china-linked-apt-targets-corporate-sql-databases-for-sensitive-intel-data
 - [2025-09-30] Hackread: Chinese APT Phantom Taurus Targeted MS Exchange Servers Over 3 Years (while at Bugcrowd)
   Link: https://hackread.com/chinese-apt-phantom-taurus-ms-exchange-servers/
+- [2025-09-26] Information Security Buzz: New Vulnerability Exposes Developers to Silent Code Execution (while at Bugcrowd)
+  Link: https://securitybuzz.com/cybersecurity-news/new-vulnerability-exposes-developers-to-silent-code-execution/
 - [2025-09-24] IT Pro: Pentesters are now a CISOs best friend as critical vulnerabilities skyrocket (while at Bugcrowd)
   Link: https://www.itpro.com/security/pentesters-are-now-a-cisos-best-friend-as-critical-vulnerabilities-skyrocket
 - [2025-09-24] SecureWorld: Secret Service Dismantles Major Telecom Threat Near UN Headquarters (while at Bugcrowd)
@@ -743,6 +749,8 @@ He is a faculty member at IANS Research.
   Link: https://www.securitymagazine.com/articles/101880-cyberattack-on-jaguar-land-rover-disrupts-business-operations
 - [2025-09-03] Information Security Buzz: Cyber Attack Severely Disrupts Jaguar Land Rover Production (while at Bugcrowd)
   Link: https://informationsecuritybuzz.com/cyber-attack-severely-disrupts-jaguar-land-rover-production/
+- [2025-09] Infosecurity Magazine: Cursor Autorun Flaw Lets Repositories Execute Code Without Consent (while at Bugcrowd)
+  Link: https://www.infosecurity-magazine.com/news/cursor-autorun-flaw-repos-execute/
 - [2025-08-29] Security Boulevard: Help Wanted: Dark Web Job Recruitment is Up (while at Bugcrowd)
   Link: https://securityboulevard.com/2025/08/help-wanted-dark-web-job-recruitment-is-up/
 - [2025-08-28] Forbes: Google Just Gave Android Users A Reason To Buy An iPhone (while at Bugcrowd)
@@ -811,6 +819,8 @@ He is a faculty member at IANS Research.
   Link: https://securitybuzz.com/cybersecurity-news/sudo-vulnerabilities-expose-millions-of-linux-systems-to-privilege-escalation/
 - [2025-08-04] Security Boulevard: NHIs Continue to Outpace Human Identities and Bump Up Security Risk (while at Bugcrowd)
   Link: https://securityboulevard.com/2025/08/nhis-continue-to-outpace-human-identities-and-bump-up-security-risk/
+- [2025-07-31] Information Security Buzz: FIDO Isn't Broken—But PoisonSeed Found a Way Around It (while at Bugcrowd)
+  Link: https://securitybuzz.com/cybersecurity-news/fido-isnt-broken-but-poisonseed-found-a-way-around-it/
 - [2025-07-31] Dark Reading: Funding the CVE Program of the Future
   Link: https://www.darkreading.com/cybersecurity-operations/funding-cve-program-future
 - [2025-07-31] Information Security Buzz: NIST Sharpens Focus On Software Security (while at Bugcrowd)
@@ -1001,6 +1011,8 @@ He is a faculty member at IANS Research.
   Link: https://www.cpomagazine.com/cyber-security/us-halts-cyber-operations-against-russia-after-ukraine-flap/
 - [2025-03-06] SecureWorld: Federal Contractor Cybersecurity Vulnerability Reduction Act Passes in U.S. House (while at Bugcrowd)
   Link: https://www.secureworld.io/industry-news/federal-contractor-cybersecurity-vulnerability-reduction-act-2025
+- [2025-03-06] Information Security Buzz: Report Reveals Open Source Security Crisis (while at Bugcrowd)
+  Link: https://securitybuzz.com/cybersecurity-news/report-reveals-open-source-security-crisis/
 - [2025-03-05] Security Magazine: Cyber operations against Russia halted, cyber leaders remain alert (while at Bugcrowd)
   Link: https://www.securitymagazine.com/articles/101438-cyber-operations-against-russia-halted-cyber-leaders-remain-alert
 - [2025-03-04] SecureWorld: U.S. Cyber Command Stand Down Order Sparks Security Concerns (while at Bugcrowd)
@@ -1211,6 +1223,7 @@ He is a faculty member at IANS Research.
   Link: https://www.darkreading.com/vulnerabilities-threats/stagefright-2-0-vuln-affects-nearly-all-android-devices
 - [2015-10] Paul's Security Weekly (show notes, Episode 437): Stagefright 2.0 comments cited in the show notes (while at Rapid7)
   Link: https://web.archive.org/web/2016/http://wiki.securityweekly.com/wiki/index.php/Episode437
+  Record: The original show notes are no longer online.
 - [2015-07-28] Computer Business Review (now Tech Monitor): Stagefright Android Vulnerability: 5 experts dissect the 'Heartbleed of mobile' (while at Rapid7)
   Link: https://www.techmonitor.ai/technology/cybersecurity/stagefright-android-vulnerability-5-experts-dissect-the-heartbleed-of-mobile-4633391
 - [2015-07-15] ZDNET: Black Hat attendee report highlights the mess we're in (while at Black Hat)
@@ -1329,6 +1342,8 @@ He is a faculty member at IANS Research.
   Link: https://www.esecurityplanet.com/networks/researchers-sony-hack-was-insider-breach/
 - [2014-12-30] SecurityWeek: Top Cybersecurity Headlines of 2014 (while at Rapid7)
   Link: https://www.securityweek.com/top-cybersecurity-headlines-2014/
+- [2014-12-24] Dark Reading: JPMorgan Hack: 2FA MIA In Breached Server (while at Rapid7)
+  Link: https://www.darkreading.com/perimeter/jpmorgan-hack-2fa-mia-in-breached-server
 - [2014-12-24] Threatpost: Two-Factor Snafu Opened Door to JPMorgan Breach (while at Rapid7)
   Link: https://threatpost.com/two-factor-snafu-opened-door-to-jpmorgan-breach/110119/
 - [2014-12-24] eSecurity Planet: Entry Point Identified for JPMorgan Chase Breach (while at Rapid7)
@@ -1389,8 +1404,6 @@ He is a faculty member at IANS Research.
   Link: https://www.csoonline.com/article/548264/email-security-still-a-struggle-for-most-companies.html
 - [2014-09-02] USA Today: Apple: nude photos leak not linked to systems breach (while at Rapid7)
   Link: https://www.usatoday.com/story/tech/2014/09/02/apple-denies-systems-breach-caused-nude-photos-leak/14982877/
-- [2014-09 (r] Dark Reading: JPMorgan Hack: 2FA MIA In Breached Server (while at Rapid7)
-  Link: https://www.darkreading.com/perimeter/jpmorgan-hack-2fa-mia-in-breached-server
 - [2014-09] SPAMfighter News: Home Depot Suffers Hack Possibly Endangering 56m Bank Cards (while at Rapid7)
   Link: http://www.spamfighter.com/News-19211-Home-Depot-Suffers-Hack-Possibly-Endangering-56m-Bank-Cards.htm
 - [2014-09] The Debt Lawyer (USA Today reprint): Home Depot Credit Cards could have been hacked (while at Rapid7)
@@ -1423,6 +1436,8 @@ He is a faculty member at IANS Research.
   Link: https://www.tomsguide.com/us/iot-attack-physical-impact,news-19182.html
 - [2014-07-10] ZDNET: Nest, Tor and more: Hot talks, cool hacks at Black Hat USA 2014 (while at Black Hat)
   Link: https://www.zdnet.com/article/nest-tor-and-more-hot-talks-cool-hacks-at-black-hat-usa-2014/
+- [2014-06-27] SC Media: The evolving role of the CSO (video) (while at Rapid7)
+  Link: https://www.scworld.com/news/the-evolving-role-of-the-cso
 - [2014-06-27] SecurityWeek: Longstanding Security Vulnerability Found in LZO Compression Algorithm (while at Rapid7)
   Link: https://www.securityweek.com/longstanding-security-vulnerability-found-lzo-compression-algorithm/
 - [2014-06-26] Dark Reading: Decades-Old Vulnerability Threatens Internet Of Things (while at Rapid7)
@@ -1502,7 +1517,9 @@ He is a faculty member at IANS Research.
 - [2014-05-21] New York Times: EBay Urges New Passwords After Breach (while at Rapid7)
   Link: https://www.nytimes.com/2014/05/22/technology/ebay-reports-attack-on-its-computer-network.html
 - [2014-05-21] Washington Post: eBay asks 145 million users to change passwords after data breach (while at Rapid7)
+  Record: A direct link to this coverage is not on file.
 - [2014-05-21] USA Today: EBay urging users to change passwords after breach (while at Rapid7)
+  Record: A direct link to this coverage is not on file.
 - [2014-05-21] Dark Reading: eBay Database Hacked With Stolen Employee Credentials (while at Rapid7)
   Link: https://www.darkreading.com/cyberattacks-data-breaches/ebay-database-hacked-with-stolen-employee-credentials
 - [2014-05-21] Threatpost: eBay Compromised in Data Breach, Urges Password Change (while at Rapid7)
@@ -1571,6 +1588,7 @@ He is a faculty member at IANS Research.
   Link: https://www.silicon.co.uk/workspace/target-hack-security-third-parties-138165
 - [2014-02] Paul's Security Weekly (show notes, Episode 364): Trey's security research talk cited in the show notes (while at Rapid7)
   Link: https://web.archive.org/web/2016/http://wiki.securityweekly.com/wiki/index.php/Episode364
+  Record: The original show notes are no longer online.
 - [2014-01-31] eWeek: Target Hack Blamed on Stolen Credentials: Who (while at Rapid7)
   Link: https://www.eweek.com/security/target-hack-blamed-on-stolen-credentials-who-s-at-fault/
 - [2014-01-30] SecurityWeek: Target: Attackers Used Stolen Vendor Credentials in Data Breach (while at Rapid7)
@@ -1593,10 +1611,10 @@ He is a faculty member at IANS Research.
   Link: http://www.esecurityplanet.com/network-security/laptop-thefts-expose-personal-medical-financial-data.html
 - [2014] eSecurity Planet: Gambling Site Acknowledges Four-Year-Old Data Breach (while at Black Hat)
   Link: http://www.esecurityplanet.com/network-security/gambling-site-acknowledges-four-year-old-data-breach.html
-- [2013/20] CSO Online: Ten tweets with Black Hat's Trey Ford (while at Black Hat)
-  Link: https://www.csoonline.com/article/2136543/ten-tweets-with-black-hat-s-trey-ford.html
 - [2013-12-11] The OCD Diaries: You’re a Good Man, Trey Ford (while at Black Hat)
   Link: https://theocddiaries.com/gratitude/youre-a-good-man-trey-ford/
+- [2013-11-19] CSO Online: Ten tweets with Black Hat's Trey Ford (while at Black Hat)
+  Link: https://www.csoonline.com/article/2136543/ten-tweets-with-black-hat-s-trey-ford.html
 - [2013-11-05] Black Hat (press release): Black Hat Asia 2014 Registration Now Open (while at Black Hat)
   Link: https://blackhat.com/latestintel/11052013-black-hat-asia-2014-registration-now-open.html
 - [2013-11-05] Dark Reading: Black Hat Asia 2014 Registration Now Open (while at Black Hat)
@@ -1614,6 +1632,7 @@ He is a faculty member at IANS Research.
 - [2013-08] TechTarget SearchSecurity: Black Hat 2013 attendance nears 7,500, tops 2012 (while at Black Hat)
   Link: https://searchsecurity.techtarget.com/news/2240202985/Black-Hat-2013-attendance-nears-7500-tops-2012
 - [2013-07-31] Las Vegas Sun: NSA chief heckled at Black Hat (while at Black Hat)
+  Record: A direct link to this coverage is not on file.
 - [2013-07-31] Nextgov: NSA Chief Asks Techies for Help, Not Backbench Criticism (while at Black Hat)
   Link: https://www.nextgov.com/cybersecurity/2013/07/nsa-chief-asks-techies-help-not-sideline-criticism/67832/?oref=ge-homepage-noscript-river
 - [2013-07-31] eWeek: Why Isn't Charlie Miller Speaking at Black Hat This Year? (while at Black Hat)
@@ -1772,14 +1791,6 @@ He is a faculty member at IANS Research.
   Link: https://www.darkreading.com/cyber-risk/hacking-without-exploits
 - [2008-05-17] Securology blog: Why You Don't Need a Web Application Layer Firewall (while at WhiteHat Security)
   Link: https://securology.blogspot.com/2008/05/
-- Information Security Buzz: Report Reveals Open Source Security Crisis (while at Bugcrowd)
-  Link: https://securitybuzz.com/cybersecurity-news/report-reveals-open-source-security-crisis/
-- Information Security Buzz: FIDO Isn't Broken—But PoisonSeed Found a Way Around It (while at Bugcrowd)
-  Link: https://securitybuzz.com/cybersecurity-news/fido-isnt-broken-but-poisonseed-found-a-way-around-it/
-- Information Security Buzz: New Vulnerability Exposes Developers to Silent Code Execution (while at Bugcrowd)
-  Link: https://securitybuzz.com/cybersecurity-news/new-vulnerability-exposes-developers-to-silent-code-execution/
-- SC Media: The evolving role of the CSO (video)
-  Link: https://www.scworld.com/news/the-evolving-role-of-the-cso
 
 ## Authored Works
 

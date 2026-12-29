@@ -19,19 +19,19 @@ a plain description based on `status`.
 
 ## Gaps and lost records
 
-Give an item a title that states what is known ("CSI 2008 speaker"), never
-"unknown". Leave out `date` when there isn't one. Explain a gap in one or two
-plain sentences in `record_note`, which appears on the item page and in
+Give an item a title that says what it was about, never "unknown". Leave out
+`date` when there isn't one; a season is written year first ("2008 Winter").
+Explain a gap in `record_note`, which appears on the item page and in
 `llms.txt`:
 
-- Detail never documented: "The session title is not on record."
-- No link: "A direct link to this coverage is not on file."
-- Original confirmed gone: "The original show notes are no longer online."
-- No public source: "No public record of this lecture has been found."
+- Lost records: "The original record is no longer online." Be specific where
+  you can: "The original show notes are no longer online."
+- A recent event with no public page: "No public record of this lecture has
+  been found."
 
-Say something is no longer online only after checking. When an item's main link
-is a web.archive.org copy, the page adds "Source page preserved by the
-Internet Archive." and labels the button "View archived copy" by itself.
+Look for the original before adding a note, and link it if it turns up. When an
+item's main link is a web.archive.org copy, the page adds "Source page preserved
+by the Internet Archive." and labels the button "View archived copy" by itself.
 
 ## Adding items
 

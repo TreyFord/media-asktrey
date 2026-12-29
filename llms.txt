@@ -36,6 +36,9 @@ He is a faculty member at IANS Research.
   Video: https://www.youtube.com/watch?v=lzU9L8hYGSw
   Source: https://www.youtube.com/watch?v=lzU9L8hYGSw
   Summary: Conference talk at CYBR.SEC.CON 2026 in Houston arguing that many breaches stem from flawed reasoning and assumptions rather than novel zero-day exploits.
+- [2026-11] Georgetown University, Washington DC: Lectured on Research, Disclosure, AI, and Bounty Program Strategy (Guest lecture)
+  Summary: Trey Ford lectured at Georgetown University in Washington, DC on security research, disclosure, AI, and bounty program strategy.
+  Record: No public record of this lecture has been found.
 - [2026-10-29] Bugcrowd webinar with Pi Security: Accelerating Code Fixes (with Guy Arazi, Pi Security) (Webinar)
   Video: https://www.youtube.com/watch?v=6lGt1_IzzMs
   Source: https://infosec-conferences.com/event/20261029-accelerating-code-fixes/
@@ -151,7 +154,7 @@ He is a faculty member at IANS Research.
 - [2025-01-16] Bugcrowd Security Flash: Salt Typhoon (with Casey Ellis) (Video)
   Video: https://www.youtube.com/watch?v=dGZh10ZUdXI
   Summary: Bugcrowd Security Flash with Casey Ellis on the Salt Typhoon intrusions into U.S. telecom carriers.
-- [2024–2026] University of Texas at Austin, School of Information, MS in Information Security and Privacy (MSISP): Guest lectures, information security and privacy (Guest lectures (recurring))
+- [2024–2026] University of Texas at Austin, School of Information, MS in Information Security and Privacy (MSISP): Guest Lecture on Cybersecurity Topics and AMAs (Guest lectures (recurring))
   Source: https://www.linkedin.com/in/treyford/
   Summary: Trey Ford has given recurring guest lectures in UT Austin's Master of Science in Information Security and Privacy program at the School of Information.
 - [2024-10] HOU.SEC.CON 2024, Houston: A CISO's First Principal Analysis of Incentive Alignment (Conference talk)
@@ -351,10 +354,10 @@ He is a faculty member at IANS Research.
 - [2012-07-18] SC Magazine podcast: Inside Look at Black Hat 2012 (Podcast interview)
   Source: https://www.scworld.com/news/podcast-inside-look-at-black-hat-2012
   Summary: SC Magazine podcast preview of Black Hat USA 2012 with Trey Ford as Black Hat's general manager.
-- [2009-09-23] Hacker Halted USA 2009 (EC-Council), Miami: Hacker Halted USA 2009 speaker (Conference talk)
+- [2009-09-23] Hacker Halted USA 2009 (EC-Council), Miami: Presenting on Web Application Security Program Strategy (Conference talk)
   Source: https://web.archive.org/web/20090831094507/http://www.hackerhalted.com/Conference/ProgramAgenda/tabid/83/Default.aspx
   Summary: Trey Ford was on the agenda for day one of Hacker Halted USA 2009 in Miami.
-  Record: The session title is not on record.
+  Record: The original record is no longer online.
 - [2009-08-17] WhiteHat Security webinar: Mo' Money Mo' Problems: Making A LOT More Money on the Web the Black Hat Way (with Jeremiah Grossman) (Webinar)
   Source: https://web.archive.org/web/2010/http://www.whitehatsec.com/home/resource/presentation.html
   Summary: WhiteHat webinar version of the Black Hat 2009 talk on abusing website business logic for money.
@@ -384,27 +387,24 @@ He is a faculty member at IANS Research.
 - [2009-02] WhiteHat Security webinar: Fourth Quarter 2008 Website Security Statistics (Webinar)
   Source: https://web.archive.org/web/2010/http://www.whitehatsec.com/home/resource/presentation.html
   Summary: WhiteHat webinar on its quarterly website vulnerability statistics.
-- [2008–2009 (approx.)] Harvard University: Guest lecture on blind SQL injection and web application security (with Jeremiah Grossman) (Guest lecture)
-  Summary: Trey Ford and Jeremiah Grossman of WhiteHat Security gave a guest lecture at Harvard on blind SQL injection and other web application attacks.
-  Record: No public record of this lecture has been found.
-- [2008-11-17] CSI 2008 (Computer Security Institute annual conference): CSI 2008 speaker (Conference talk)
+- [2008-11-17] CSI 2008 (Computer Security Institute annual conference): Presented on Application Security and PCI (Conference talk)
   Source: https://www.darkreading.com/risk/whitehat-webinar-affordable-website-security-for-the-growing-business
-  Summary: Trey Ford spoke at the Computer Security Institute's 2008 conference while at WhiteHat Security, most likely on web application security and PCI compliance.
-  Record: The session title is not on record. The appearance is listed in Trey's 2009 speaker bio.
+  Summary: Trey Ford spoke at the Computer Security Institute's 2008 conference while at WhiteHat Security, on application security and PCI compliance.
+  Record: The original record is no longer online. The appearance is listed in Trey's 2009 speaker bio.
 - [2008-11] WhiteHat Security webinar: Lowering Web Application Security Total Cost of Ownership (TCO) (Webinar)
   Source: https://web.archive.org/web/200901/http://www.whitehatsec.com/home/resource/presentation.html
   Summary: WhiteHat webinar on reducing the cost of web application security.
-- [2008-10-29] Rochester Security Summit 2008 (ISSA Rochester chapter), Fairport, NY: Rochester Security Summit 2008 speaker (Conference talk)
+- [2008-10-29] Rochester Security Summit 2008 (ISSA Rochester chapter), Fairport, NY: Presenting on Web Application Security Program Strategy (Conference talk)
   Source: https://web.archive.org/web/20090503040828/http://www.rochestersecurity.org/speakers.html
   Summary: Trey Ford spoke at the 2008 Rochester Security Summit, hosted by the ISSA Rochester chapter.
-  Record: The session title is not on record.
+  Record: The original record is no longer online.
 - [2008-10-23] Risk, Protection, and Access: Mastering Today's Security Threats (Dark Reading and InformationWeek virtual conference): Ten Security Threats Your Organization May Be Unable to Prevent (with Rich Mogull, HD Moore) (Virtual panel)
   Source: https://securosis.com/blog/friday-update-its-0day-week/
   Summary: Trey Ford joined Rich Mogull of Securosis and HD Moore of Metasploit on a panel about security threats that organizations may be unable to prevent, at a virtual conference run by Dark Reading and InformationWeek.
-- [2008-10-22] Information Technology in the Workplace (ITW) 2008: ITW 2008 speaker (Conference talk)
+- [2008-10-22] Information Technology in the Workplace (ITW) 2008: Presented on Application Security and PCI (Conference talk)
   Source: https://www.darkreading.com/risk/whitehat-webinar-affordable-website-security-for-the-growing-business
-  Summary: Trey Ford spoke at ITW 2008 while at WhiteHat Security, most likely on web application security and PCI compliance.
-  Record: The session title is not on record. The appearance is listed in Trey's 2009 speaker bio.
+  Summary: Trey Ford spoke at ITW 2008 while at WhiteHat Security, on application security and PCI compliance.
+  Record: The original record is no longer online. The appearance is listed in Trey's 2009 speaker bio.
 - [2008-09-24] OWASP NYC AppSec 2008: Get Rich or Die Trying: Making Money on the Web, the Black Hat Way (with Tom Brennan, Jeremiah Grossman) (Conference talk)
   Video: https://www.youtube.com/watch?v=ickrJcB6mxM
   Source: https://wiki.owasp.org/index.php/OWASP_NYC_AppSec_2008_Conference
@@ -433,9 +433,9 @@ He is a faculty member at IANS Research.
 - [2008-04-22] TRISC 2008 (Texas Regional Infrastructure Security Conference), San Antonio: Top Website Vulnerabilities: Trends, Business Effects, How to Fight Them (Conference talk)
   Source: https://web.archive.org/web/20080509123015/http://www.trisc.org/agenda/
   Summary: Trey Ford's TRISC 2008 talk covered the most common website vulnerabilities, their business effects and how to fight them.
-- Georgetown University, Washington DC: Guest lecture (Guest lecture)
-  Summary: Trey Ford gave a guest lecture at Georgetown University in Washington, DC.
-  Record: The date and topic are not on record, and no public record of this lecture has been found.
+- [2008 Winter] Harvard University: Guest Lecture on Syntactical Injection Attacks with Jeremiah Grossman (Guest lecture)
+  Summary: Trey Ford and Jeremiah Grossman of WhiteHat Security gave a guest lecture at Harvard on syntactical injection attacks.
+  Record: The original record is no longer online.
 - [Current] IANS Research: IANS Faculty member (Event role)
   Source: https://www.ians.com/faculty/trey-ford
   Summary: Trey Ford is on the IANS Research faculty, advising security leaders through IANS forums and briefings.
@@ -1517,9 +1517,9 @@ He is a faculty member at IANS Research.
 - [2014-05-21] New York Times: EBay Urges New Passwords After Breach (while at Rapid7)
   Link: https://www.nytimes.com/2014/05/22/technology/ebay-reports-attack-on-its-computer-network.html
 - [2014-05-21] Washington Post: eBay asks 145 million users to change passwords after data breach (while at Rapid7)
-  Record: A direct link to this coverage is not on file.
+  Link: https://www.washingtonpost.com/news/the-switch/wp/2014/05/21/ebay-asks-145-million-users-to-change-passwords-after-data-breach/
 - [2014-05-21] USA Today: EBay urging users to change passwords after breach (while at Rapid7)
-  Record: A direct link to this coverage is not on file.
+  Record: The original record is no longer online.
 - [2014-05-21] Dark Reading: eBay Database Hacked With Stolen Employee Credentials (while at Rapid7)
   Link: https://www.darkreading.com/cyberattacks-data-breaches/ebay-database-hacked-with-stolen-employee-credentials
 - [2014-05-21] Threatpost: eBay Compromised in Data Breach, Urges Password Change (while at Rapid7)
@@ -1631,8 +1631,8 @@ He is a faculty member at IANS Research.
   Link: https://www.darkreading.com/vulnerabilities-threats/record-breaking-black-hat-usa-2013-wraps
 - [2013-08] TechTarget SearchSecurity: Black Hat 2013 attendance nears 7,500, tops 2012 (while at Black Hat)
   Link: https://searchsecurity.techtarget.com/news/2240202985/Black-Hat-2013-attendance-nears-7500-tops-2012
-- [2013-07-31] Las Vegas Sun: NSA chief heckled at Black Hat (while at Black Hat)
-  Record: A direct link to this coverage is not on file.
+- [2013-07-31] Las Vegas Sun: NSA chief heckled at computer hacker's conference in Las Vegas (while at Black Hat)
+  Link: https://lasvegassun.com/news/2013/jul/31/nsa-chief-talks-hackers-conference-vegas/
 - [2013-07-31] Nextgov: NSA Chief Asks Techies for Help, Not Backbench Criticism (while at Black Hat)
   Link: https://www.nextgov.com/cybersecurity/2013/07/nsa-chief-asks-techies-help-not-sideline-criticism/67832/?oref=ge-homepage-noscript-river
 - [2013-07-31] eWeek: Why Isn't Charlie Miller Speaking at Black Hat This Year? (while at Black Hat)

@@ -489,6 +489,8 @@ function cardHTML(item){
 function fmtDate(d){
   if(!d) return '';
   if (/^\d{4}$/.test(d)) return d;
+  const season = d.match(/^(\d{4}) (Winter|Spring|Summer|Fall)$/); // year first, so it sorts and filters
+  if (season) return `${season[2]} ${season[1]}`;
   const monthOnly = /^\d{4}-\d\d$/.test(d); // no day on record, so don't show one
   const dt = new Date(d+(monthOnly ? '-01' : '')+'T00:00:00');
   if (isNaN(dt)) return d;

@@ -17,6 +17,22 @@ holds Trey's exact words only. Paraphrases, captions and research notes go in
 `note`, which the page does not display. When `quote` is empty, the page shows
 a plain description based on `status`.
 
+## Gaps and lost records
+
+Give an item a title that says what it was about, never "unknown". Leave out
+`date` when there isn't one; a season is written year first ("2008 Winter").
+Explain a gap in `record_note`, which appears on the item page and in
+`llms.txt`:
+
+- Lost records: "The original record is no longer online." Be specific where
+  you can: "The original show notes are no longer online."
+- Never public: say who it was for, such as "Lecture for a master's program,
+  available only to enrolled students."
+
+Look for the original before adding a note, and link it if it turns up. When an
+item's main link is a web.archive.org copy, the page adds "Source page preserved
+by the Internet Archive." and labels the button "View archived copy" by itself.
+
 ## Adding items
 
 Give each new record in `data.json` the next unused `id`, whichever list it

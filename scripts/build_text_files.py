@@ -60,12 +60,16 @@ def build_llms(data, about):
                 out.append(f"  {label}: {s[field]}")
         if s.get("summary"):
             out.append(f"  Summary: {s['summary']}")
+        if s.get("record_note"):
+            out.append(f"  Record: {s['record_note']}")
     out += ["", "## Press Coverage", ""]
     for p in newest_first(data["press"]):
         employer = f" (while at {p['employer']})" if p.get("employer") else ""
         out.append(f"- {stamp(p)}{p['outlet']}: {p['headline']}{employer}")
         if p.get("link"):
             out.append(f"  Link: {p['link']}")
+        if p.get("record_note"):
+            out.append(f"  Record: {p['record_note']}")
     for heading, key in (("Authored Works", "authored"), ("Industry Profiles", "profiles")):
         out += ["", f"## {heading}", ""]
         for r in newest_first(data[key]):

@@ -523,6 +523,13 @@ function getFiltered(){
   return list;
 }
 
+// Shown on the landing page and every category page, so an active search is always visible.
+function searchHTML(){
+  return `<div class="search-row">
+        <input type="search" id="search-input" aria-label="Search the media archive" placeholder="Search title, publisher, topic&hellip;" value="${esc(state.q)}">
+      </div>`;
+}
+
 function renderHero(){
   const slot = document.getElementById('hero-slot');
   if (state.blackHat){ slot.innerHTML = ''; return; }
@@ -531,20 +538,21 @@ function renderHero(){
       <div class="eyebrow"><span class="dot"></span>MEDIA ARCHIVE</div>
       <h1>Trey Ford, <span class="accent">on the record.</span></h1>
       <p>${ITEMS.length}+ appearances across press, podcasts and video, speaking engagements, profiles, and published writing. Trey is IANS Faculty and former Black Hat GM.</p>
-      <div class="search-row">
-        <input type="search" id="search-input" placeholder="Search title, publisher, topic&hellip;" value="${esc(state.q)}">
-      </div>
+      ${searchHTML()}
     </div>`;
-    document.getElementById('search-input').addEventListener('input', e => { state.q = e.target.value; state.page = 1; render(); });
   } else if (!state.itemId) {
     slot.innerHTML = `<div class="cat-header">
       <div class="eyebrow">Media Archive</div>
       <h1>${esc(CAT_LABEL[state.route])}</h1>
       <p>${esc(CAT_DESC[state.route])}</p>
+      ${searchHTML()}
     </div>`;
   } else {
     slot.innerHTML = '';
   }
+  // Refresh only the results: a full render() would replace the box mid-word and drop focus.
+  const box = document.getElementById('search-input');
+  if (box) box.addEventListener('input', e => { state.q = e.target.value; state.page = 1; renderGrid(); });
 }
 
 function renderFilters(){

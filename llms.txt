@@ -18,11 +18,11 @@ He is a faculty member at IANS Research.
 
 ## Corpus Summary
 
-- 129 speaking engagements (2008-2026)
+- 142 speaking engagements (2008-2026)
 - 672 press appearances (2008-2026)
 - 24 authored works
 - 17 industry profiles
-- Total: 842 items
+- Total: 855 items
 
 ## Speaking Engagements
 
@@ -154,20 +154,59 @@ He is a faculty member at IANS Research.
 - [2025-01-16] Bugcrowd Security Flash: Salt Typhoon (with Casey Ellis) (Video)
   Video: https://www.youtube.com/watch?v=dGZh10ZUdXI
   Summary: Bugcrowd Security Flash with Casey Ellis on the Salt Typhoon intrusions into U.S. telecom carriers.
+- [2025-01-16] The RSnake Show, Demo Day: Demo Day: Scythe (with Bryson Bort) (Video podcast (co-host))
+  Video: https://www.youtube.com/watch?v=2KWkS3DQEE4
+  Source: https://podcasters.spotify.com/pod/show/rsnake/episodes/Demo-Day---Scythe-e2tjdsq
+  Summary: Trey Ford and Robert 'RSnake' Hansen talk with Bryson Bort about Scythe, which lets red teams run simulated malware to test enterprise defenses.
 - [2024–2026] University of Texas at Austin, School of Information, MS in Information Security and Privacy (MSISP): Guest Lecture on Cybersecurity Topics and AMAs (Guest lectures (recurring))
   Source: https://www.linkedin.com/in/treyford/
   Summary: Trey Ford has given recurring guest lectures in UT Austin's Master of Science in Information Security and Privacy program at the School of Information.
+- [2024-12-05] The RSnake Show, Demo Day: Demo Day: Keep Aware (Video podcast (co-host))
+  Video: https://www.youtube.com/watch?v=M2aZeTHYR94
+  Summary: Trey Ford and Robert 'RSnake' Hansen look at Keep Aware's browser-based anti-phishing and URL filtering.
+- [2024-11-21] The RSnake Show, Demo Day: Demo Day: Push Security (Video podcast (co-host))
+  Video: https://www.youtube.com/watch?v=lQKvDz5ZgUA
+  Summary: Trey Ford and Robert 'RSnake' Hansen discuss Push Security's browser-based detection for identity and access control.
+- [2024-11-13] The RSnake Show, Demo Day: Demo Day: Reach Security (Video podcast (co-host))
+  Video: https://www.youtube.com/watch?v=hAN_gcw6W9c
+  Summary: Trey Ford and Robert 'RSnake' Hansen explore Reach Security's person-based risk approach to IT governance and control.
+- [2024-11-12] The RSnake Show, Demo Day: Demo Day: BigID (Video podcast (co-host))
+  Video: https://www.youtube.com/watch?v=y14VtTT6zOo
+  Summary: Trey Ford and Robert 'RSnake' Hansen review BigID's approach to finding, classifying and protecting data, including scoping what a breach exposed.
+- [2024-10-24] The RSnake Show, Demo Day: Demo Day: Hypori (Video podcast (co-host))
+  Video: https://www.youtube.com/watch?v=6vzW3ZwSLWs
+  Summary: Trey Ford and Robert 'RSnake' Hansen watch a Hypori demo of virtual mobile environments as an alternative to mobile device management.
+- [2024-10-01] The RSnake Show, Demo Day: Demo Day: Nucleus (Video podcast (co-host))
+  Video: https://www.youtube.com/watch?v=7R2hTyegNVI
+  Summary: Trey Ford and Robert 'RSnake' Hansen join the Nucleus founding team to see how the product unifies and automates disjointed security findings.
+- [2024-10-01] The RSnake Show, Demo Day: Demo Day: MirrorTab (Video podcast (co-host))
+  Video: https://www.youtube.com/watch?v=VVVvzAvbSWQ
+  Summary: Trey Ford and Robert 'RSnake' Hansen look at how MirrorTab stops malicious browser plugins from reading data meant for banks and other sensitive sites.
 - [2024-10] HOU.SEC.CON 2024, Houston: A CISO's First Principal Analysis of Incentive Alignment (Conference talk)
   Video: https://www.youtube.com/watch?v=Of__3JR3NWM
   Source: https://www.cybrsecmedia.com/a-cisos-first-principal-analysis-of-incentive-alignment/
   Summary: HOU.SEC.CON 2024 talk applying first-principles analysis to how incentives shape security outcomes for CISOs.
+- [2024-09-16] The RSnake Show, Demo Day: Demo Day: RAD Security (Video podcast (co-host))
+  Video: https://www.youtube.com/watch?v=6vKa6rev_t4
+  Summary: Trey Ford and Robert 'RSnake' Hansen watch a RAD Security demo on identifying threats in cloud and container environments.
+- [2024-09-05] The RSnake Show, Demo Day: Demo Day: Pellonium (Video podcast (co-host))
+  Video: https://www.youtube.com/watch?v=8KylIX4MEX8
+  Summary: Trey Ford and Robert 'RSnake' Hansen review Pellonium's cyber risk quantification product and how executives like to see risk data.
+- [2024-08-27] The RSnake Show, Demo Day: Demo Day: DryRun (with James Wickett) (Video podcast (co-host))
+  Video: https://www.youtube.com/watch?v=jQVECgoyq3U
+  Summary: Trey Ford and Robert 'RSnake' Hansen see how DryRun uses LLMs and GitHub integration to find code security issues, with James Wickett.
+- [2024-08-01] The RSnake Show, Demo Day: Demo Day: Vigilocity (with Karim Hijazi) (Video podcast (co-host))
+  Video: https://www.youtube.com/watch?v=BD2uB33XIAg
+  Summary: Trey Ford and Robert 'RSnake' Hansen watch Vigilocity CEO Karim Hijazi demo a platform that detects compromises from malware beaconing.
 - [2024-08] Black Hat USA 2024 Startup Spotlight: Judge (Event role)
   Source: https://blackhat.com/archive/usa/2024/spotlight.html
   Summary: Trey Ford judged the Black Hat USA 2024 Startup Spotlight competition, won by Knostic.
-- [2024-07-30] The RSnake Show, "Demo Day" series (13 episodes, Jul 2024 – Jan 2025): Co-host reacting to live vendor demos: RunReveal, Thinkst, Vigilocity, Pellonium, RAD Security, Nucleus, MirrorTab, Hypori, BigID, Reach Security, Push Security, Keep Aware, Scythe (Video podcast series)
-  Video: https://www.youtube.com/watch?v=rrfw7fct-Rg
-  Source: https://podcasters.spotify.com/pod/show/rsnake/episodes/Demo-Day---Scythe-e2tjdsq
-  Summary: Thirteen-episode 'Demo Day' series on The RSnake Show in which Trey Ford co-hosts live reactions to security vendor demos.
+- [2024-07-31] The RSnake Show, Demo Day: Demo Day: Thinkst (with Haroon Meer) (Video podcast (co-host))
+  Video: https://www.youtube.com/watch?v=Vg7YQwPsYKA
+  Summary: Trey Ford and Robert 'RSnake' Hansen talk with Thinkst CEO Haroon Meer about Canary, a honeypot and honeytoken product built for high-signal alerts.
+- [2024-07-30] The RSnake Show, Demo Day: Demo Day: RunReveal (with Evan Johnson) (Video podcast (co-host))
+  Video: https://www.youtube.com/watch?v=UA-HsWJ7_V8
+  Summary: Trey Ford and Robert 'RSnake' Hansen co-host the first Demo Day, reviewing a live demo of RunReveal's SIEM with Evan Johnson.
 - [2024-07-10] Deepwatch podcast: A Rundown of the SIEM Marketplace & Recent Consolidations (Video podcast)
   Video: https://www.youtube.com/watch?v=VRYi8iWDCqU
   Summary: Deepwatch video podcast on the SIEM market and recent vendor consolidation.
@@ -1881,5 +1920,5 @@ He is a faculty member at IANS Research.
   Link: https://about.me/treyford
 
 ---
-Generated: 2026-12-29
+Generated: 2026-12-31
 Source: https://media.asktrey.com/data.json

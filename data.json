@@ -2024,7 +2024,8 @@
       "employer": "Rapid7",
       "role": "Rapid7",
       "topics": "Data breaches; Identity & phishing",
-      "link": "https://www.washingtonpost.com/news/the-switch/wp/2014/05/21/ebay-asks-145-million-users-to-change-passwords-after-data-breach/"
+      "link": "https://www.washingtonpost.com/news/the-switch/wp/2014/05/21/ebay-asks-145-million-users-to-change-passwords-after-data-breach/",
+      "archive": "https://web.archive.org/web/20160213080225/https://www.washingtonpost.com/news/the-switch/wp/2014/05/21/ebay-asks-145-million-users-to-change-passwords-after-data-breach/"
     },
     {
       "id": 149,
@@ -2119,7 +2120,8 @@
       "employer": "Black Hat",
       "role": "Black Hat GM (moderator)",
       "topics": "Nation-state threats; Black Hat & conferences",
-      "link": "https://lasvegassun.com/news/2013/jul/31/nsa-chief-talks-hackers-conference-vegas/"
+      "link": "https://lasvegassun.com/news/2013/jul/31/nsa-chief-talks-hackers-conference-vegas/",
+      "archive": "https://web.archive.org/web/20130804115440/http://www.lasvegassun.com:80/news/2013/jul/31/nsa-chief-talks-hackers-conference-vegas/"
     },
     {
       "id": 156,
@@ -5593,6 +5595,7 @@
       "employer": "Bugcrowd",
       "role": "Chief strategy and trust officer, Bugcrowd",
       "link": "https://securityboulevard.com/2026/12/honeypot-or-art-handas-fake-data-flood-offers-real-lessons-for-cyber-defenders/",
+      "archive": "https://web.archive.org/web/20261211045754/https://securityboulevard.com/2026/12/honeypot-or-art-handas-fake-data-flood-offers-real-lessons-for-cyber-defenders/",
       "topics": "Security strategy"
     },
     {
@@ -5619,6 +5622,7 @@
       "role": "Chief strategy and trust officer, Bugcrowd",
       "author": "Deeba Ahmed",
       "link": "https://hackread.com/microsoft-vulnerabilities-drop-critical-flaws-double/",
+      "archive": "https://web.archive.org/web/20260422051754/https://hackread.com/microsoft-vulnerabilities-drop-critical-flaws-double/",
       "topics": "Vulnerability management & patching"
     },
     {
@@ -5632,6 +5636,7 @@
       "role": "Chief strategy and trust officer, Bugcrowd",
       "author": "Jordyn Alger",
       "link": "https://www.securitymagazine.com/articles/102246-security-leaders-discuss-the-vercel-breach",
+      "archive": "https://web.archive.org/web/20260422003249/https://www.securitymagazine.com/articles/102246-security-leaders-discuss-the-vercel-breach",
       "topics": "Data breaches; CISO leadership"
     },
     {
@@ -5645,6 +5650,7 @@
       "role": "Chief strategy and trust officer, Bugcrowd",
       "author": "Deeba Ahmed",
       "link": "https://hackread.com/mirai-variant-nexcorium-dvr-devices-ddos-attacks/",
+      "archive": "https://web.archive.org/web/20260417203249/https://hackread.com/mirai-variant-nexcorium-dvr-devices-ddos-attacks/",
       "topics": "Security strategy"
     },
     {
@@ -5658,6 +5664,7 @@
       "role": "Chief strategy and trust officer, Bugcrowd",
       "author": "Cam Sivesind",
       "link": "https://www.secureworld.io/industry-news/nist-nvd-course-correction",
+      "archive": "https://web.archive.org/web/20260417155013/https://www.secureworld.io/industry-news/nist-nvd-course-correction",
       "topics": "Vulnerability management & patching"
     },
     {
@@ -5671,6 +5678,7 @@
       "role": "Chief strategy and trust officer, Bugcrowd",
       "author": "Kirsten Doyle",
       "link": "https://informationsecuritybuzz.com/openai-expands-cybersecurity-program/",
+      "archive": "https://web.archive.org/web/20260416191611/https://informationsecuritybuzz.com/openai-expands-cybersecurity-program/",
       "topics": "AI security"
     },
     {
@@ -5684,6 +5692,7 @@
       "role": "Chief strategy and trust officer, Bugcrowd",
       "author": "Dice Staff",
       "link": "https://www.dice.com/career-advice/from-cyber-pro-to-consultant-mapping-the-next-career-move",
+      "archive": "https://web.archive.org/web/20260420110853/https://www.dice.com/career-advice/from-cyber-pro-to-consultant-mapping-the-next-career-move",
       "topics": "Careers & workforce"
     },
     {
@@ -5697,6 +5706,7 @@
       "role": "Chief strategy and trust officer, Bugcrowd",
       "author": "Jeff Pike",
       "link": "https://securitybuzz.com/cybersecurity-news/cybercrime-group-targets-salesforce-misconfigurations/",
+      "archive": "https://web.archive.org/web/20260327214115/https://securitybuzz.com/cybersecurity-news/cybercrime-group-targets-salesforce-misconfigurations/",
       "topics": "Security strategy"
     },
     {
@@ -5710,6 +5720,7 @@
       "role": "Chief strategy and trust officer, Bugcrowd",
       "author": "Kirsten Doyle",
       "link": "https://informationsecuritybuzz.com/shinyhunters-claims-responsibility-salesforce-data-theft/",
+      "archive": "https://web.archive.org/web/20260311155002/https://informationsecuritybuzz.com/shinyhunters-claims-responsibility-salesforce-data-theft/",
       "topics": "Data breaches"
     },
     {
@@ -5734,6 +5745,7 @@
       "employer": "Bugcrowd",
       "role": "Chief strategy and trust officer, Bugcrowd",
       "link": "https://securityboulevard.com/2026/02/exploited-react2shell-flaw-by-llm-generated-malware-foreshadows-shift-in-threat-landscape/",
+      "archive": "https://web.archive.org/web/20260216190410/https://securityboulevard.com/2026/02/exploited-react2shell-flaw-by-llm-generated-malware-foreshadows-shift-in-threat-landscape/",
       "topics": "AI security; Vulnerability management & patching; Policy & regulation"
     },
     {
@@ -5747,6 +5759,7 @@
       "role": "Chief strategy and trust officer, Bugcrowd",
       "author": "Lore Apostol",
       "link": "https://www.technadu.com/ai-generated-malware-exploits-react2shell-vulnerability-as-llm-assisted-cyberattacks-target-cloud-infrastructure/619771/",
+      "archive": "https://web.archive.org/web/20260210143631/https://www.technadu.com/ai-generated-malware-exploits-react2shell-vulnerability-as-llm-assisted-cyberattacks-target-cloud-infrastructure/619771/",
       "topics": "AI security; Vulnerability management & patching"
     },
     {
@@ -5760,6 +5773,7 @@
       "role": "Chief strategy and trust officer, Bugcrowd",
       "author": "Kirsten Doyle",
       "link": "https://informationsecuritybuzz.com/python-powered-infostealers-are-now-targeting-macos/",
+      "archive": "https://web.archive.org/web/20260205165041/https://informationsecuritybuzz.com/python-powered-infostealers-are-now-targeting-macos/",
       "topics": "Security strategy"
     },
     {
@@ -5773,6 +5787,7 @@
       "role": "Chief strategy and trust officer, Bugcrowd",
       "author": "Deeba Ahmed",
       "link": "https://hackread.com/macos-users-python-infostealers-posing-ai-installers/",
+      "archive": "https://web.archive.org/web/20260205171112/https://hackread.com/macos-users-python-infostealers-posing-ai-installers/",
       "topics": "AI security"
     },
     {
@@ -5786,6 +5801,7 @@
       "role": "Chief strategy and trust officer, Bugcrowd",
       "author": "Cam Sivesind",
       "link": "https://www.secureworld.io/industry-news/decoding-ciso-cfo-disconnect",
+      "archive": "https://web.archive.org/web/20260131193249/https://www.secureworld.io/industry-news/decoding-ciso-cfo-disconnect",
       "topics": "CISO leadership"
     },
     {
@@ -5799,6 +5815,7 @@
       "role": "Chief strategy and trust officer, Bugcrowd",
       "author": "Drew Todd",
       "link": "https://www.secureworld.io/industry-news/cyber-threats-milano-cortina-2026-winter-olympics",
+      "archive": "https://web.archive.org/web/20260129113354/https://www.secureworld.io/industry-news/cyber-threats-milano-cortina-2026-winter-olympics",
       "topics": "Critical infrastructure & OT"
     },
     {
@@ -5812,6 +5829,7 @@
       "role": "Chief strategy and trust officer, Bugcrowd",
       "author": "Sean Michael Kerner",
       "link": "https://www.computerweekly.com/de/feature/KI-Code-Die-Risiken-von-Slopsquatting-und-Gegenmassnahmen",
+      "archive": "https://web.archive.org/web/20261015132736/https://www.computerweekly.com/de/feature/KI-Code-Die-Risiken-von-Slopsquatting-und-Gegenmassnahmen",
       "topics": "AI security"
     },
     {
@@ -5823,6 +5841,7 @@
       "employer": "Bugcrowd",
       "role": "Chief strategy and trust officer, Bugcrowd",
       "link": "https://securityboulevard.com/2025/12/lw-roundtable-lessons-from-2025-cyber-risk-got-personal-accountability-enters-a-new-phase/",
+      "archive": "https://web.archive.org/web/20251227133639/https://securityboulevard.com/2025/12/lw-roundtable-lessons-from-2025-cyber-risk-got-personal-accountability-enters-a-new-phase/",
       "topics": "Security strategy"
     },
     {
@@ -5836,6 +5855,7 @@
       "role": "Chief strategy and trust officer, Bugcrowd",
       "author": "Deeba Ahmed",
       "link": "https://hackread.com/geminijack-0-click-flaw-gemini-ai-data-leaks/",
+      "archive": "https://web.archive.org/web/20251209152356/https://hackread.com/geminijack-0-click-flaw-gemini-ai-data-leaks/",
       "topics": "AI security; Vulnerability management & patching; Data breaches"
     },
     {
@@ -5875,6 +5895,7 @@
       "role": "Chief strategy and trust officer, Bugcrowd",
       "author": "Kirsten Doyle",
       "link": "https://informationsecuritybuzz.com/ai-driven-espionage-campaign-claude-code/",
+      "archive": "https://web.archive.org/web/20260403113433/https://informationsecuritybuzz.com/ai-driven-espionage-campaign-claude-code/",
       "topics": "AI security; Nation-state threats"
     },
     {
@@ -5888,6 +5909,7 @@
       "role": "Chief strategy and trust officer, Bugcrowd",
       "author": "Drew Todd",
       "link": "https://www.secureworld.io/industry-news/anthropic-china-hackers-ai-automate-cyber-espionage",
+      "archive": "https://web.archive.org/web/20251115085147/https://www.secureworld.io/industry-news/anthropic-china-hackers-ai-automate-cyber-espionage",
       "topics": "AI security; Nation-state threats"
     },
     {
@@ -5901,6 +5923,7 @@
       "role": "Chief strategy and trust officer, Bugcrowd",
       "author": "Jeff Pike",
       "link": "https://securitybuzz.com/cybersecurity-news/devsecops-hits-ai-fueled-reality-check/",
+      "archive": "https://web.archive.org/web/20251027104416/https://securitybuzz.com/cybersecurity-news/devsecops-hits-ai-fueled-reality-check/",
       "topics": "AI security"
     },
     {
@@ -5914,6 +5937,7 @@
       "role": "Chief strategy and trust officer, Bugcrowd",
       "author": "Deeba Ahmed",
       "link": "https://hackread.com/stealit-malware-node-js-fake-game-vpn-installers/",
+      "archive": "https://web.archive.org/web/20251010161959/https://hackread.com/stealit-malware-node-js-fake-game-vpn-installers/",
       "topics": "Security strategy"
     },
     {
@@ -5927,6 +5951,7 @@
       "role": "Chief strategy and trust officer, Bugcrowd",
       "author": "Josh Breaker Rolfe",
       "link": "https://informationsecuritybuzz.com/red-hat-openshift-ai-vulnerability/",
+      "archive": "https://web.archive.org/web/20251003064826/https://informationsecuritybuzz.com/red-hat-openshift-ai-vulnerability/",
       "topics": "AI security; Vulnerability management & patching; Critical infrastructure & OT"
     },
     {
@@ -5940,6 +5965,7 @@
       "role": "Chief strategy and trust officer, Bugcrowd",
       "author": "Kirsten Doyle",
       "link": "https://informationsecuritybuzz.com/phantom-taurus-new-face-in-chinese-espionage/",
+      "archive": "https://web.archive.org/web/20251001100156/https://informationsecuritybuzz.com/phantom-taurus-new-face-in-chinese-espionage/",
       "topics": "Nation-state threats"
     },
     {
@@ -5953,6 +5979,7 @@
       "role": "Chief strategy and trust officer, Bugcrowd",
       "author": "Waqas",
       "link": "https://hackread.com/chinese-apt-phantom-taurus-ms-exchange-servers/",
+      "archive": "https://web.archive.org/web/20250930194516/https://hackread.com/chinese-apt-phantom-taurus-ms-exchange-servers/",
       "topics": "Nation-state threats"
     },
     {
@@ -5966,6 +5993,7 @@
       "role": "Chief strategy and trust officer, Bugcrowd",
       "author": "Drew Todd",
       "link": "https://www.secureworld.io/industry-news/secret-service-telecom-threat-united-nations",
+      "archive": "https://web.archive.org/web/20250925214744/https://www.secureworld.io/industry-news/secret-service-telecom-threat-united-nations",
       "topics": "Security strategy"
     },
     {
@@ -5991,6 +6019,7 @@
       "employer": "Bugcrowd",
       "role": "Chief strategy and trust officer, Bugcrowd",
       "link": "https://securitybrief.co.uk/story/bugcrowd-report-reveals-surge-in-hardware-network-risks",
+      "archive": "https://web.archive.org/web/20250923131129/https://securitybrief.co.uk/story/bugcrowd-report-reveals-surge-in-hardware-network-risks",
       "topics": "Security strategy"
     },
     {
@@ -6004,6 +6033,7 @@
       "role": "Chief strategy and trust officer, Bugcrowd",
       "author": "Jordyn Alger",
       "link": "https://www.securitymagazine.com/articles/101880-cyberattack-on-jaguar-land-rover-disrupts-business-operations",
+      "archive": "https://web.archive.org/web/20250905025318/https://www.securitymagazine.com/articles/101880-cyberattack-on-jaguar-land-rover-disrupts-business-operations",
       "topics": "Security strategy"
     },
     {
@@ -6017,6 +6047,7 @@
       "role": "Chief strategy and trust officer, Bugcrowd",
       "author": "Kirsten Doyle",
       "link": "https://informationsecuritybuzz.com/cyber-attack-severely-disrupts-jaguar-land-rover-production/",
+      "archive": "https://web.archive.org/web/20250925093501/https://informationsecuritybuzz.com/cyber-attack-severely-disrupts-jaguar-land-rover-production/",
       "topics": "Security strategy"
     },
     {
@@ -6043,6 +6074,7 @@
       "role": "Chief strategy and trust officer, Bugcrowd",
       "author": "PJ Bradley",
       "link": "https://securitybuzz.com/cybersecurity-news/russia-suspected-in-years-long-breach-of-federal-court-system/",
+      "archive": "https://web.archive.org/web/20250828222613/https://securitybuzz.com/cybersecurity-news/russia-suspected-in-years-long-breach-of-federal-court-system/",
       "topics": "Nation-state threats; Data breaches"
     },
     {
@@ -6056,6 +6088,7 @@
       "role": "Chief strategy and trust officer, Bugcrowd",
       "author": "Waqas",
       "link": "https://hackread.com/cookie-spider-malvertising-new-shamos-macos-malware/",
+      "archive": "https://web.archive.org/web/20250823082514/https://hackread.com/cookie-spider-malvertising-new-shamos-macos-malware/",
       "topics": "Security strategy"
     },
     {
@@ -6069,6 +6102,7 @@
       "role": "Chief strategy and trust officer, Bugcrowd",
       "author": "Jordyn Alger",
       "link": "https://www.securitymagazine.com/articles/101858-russia-sponsored-cyber-attack-campaign-targets-networking-devices-critical-infrastructure",
+      "archive": "https://web.archive.org/web/20250823005805/https://www.securitymagazine.com/articles/101858-russia-sponsored-cyber-attack-campaign-targets-networking-devices-critical-infrastructure",
       "topics": "Critical infrastructure & OT; Nation-state threats"
     },
     {
@@ -6082,6 +6116,7 @@
       "role": "Chief strategy and trust officer, Bugcrowd",
       "author": "Kirsten Doyle",
       "link": "https://informationsecuritybuzz.com/russian-espionage-group-exploits-old-cisco-flaw-to-target-critical-infrastructure/",
+      "archive": "https://web.archive.org/web/20250822001541/https://informationsecuritybuzz.com/russian-espionage-group-exploits-old-cisco-flaw-to-target-critical-infrastructure/",
       "topics": "Vulnerability management & patching; Critical infrastructure & OT; Nation-state threats"
     },
     {
@@ -6108,6 +6143,7 @@
       "role": "Chief strategy and trust officer, Bugcrowd",
       "author": "Waqas",
       "link": "https://hackread.com/russian-state-hackers-exploit-cisco-router-vulnerability/",
+      "archive": "https://web.archive.org/web/20250821005357/https://hackread.com/russian-state-hackers-exploit-cisco-router-vulnerability/",
       "topics": "Vulnerability management & patching; Nation-state threats"
     },
     {
@@ -6121,6 +6157,7 @@
       "role": "Chief strategy and trust officer, Bugcrowd",
       "author": "PJ Bradley",
       "link": "https://securitybuzz.com/cybersecurity-news/researchers-expose-gpt-5-jailbreak-flaws-outperformed-by-hardened-gpt-4o/",
+      "archive": "https://web.archive.org/web/20250821180958/https://securitybuzz.com/cybersecurity-news/researchers-expose-gpt-5-jailbreak-flaws-outperformed-by-hardened-gpt-4o/",
       "topics": "AI security; Vulnerability management & patching; Data breaches"
     },
     {
@@ -6134,6 +6171,7 @@
       "role": "Chief strategy and trust officer, Bugcrowd",
       "author": "Jordyn Alger",
       "link": "https://www.securitymagazine.com/articles/101840-96-worry-shorter-ssl-tls-certificate-lifespans-will-impact-business",
+      "archive": "https://web.archive.org/web/20250820024324/https://www.securitymagazine.com/articles/101840-96-worry-shorter-ssl-tls-certificate-lifespans-will-impact-business",
       "topics": "Policy & regulation"
     },
     {
@@ -6147,6 +6185,7 @@
       "role": "Chief strategy and trust officer, Bugcrowd",
       "author": "Jordyn Alger",
       "link": "https://www.securitymagazine.com/articles/101841-96-of-manufacturers-plan-to-invest-in-cybersecurity-platforms",
+      "archive": "https://web.archive.org/web/20250820024620/https://www.securitymagazine.com/articles/101841-96-of-manufacturers-plan-to-invest-in-cybersecurity-platforms",
       "topics": "Critical infrastructure & OT"
     },
     {
@@ -6173,6 +6212,7 @@
       "role": "Chief strategy and trust officer, Bugcrowd",
       "author": "Kirsten Doyle",
       "link": "https://informationsecuritybuzz.com/researchers-expose-gpt-5-jailbreak-that-bypasses-safety-controls/",
+      "archive": "https://web.archive.org/web/20250813194506/https://informationsecuritybuzz.com/researchers-expose-gpt-5-jailbreak-that-bypasses-safety-controls/",
       "topics": "AI security; Data breaches"
     },
     {
@@ -6186,6 +6226,7 @@
       "role": "Chief strategy and trust officer, Bugcrowd",
       "author": "Waqas",
       "link": "https://hackread.com/patch-tuesday-microsoft-fixes-vulnerabilities-rce-flaws/",
+      "archive": "https://web.archive.org/web/20250812234356/https://hackread.com/patch-tuesday-microsoft-fixes-vulnerabilities-rce-flaws/",
       "topics": "Vulnerability management & patching"
     },
     {
@@ -6199,6 +6240,7 @@
       "role": "Chief strategy and trust officer, Bugcrowd",
       "author": "Drew Todd",
       "link": "https://www.secureworld.io/industry-news/gpt-5-under-microscope-capable-vulnerable",
+      "archive": "https://web.archive.org/web/20250813182700/https://www.secureworld.io/industry-news/gpt-5-under-microscope-capable-vulnerable",
       "topics": "AI security; Vulnerability management & patching"
     },
     {
@@ -6212,6 +6254,7 @@
       "role": "Chief strategy and trust officer, Bugcrowd",
       "author": "Drew Todd",
       "link": "https://www.secureworld.io/industry-news/ice-takedown-blacksuit-ransomware",
+      "archive": "https://web.archive.org/web/20250813181041/https://www.secureworld.io/industry-news/ice-takedown-blacksuit-ransomware",
       "topics": "Ransomware; Critical infrastructure & OT"
     },
     {
@@ -6223,6 +6266,7 @@
       "employer": "Bugcrowd",
       "role": "Chief strategy and trust officer, Bugcrowd",
       "link": "https://securityboulevard.com/2025/08/ransomware-still-dangerous-after-all-these-years/",
+      "archive": "https://web.archive.org/web/20250815020151/https://securityboulevard.com/2025/08/ransomware-still-dangerous-after-all-these-years/",
       "topics": "Ransomware"
     },
     {
@@ -6236,6 +6280,7 @@
       "role": "Chief strategy and trust officer, Bugcrowd",
       "author": "Jason Rasmuson",
       "link": "https://securitybuzz.com/cybersecurity-news/sudo-vulnerabilities-expose-millions-of-linux-systems-to-privilege-escalation/",
+      "archive": "https://web.archive.org/web/20250813164544/https://securitybuzz.com/cybersecurity-news/sudo-vulnerabilities-expose-millions-of-linux-systems-to-privilege-escalation/",
       "topics": "Vulnerability management & patching; Data breaches"
     },
     {
@@ -6249,6 +6294,7 @@
       "role": "CISO, Bugcrowd",
       "author": "Kirsten Doyle",
       "link": "https://informationsecuritybuzz.com/nist-sharpens-focus-on-software-security/",
+      "archive": "https://web.archive.org/web/20250731200344/https://informationsecuritybuzz.com/nist-sharpens-focus-on-software-security/",
       "topics": "Security strategy"
     },
     {
@@ -6262,6 +6308,7 @@
       "role": "CISO, Bugcrowd",
       "author": "Cam Sivesind",
       "link": "https://www.secureworld.io/industry-news/nist-securing-software-supply-chain",
+      "archive": "https://web.archive.org/web/20250731152607/https://www.secureworld.io/industry-news/nist-securing-software-supply-chain",
       "topics": "Software supply chain security"
     },
     {
@@ -6275,6 +6322,7 @@
       "role": "CISO, Bugcrowd",
       "author": "Jason Rasmuson",
       "link": "https://securitybuzz.com/cybersecurity-news/patch-persist-repeat-how-toolshell-is-bypassing-sharepoint-defenses/",
+      "archive": "https://web.archive.org/web/20250723125423/https://securitybuzz.com/cybersecurity-news/patch-persist-repeat-how-toolshell-is-bypassing-sharepoint-defenses/",
       "topics": "Vulnerability management & patching"
     },
     {
@@ -6299,6 +6347,7 @@
       "role": "CISO, Bugcrowd",
       "author": "Cam Sivesind",
       "link": "https://www.secureworld.io/industry-news/ot-under-siege-cybersecurity-fortinet",
+      "archive": "https://web.archive.org/web/20250717204720/https://www.secureworld.io/industry-news/ot-under-siege-cybersecurity-fortinet",
       "topics": "Critical infrastructure & OT"
     },
     {
@@ -6312,6 +6361,7 @@
       "role": "CISO, Bugcrowd",
       "author": "Jordyn Alger",
       "link": "https://www.securitymagazine.com/articles/101757-sudo-vulnerability-discovered-may-exposes-linux-systems",
+      "archive": "https://web.archive.org/web/20250712013937/https://www.securitymagazine.com/articles/101757-sudo-vulnerability-discovered-may-exposes-linux-systems",
       "topics": "Vulnerability management & patching; Data breaches"
     },
     {
@@ -6325,6 +6375,7 @@
       "role": "CISO, Bugcrowd",
       "author": "Jordyn Alger",
       "link": "https://www.securitymagazine.com/articles/101753-security-leaders-discuss-marco-rubio-ai-imposter",
+      "archive": "https://web.archive.org/web/20250710214028/https://www.securitymagazine.com/articles/101753-security-leaders-discuss-marco-rubio-ai-imposter",
       "topics": "AI security; Identity & phishing; CISO leadership"
     },
     {
@@ -6351,6 +6402,7 @@
       "role": "CISO, Bugcrowd",
       "author": "Jordyn Alger",
       "link": "https://www.securitymagazine.com/articles/101751-ot-security-responsibility-is-elevating-to-executive-leadership",
+      "archive": "https://web.archive.org/web/20250710042344/https://www.securitymagazine.com/articles/101751-ot-security-responsibility-is-elevating-to-executive-leadership",
       "topics": "Critical infrastructure & OT; CISO leadership"
     },
     {
@@ -6364,6 +6416,7 @@
       "role": "CISO, Bugcrowd",
       "author": "Drew Todd",
       "link": "https://www.secureworld.io/industry-news/marco-rubio-impersonation-ai-attacks",
+      "archive": "https://web.archive.org/web/20250714230719/https://www.secureworld.io/industry-news/marco-rubio-impersonation-ai-attacks",
       "topics": "AI security; Identity & phishing"
     },
     {
@@ -6377,6 +6430,7 @@
       "role": "CISO, Bugcrowd",
       "author": "Drew Todd",
       "link": "https://www.secureworld.io/industry-news/breachforums-crackdown-cybercrime",
+      "archive": "https://web.archive.org/web/20250714230719/https://www.secureworld.io/industry-news/breachforums-crackdown-cybercrime",
       "topics": "Data breaches"
     },
     {
@@ -6390,6 +6444,7 @@
       "role": "CISO, Bugcrowd",
       "author": "Kirsten Doyle",
       "link": "https://informationsecuritybuzz.com/new-wormgpt-variants-powered-by-grok-and-mixtral-discovered/",
+      "archive": "https://web.archive.org/web/20250724122831/https://informationsecuritybuzz.com/new-wormgpt-variants-powered-by-grok-and-mixtral-discovered/",
       "topics": "AI security"
     },
     {
@@ -6403,6 +6458,7 @@
       "role": "CISO, Bugcrowd",
       "author": "Jordyn Alger",
       "link": "https://www.securitymagazine.com/articles/101694-fog-ransomware-group-uses-unconventional-toolset-new-research-finds",
+      "archive": "https://web.archive.org/web/20250617003318/https://www.securitymagazine.com/articles/101694-fog-ransomware-group-uses-unconventional-toolset-new-research-finds",
       "topics": "Ransomware"
     },
     {
@@ -6415,6 +6471,7 @@
       "role": "CISO, Bugcrowd",
       "author": "Kirsten Doyle",
       "link": "https://informationsecuritybuzz.com/fog-ransomware-attack-in-asia-raises-espionage/",
+      "archive": "https://web.archive.org/web/20250724045110/https://informationsecuritybuzz.com/fog-ransomware-attack-in-asia-raises-espionage/",
       "topics": "Ransomware; Nation-state threats"
     },
     {
@@ -6428,6 +6485,7 @@
       "role": "CISO, Bugcrowd",
       "author": "Drew Todd",
       "link": "https://www.secureworld.io/industry-news/fog-ransomware-sophisticated-attacks",
+      "archive": "https://web.archive.org/web/20250612202559/https://www.secureworld.io/industry-news/fog-ransomware-sophisticated-attacks",
       "topics": "Ransomware; Vulnerability management & patching"
     },
     {
@@ -6454,6 +6512,7 @@
       "role": "CISO, Bugcrowd",
       "author": "Shweta Sharma",
       "link": "https://www.csoonline.com/article/4003545/chrome-extension-privacy-promises-undone-by-hardcoded-secrets-leaky-http.html",
+      "archive": "https://web.archive.org/web/20250610004848/https://www.csoonline.com/article/4003545/chrome-extension-privacy-promises-undone-by-hardcoded-secrets-leaky-http.html",
       "topics": "Data breaches; Software supply chain security"
     },
     {
@@ -6467,6 +6526,7 @@
       "role": "CISO, Bugcrowd",
       "author": "Michael Ansaldo",
       "link": "https://securitybuzz.com/cybersecurity-news/ransomware-hits-ohio-hospital-network/",
+      "archive": "https://web.archive.org/web/20250616122750/https://securitybuzz.com/cybersecurity-news/ransomware-hits-ohio-hospital-network/",
       "topics": "Ransomware"
     },
     {
@@ -6480,6 +6540,7 @@
       "role": "CISO, Bugcrowd",
       "author": "Kirsten Doyle",
       "link": "https://informationsecuritybuzz.com/att-data-leak-86-million-records-exposed/",
+      "archive": "https://web.archive.org/web/20250611150907/https://informationsecuritybuzz.com/att-data-leak-86-million-records-exposed/",
       "topics": "Data breaches"
     },
     {
@@ -6491,6 +6552,7 @@
       "employer": "Bugcrowd",
       "role": "CISO, Bugcrowd",
       "link": "https://securityboulevard.com/2025/05/unsophisticated-actors-poor-hygiene-prompt-ci-alert-for-oil-gas/",
+      "archive": "https://web.archive.org/web/20250528004819/https://securityboulevard.com/2025/05/unsophisticated-actors-poor-hygiene-prompt-ci-alert-for-oil-gas/",
       "topics": "Critical infrastructure & OT"
     },
     {
@@ -6504,6 +6566,7 @@
       "role": "CISO, Bugcrowd",
       "author": "Kirsten Doyle",
       "link": "https://informationsecuritybuzz.com/federal-agencies-cyberattacks-oil-and-gas/",
+      "archive": "https://web.archive.org/web/20250514182849/https://informationsecuritybuzz.com/federal-agencies-cyberattacks-oil-and-gas/",
       "topics": "Critical infrastructure & OT"
     },
     {
@@ -6517,6 +6580,7 @@
       "role": "CISO, Bugcrowd",
       "author": "Cam Sivesind",
       "link": "https://www.secureworld.io/industry-news/alert-threats-oil-gas-systems",
+      "archive": "https://web.archive.org/web/20250522170429/https://www.secureworld.io/industry-news/alert-threats-oil-gas-systems",
       "topics": "Critical infrastructure & OT"
     },
     {
@@ -6530,6 +6594,7 @@
       "role": "CISO, Bugcrowd",
       "author": "Dice Staff",
       "link": "https://www.dice.com/career-advice/cybersecurity-skill-sets-require-ai-knowledge-and-a-lot-more",
+      "archive": "https://web.archive.org/web/20250523150215/https://www.dice.com/career-advice/cybersecurity-skill-sets-require-ai-knowledge-and-a-lot-more",
       "topics": "AI security"
     },
     {
@@ -6543,6 +6608,7 @@
       "role": "CISO, Bugcrowd",
       "author": "Jordyn Alger",
       "link": "https://www.securitymagazine.com/articles/101563-research-reveals-mass-scanning-and-exploitation-campaigns",
+      "archive": "https://web.archive.org/web/20250424014814/https://www.securitymagazine.com/articles/101563-research-reveals-mass-scanning-and-exploitation-campaigns",
       "topics": "Vulnerability management & patching"
     },
     {
@@ -6556,6 +6622,7 @@
       "role": "CISO, Bugcrowd",
       "author": "Cam Sivesind",
       "link": "https://www.secureworld.io/industry-news/verizon-2025-data-breach-report",
+      "archive": "https://web.archive.org/web/20250423181117/https://www.secureworld.io/industry-news/verizon-2025-data-breach-report",
       "topics": "Security strategy"
     },
     {
@@ -6569,6 +6636,7 @@
       "role": "CISO, Bugcrowd",
       "author": "Kirsten Doyle",
       "link": "https://informationsecuritybuzz.com/russian-bull-hosting-provider-proton66/",
+      "archive": "https://web.archive.org/web/20250422083430/https://informationsecuritybuzz.com/russian-bull-hosting-provider-proton66/",
       "topics": "Nation-state threats"
     },
     {
@@ -6582,6 +6650,7 @@
       "role": "CISO, Bugcrowd",
       "author": "Drew Todd",
       "link": "https://www.secureworld.io/industry-news/march-madness-cyber-mayhem",
+      "archive": "https://web.archive.org/web/20250321012014/https://www.secureworld.io/industry-news/march-madness-cyber-mayhem",
       "topics": "Security strategy"
     },
     {
@@ -6595,6 +6664,7 @@
       "role": "CISO, Bugcrowd",
       "author": "John Leyden",
       "link": "https://www.csoonline.com/article/3846307/not-all-cuts-are-equal-security-budget-choices-disproportionately-impact-risk.html",
+      "archive": "https://web.archive.org/web/20250318083929/https://www.csoonline.com/article/3846307/not-all-cuts-are-equal-security-budget-choices-disproportionately-impact-risk.html",
       "topics": "Policy & regulation; CISO leadership"
     },
     {
@@ -6608,6 +6678,7 @@
       "role": "CISO, Bugcrowd",
       "author": "Jordyn Alger",
       "link": "https://www.securitymagazine.com/articles/101476-20b-loss-estimated-from-potential-march-madness-hacks",
+      "archive": "https://web.archive.org/web/20250319012515/https://www.securitymagazine.com/articles/101476-20b-loss-estimated-from-potential-march-madness-hacks",
       "topics": "Security strategy"
     },
     {
@@ -6634,6 +6705,7 @@
       "role": "CISO, Bugcrowd",
       "author": "Kirsten Doyle",
       "link": "https://informationsecuritybuzz.com/deepseek-can-be-abused-to-create-malware/",
+      "archive": "https://web.archive.org/web/20250314062325/https://informationsecuritybuzz.com/deepseek-can-be-abused-to-create-malware/",
       "topics": "AI security"
     },
     {
@@ -6647,6 +6719,7 @@
       "role": "CISO, Bugcrowd",
       "author": "Waqas",
       "link": "https://hackread.com/ai-chatbot-deepseek-r1-manipulated-to-create-malware/",
+      "archive": "https://web.archive.org/web/20250314034650/https://hackread.com/ai-chatbot-deepseek-r1-manipulated-to-create-malware/",
       "topics": "AI security"
     },
     {
@@ -6660,6 +6733,7 @@
       "role": "CISO, Bugcrowd",
       "author": "Scott Ikeda",
       "link": "https://www.cpomagazine.com/cyber-security/us-halts-cyber-operations-against-russia-after-ukraine-flap/",
+      "archive": "https://web.archive.org/web/20250308150907/https://www.cpomagazine.com/cyber-security/us-halts-cyber-operations-against-russia-after-ukraine-flap/",
       "topics": "Nation-state threats"
     },
     {
@@ -6673,6 +6747,7 @@
       "role": "CISO, Bugcrowd",
       "author": "Jordyn Alger",
       "link": "https://www.securitymagazine.com/articles/101438-cyber-operations-against-russia-halted-cyber-leaders-remain-alert",
+      "archive": "https://web.archive.org/web/20250306010058/https://www.securitymagazine.com/articles/101438-cyber-operations-against-russia-halted-cyber-leaders-remain-alert",
       "topics": "Nation-state threats; CISO leadership"
     },
     {
@@ -6686,6 +6761,7 @@
       "role": "CISO, Bugcrowd",
       "author": "Kirsten Doyle",
       "link": "https://informationsecuritybuzz.com/us-pauses-offensive-cyber-ops-against/",
+      "archive": "https://web.archive.org/web/20250318205232/https://informationsecuritybuzz.com/us-pauses-offensive-cyber-ops-against/",
       "topics": "Nation-state threats"
     },
     {
@@ -6699,6 +6775,7 @@
       "role": "CISO, Bugcrowd",
       "author": "Josh Breaker Rolfe",
       "link": "https://informationsecuritybuzz.com/open-source-security-risks-to-rise/",
+      "archive": "https://web.archive.org/web/20250304121035/https://informationsecuritybuzz.com/open-source-security-risks-to-rise/",
       "topics": "Software supply chain security"
     },
     {
@@ -6710,6 +6787,7 @@
       "employer": "Bugcrowd",
       "role": "CISO, Bugcrowd",
       "link": "https://securityboulevard.com/2025/03/security-pros-push-back-as-trump-orders-halt-to-cyber-ops-vs-russia/",
+      "archive": "https://web.archive.org/web/20250304003055/https://securityboulevard.com/2025/03/security-pros-push-back-as-trump-orders-halt-to-cyber-ops-vs-russia/",
       "topics": "Nation-state threats"
     },
     {
@@ -6721,6 +6799,7 @@
       "employer": "Bugcrowd",
       "role": "CISO, Bugcrowd",
       "link": "https://securityboulevard.com/2025/02/go-beyond-vulnerabilities-for-your-appsec-heres-why-its-essential/",
+      "archive": "https://web.archive.org/web/20250307170639/https://securityboulevard.com/2025/02/go-beyond-vulnerabilities-for-your-appsec-heres-why-its-essential/",
       "topics": "Vulnerability management & patching"
     },
     {
@@ -6734,6 +6813,7 @@
       "role": "CISO, Bugcrowd",
       "author": "Cam Sivesind",
       "link": "https://www.secureworld.io/industry-news/market-plummets-china-deepseek-ai",
+      "archive": "https://web.archive.org/web/20250128010010/https://www.secureworld.io/industry-news/market-plummets-china-deepseek-ai",
       "topics": "AI security; Nation-state threats"
     },
     {
@@ -6747,6 +6827,7 @@
       "role": "CISO, Bugcrowd",
       "author": "Kirsten Doyle",
       "link": "https://informationsecuritybuzz.com/glazed-krispy-kreme-battle-cyberattack/",
+      "archive": "https://web.archive.org/web/20241218124123/https://informationsecuritybuzz.com/glazed-krispy-kreme-battle-cyberattack/",
       "topics": "Security strategy"
     },
     {
@@ -6760,6 +6841,7 @@
       "role": "CISO, Bugcrowd",
       "author": "Drew Todd",
       "link": "https://www.secureworld.io/industry-news/sweet-treats-sour-breach-cyberattack-hits-krispy-kreme",
+      "archive": "https://web.archive.org/web/20250714230721/https://www.secureworld.io/industry-news/sweet-treats-sour-breach-cyberattack-hits-krispy-kreme",
       "topics": "Data breaches"
     },
     {
@@ -6773,6 +6855,7 @@
       "role": "CISO, Bugcrowd",
       "author": "Jordyn Alger",
       "link": "https://www.securitymagazine.com/articles/101235-fcc-chair-proposes-action-to-protect-nations-communications-systems",
+      "archive": "https://web.archive.org/web/20241210003720/https://www.securitymagazine.com/articles/101235-fcc-chair-proposes-action-to-protect-nations-communications-systems",
       "topics": "Policy & regulation"
     },
     {
@@ -6786,6 +6869,7 @@
       "role": "CISO, Deepwatch",
       "author": "Dark Reading Editorial Team",
       "link": "https://www.darkreading.com/cloud-security/startup-spotlight-rad-security-cloud-behavioral-profiling",
+      "archive": "https://web.archive.org/web/20240807015731/https://www.darkreading.com/cloud-security/startup-spotlight-rad-security-cloud-behavioral-profiling",
       "topics": "Security strategy"
     },
     {
@@ -6799,6 +6883,7 @@
       "role": "CISO, Deepwatch",
       "author": "Dark Reading Editorial Team",
       "link": "https://www.darkreading.com/data-privacy/startup-spotlight-leaksignal-plug-leaky-data",
+      "archive": "https://web.archive.org/web/20240805204810/https://www.darkreading.com/data-privacy/startup-spotlight-leaksignal-plug-leaky-data",
       "topics": "Data breaches"
     },
     {
@@ -6812,6 +6897,7 @@
       "role": "CISO, Deepwatch",
       "author": "Dark Reading Editorial Team",
       "link": "https://www.darkreading.com/data-privacy/startup-spotlight-knostic-ai-oversharing-problem",
+      "archive": "https://web.archive.org/web/20240805203524/https://www.darkreading.com/data-privacy/startup-spotlight-knostic-ai-oversharing-problem",
       "topics": "AI security"
     },
     {
@@ -6838,6 +6924,7 @@
       "role": "Deputy CISO, Vista Equity Partners",
       "author": "Karen Spiegelman",
       "link": "https://www.darkreading.com/cyber-risk/supply-chain-security-startup-phylum-wins-the-first-black-hat-innovation-spotlight",
+      "archive": "https://web.archive.org/web/20261215220034/https://www.darkreading.com/cyber-risk/supply-chain-security-startup-phylum-wins-the-first-black-hat-innovation-spotlight",
       "topics": "Black Hat & conferences; Software supply chain security"
     },
     {
@@ -6851,6 +6938,7 @@
       "role": "Salesforce / Heroku",
       "author": "Keara Dowd",
       "link": "https://biztechmagazine.com/article/2020/08/black-hat-2020-ciso-summit-advisory-board-members-reflect-state-security",
+      "archive": "https://web.archive.org/web/20200927081518/https://biztechmagazine.com/article/2020/08/black-hat-2020-ciso-summit-advisory-board-members-reflect-state-security",
       "topics": "Black Hat & conferences; CISO leadership"
     },
     {
@@ -6862,6 +6950,7 @@
       "employer": "Salesforce / Heroku",
       "role": "Salesforce / Heroku",
       "link": "https://thecyberwire.com/newsletters/daily-briefing/5/114",
+      "archive": "https://web.archive.org/web/20200926122525/https://thecyberwire.com/newsletters/daily-briefing/5/114",
       "topics": "Security strategy"
     },
     {
@@ -6875,6 +6964,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Valery Riess-Marchive",
       "link": "https://www.lemagit.fr/actualites/450279885/Trey-Ford-Rapid7-on-passe-moins-de-temps-a-faire-fonctionner-lIT-correctement",
+      "archive": "https://web.archive.org/web/20191120043122/https://www.lemagit.fr/actualites/450279885/Trey-Ford-Rapid7-on-passe-moins-de-temps-a-faire-fonctionner-lIT-correctement",
       "topics": "Security strategy"
     },
     {
@@ -6888,6 +6978,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Tony Morbin",
       "link": "https://www.scworld.com/news/video-insurance-industry-will-drag-cyber-security-into-the-light",
+      "archive": "https://web.archive.org/web/20241214162146/https://www.scworld.com/news/video-insurance-industry-will-drag-cyber-security-into-the-light",
       "topics": "Security strategy"
     },
     {
@@ -6900,6 +6991,7 @@
       "employer": "Rapid7",
       "role": "Global Security Strategist, Rapid7",
       "link": "https://sector.ca/video-what-makes-a-successful-ciso/",
+      "archive": "https://web.archive.org/web/20230401172604/https://sector.ca/video-what-makes-a-successful-ciso/",
       "topics": "CISO leadership"
     },
     {
@@ -6913,6 +7005,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Phil Muncaster",
       "link": "https://www.infosecurity-magazine.com/magazine-features/prm/hacking-the-cheaters/",
+      "archive": "https://web.archive.org/web/20260316120445/https://www.infosecurity-magazine.com/magazine-features/prm/hacking-the-cheaters/",
       "topics": "Security strategy"
     },
     {
@@ -6925,6 +7018,7 @@
       "employer": "Rapid7",
       "role": "Global Security Strategist, Rapid7",
       "link": "https://sector.ca/winging-it/",
+      "archive": "https://web.archive.org/web/20160901005506/http://sector.ca:80/winging-it/",
       "topics": "Security strategy"
     },
     {
@@ -6938,6 +7032,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Rene Millman",
       "link": "https://www.scworld.com/news/european-aviation-body-warns-of-cyber-attack-risk-against-aircraft",
+      "archive": "https://web.archive.org/web/20241009215823/https://www.scworld.com/news/european-aviation-body-warns-of-cyber-attack-risk-against-aircraft",
       "topics": "Critical infrastructure & OT"
     },
     {
@@ -6951,6 +7046,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "ISBuzz Team",
       "link": "https://informationsecuritybuzz.com/stagefright-bug-affects-1-billion-android-devices/",
+      "archive": "https://web.archive.org/web/20151007134011/http://www.informationsecuritybuzz.com/stagefright-bug-affects-1-billion-android-devices/",
       "topics": "Vulnerability management & patching"
     },
     {
@@ -6977,6 +7073,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Gregg Keizer",
       "link": "https://www.csoonline.com/article/553039/chinese-hackers-put-ios-in-the-crosshairs-with-novel-attack-angles.html",
+      "archive": "https://web.archive.org/web/20231003110836/https://www.csoonline.com/article/553039/chinese-hackers-put-ios-in-the-crosshairs-with-novel-attack-angles.html",
       "topics": "Nation-state threats"
     },
     {
@@ -6990,6 +7087,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "ISBuzz Team",
       "link": "https://informationsecuritybuzz.com/comment-on-mspy-breach/",
+      "archive": "https://web.archive.org/web/20150524052732/http://www.informationsecuritybuzz.com:80/comment-on-mspy-breach/",
       "topics": "Data breaches"
     },
     {
@@ -7003,6 +7101,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Jeff Goldman",
       "link": "http://www.esecurityplanet.com/network-security/telstra-acknowledges-massive-pacnet-data-breach.html",
+      "archive": "https://web.archive.org/web/20150524010912/http://www.esecurityplanet.com:80/network-security/telstra-acknowledges-massive-pacnet-data-breach.html",
       "topics": "Data breaches"
     },
     {
@@ -7016,6 +7115,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Ian Murphy",
       "link": "https://www.enterprisetimes.co.uk/2015/05/21/telstra-admits-pacnet-breach/",
+      "archive": "https://web.archive.org/web/20150803040048/http://enterprisetimes.co.uk:80/2015/05/21/telstra-admits-pacnet-breach/",
       "topics": "Data breaches"
     },
     {
@@ -7029,6 +7129,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Kavita Iyer",
       "link": "https://www.techworm.net/2015/05/mspy-mobile-spyware-firm-hacked-thousands-of-customers-data-leaked-on-dark-web.html",
+      "archive": "https://web.archive.org/web/20150519002639/http://www.techworm.net:80/2015/05/mspy-mobile-spyware-firm-hacked-thousands-of-customers-data-leaked-on-dark-web.html",
       "topics": "Data breaches"
     },
     {
@@ -7042,6 +7143,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Brian Prince",
       "link": "https://www.securityweek.com/venom-bug-poison-virtual-environments-not-bigger-heartbleed-experts/",
+      "archive": "https://web.archive.org/web/20150515033913/http://www.securityweek.com:80/venom-bug-poison-virtual-environments-not-bigger-heartbleed-experts",
       "topics": "Vulnerability management & patching"
     },
     {
@@ -7055,6 +7157,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Steve Ragan",
       "link": "https://www.csoonline.com/article/551241/hyatt-resets-gold-passport-account-passwords-after-security-incident.html",
+      "archive": "https://web.archive.org/web/20231003230657/https://www.csoonline.com/article/551241/hyatt-resets-gold-passport-account-passwords-after-security-incident.html",
       "topics": "Identity & phishing"
     },
     {
@@ -7068,6 +7171,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "The Gurus",
       "link": "https://www.itsecurityguru.org/2015/04/15/verizon-dbir-shows-problems-inside-security-industry-views/",
+      "archive": "https://web.archive.org/web/20230129052856/https://www.itsecurityguru.org/2015/04/15/verizon-dbir-shows-problems-inside-security-industry-views/",
       "topics": "Security strategy"
     },
     {
@@ -7081,6 +7185,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Dan Raywood",
       "link": "https://www.itproportal.com/2015/03/20/new-bugs-discovered-openssl/",
+      "archive": "https://web.archive.org/web/20150708074450/http://www.itproportal.com/2015/03/20/new-bugs-discovered-openssl/",
       "topics": "Data breaches"
     },
     {
@@ -7094,6 +7199,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Eduard Kovacs",
       "link": "https://www.securityweek.com/openssl-updates-address-dozen-vulnerabilities/",
+      "archive": "https://web.archive.org/web/20150321003010/http://www.securityweek.com:80/openssl-updates-address-dozen-vulnerabilities",
       "topics": "Vulnerability management & patching"
     },
     {
@@ -7107,6 +7213,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "The Gurus",
       "link": "https://www.itsecurityguru.org/2015/03/19/two-high-severity-bugs-patched-in-openssl/",
+      "archive": "https://web.archive.org/web/20150321193754/http://www.itsecurityguru.org:80/2015/03/19/two-high-severity-bugs-patched-in-openssl/",
       "topics": "Vulnerability management & patching"
     },
     {
@@ -7120,6 +7227,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "ISBuzz Team",
       "link": "https://informationsecuritybuzz.com/hacked-forbes-website-infected-readers-malware-rapid7-comment/",
+      "archive": "https://web.archive.org/web/20150213213448/http://www.informationsecuritybuzz.com:80/hacked-forbes-website-infected-readers-malware-rapid7-comment/?",
       "topics": "Security strategy"
     },
     {
@@ -7133,6 +7241,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "ISBuzz Team",
       "link": "https://informationsecuritybuzz.com/malaysia-airlines-website-hack-rapid7-comment/",
+      "archive": "https://web.archive.org/web/20150405110124/http://www.informationsecuritybuzz.com/malaysia-airlines-website-hack-rapid7-comment/",
       "topics": "Data breaches"
     },
     {
@@ -7146,6 +7255,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "ISBuzz Team",
       "link": "https://informationsecuritybuzz.com/verizon-email-vulnerability-rapid7-comment/",
+      "archive": "https://web.archive.org/web/20150123121123/http://www.informationsecuritybuzz.com:80/verizon-email-vulnerability-rapid7-comment/",
       "topics": "Vulnerability management & patching"
     },
     {
@@ -7159,6 +7269,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Mike Lennon",
       "link": "https://www.securityweek.com/pro-isis-hackers-compromise-us-centcom-twitter-youtube-accounts/",
+      "archive": "https://web.archive.org/web/20150219005934/http://www.securityweek.com:80/pro-isis-hackers-compromise-us-centcom-twitter-youtube-accounts",
       "topics": "Nation-state threats"
     },
     {
@@ -7172,6 +7283,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Dan Raywood",
       "link": "https://www.itproportal.com/2015/01/12/moonpig-snapchat-photobox-breaches-show-api-security-abused/",
+      "archive": "https://web.archive.org/web/20150630015823/http://www.itproportal.com/2015/01/12/moonpig-snapchat-photobox-breaches-show-api-security-abused/",
       "topics": "Data breaches"
     },
     {
@@ -7185,6 +7297,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "The Gurus",
       "link": "https://www.itsecurityguru.org/2015/01/09/moonpig-incident-shows-poor-state-api-security/",
+      "archive": "https://web.archive.org/web/20150531154726/http://www.itsecurityguru.org/2015/01/09/moonpig-incident-shows-poor-state-api-security/",
       "topics": "Security strategy"
     },
     {
@@ -7198,6 +7311,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Mekhala Roy",
       "link": "https://www.computerweekly.com/es/cronica/Fallas-de-seguridad-de-Flash-Player-avivan-el-odio-contra-esa-tecnologia",
+      "archive": "https://web.archive.org/web/20251011161107/https://www.computerweekly.com/es/cronica/Fallas-de-seguridad-de-Flash-Player-avivan-el-odio-contra-esa-tecnologia",
       "topics": "Vulnerability management & patching"
     },
     {
@@ -7211,6 +7325,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Brian Prince",
       "link": "https://www.securityweek.com/top-cybersecurity-headlines-2014/",
+      "archive": "https://web.archive.org/web/20150103232523/http://www.securityweek.com:80/top-cybersecurity-headlines-2014",
       "topics": "Security strategy"
     },
     {
@@ -7224,6 +7339,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Jeff Goldman",
       "link": "http://www.esecurityplanet.com/network-security/entry-point-identified-for-jpmorgan-chase-breach.html",
+      "archive": "https://web.archive.org/web/20141228180902/http://www.esecurityplanet.com:80/network-security/entry-point-identified-for-jpmorgan-chase-breach.html",
       "topics": "Data breaches"
     },
     {
@@ -7237,6 +7353,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Staff Reporter",
       "link": "https://www.hngn.com/articles/54346/20141224/jpmorgan-hack-use-of-two-factor-authentication-could-have-prevented-data-breach.htm",
+      "archive": "https://web.archive.org/web/20150218075858/http://www.hngn.com:80/articles/54346/20141224/jpmorgan-hack-use-of-two-factor-authentication-could-have-prevented-data-breach.htm",
       "topics": "Identity & phishing; Data breaches"
     },
     {
@@ -7250,6 +7367,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "The Gurus",
       "link": "https://www.itsecurityguru.org/2014/12/19/sony-pictures-attack-enabled-stolen-sys-admin-credentials/",
+      "archive": "https://web.archive.org/web/20220929121126/https://www.itsecurityguru.org/2014/12/19/sony-pictures-attack-enabled-stolen-sys-admin-credentials/",
       "topics": "Identity & phishing; Data breaches"
     },
     {
@@ -7263,6 +7381,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "The Gurus",
       "link": "https://www.itsecurityguru.org/2014/11/14/hsbc-confirms-attack-data-breach-limited-turkey/",
+      "archive": "https://web.archive.org/web/20150402212706/http://www.itsecurityguru.org/2014/11/14/hsbc-confirms-attack-data-breach-limited-turkey/",
       "topics": "Data breaches"
     },
     {
@@ -7276,6 +7395,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "ISBuzz Team",
       "link": "https://informationsecuritybuzz.com/home-depot-hackers-stole-53-million-emails-expert-comments/",
+      "archive": "https://web.archive.org/web/20141202071221/http://www.informationsecuritybuzz.com:80/home-depot-hackers-stole-53-million-emails-expert-comments/",
       "topics": "Security strategy"
     },
     {
@@ -7289,6 +7409,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Brian Prince",
       "link": "https://www.darkreading.com/cyberattacks-data-breaches/home-depot-breach-surpasses-target-in-scope",
+      "archive": "https://web.archive.org/web/20231207013835/https://www.darkreading.com/cyberattacks-data-breaches/home-depot-breach-surpasses-target-in-scope",
       "topics": "Data breaches"
     },
     {
@@ -7302,6 +7423,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Steve Ragan",
       "link": "https://www.csoonline.com/article/548310/what-you-need-to-know-about-the-home-depot-data-breach.html",
+      "archive": "https://web.archive.org/web/20231208092245/https://www.csoonline.com/article/548310/what-you-need-to-know-about-the-home-depot-data-breach.html",
       "topics": "Data breaches"
     },
     {
@@ -7315,6 +7437,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Brian Prince",
       "link": "https://www.darkreading.com/cyberattacks-data-breaches/attacker-infects-healthcare-gov-test-server",
+      "archive": "https://web.archive.org/web/20231208114016/https://www.darkreading.com/cyberattacks-data-breaches/attacker-infects-healthcare-gov-test-server",
       "topics": "Security strategy"
     },
     {
@@ -7328,6 +7451,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Jen Miller",
       "link": "https://www.csoonline.com/article/548264/email-security-still-a-struggle-for-most-companies.html",
+      "archive": "https://web.archive.org/web/20230926054638/https://www.csoonline.com/article/548264/email-security-still-a-struggle-for-most-companies.html",
       "topics": "Security strategy"
     },
     {
@@ -7341,6 +7465,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Jeff Goldman",
       "link": "http://www.esecurityplanet.com/network-security/dairy-queen-acknowledges-possible-credit-card-breach.html",
+      "archive": "https://web.archive.org/web/20140908043718/http://www.esecurityplanet.com/network-security/dairy-queen-acknowledges-possible-credit-card-breach.html",
       "topics": "Data breaches"
     },
     {
@@ -7354,6 +7479,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Sara Peters",
       "link": "https://www.darkreading.com/cyberattacks-data-breaches/backoff-dairy-queen-ups-retail-s-growing-pos-security-problem",
+      "archive": "https://web.archive.org/web/20240425100936/https://www.darkreading.com/cyberattacks-data-breaches/backoff-dairy-queen-ups-retail-s-growing-pos-security-problem",
       "topics": "Security strategy"
     },
     {
@@ -7367,6 +7493,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Kelly Jackson Higgins",
       "link": "https://www.darkreading.com/vulnerabilities-threats/internet-of-things-security-reaches-tipping-point",
+      "archive": "https://web.archive.org/web/20210801084910/https://www.darkreading.com/vulnerabilities-threats/internet-of-things-security-reaches-tipping-point",
       "topics": "Critical infrastructure & OT"
     },
     {
@@ -7380,6 +7507,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Brian Donohue",
       "link": "https://threatpost.com/legal-divide-between-security-research-and-cybercrime-remains-murky/107634/",
+      "archive": "https://web.archive.org/web/20150416023503/https://threatpost.com/legal-divide-between-security-research-and-cybercrime-remains-murky/107634",
       "topics": "Security strategy"
     },
     {
@@ -7393,6 +7521,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Eduard Kovacs",
       "link": "https://www.securityweek.com/longstanding-security-vulnerability-found-lzo-compression-algorithm/",
+      "archive": "https://web.archive.org/web/20140629221027/http://www.securityweek.com/longstanding-security-vulnerability-found-lzo-compression-algorithm",
       "topics": "Vulnerability management & patching"
     },
     {
@@ -7406,6 +7535,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Steve Ragan",
       "link": "https://www.csoonline.com/article/547620/data-protection-twenty-year-old-vulnerability-in-lzo-finally-patched.html",
+      "archive": "https://web.archive.org/web/20230925043753/https://www.csoonline.com/article/547620/data-protection-twenty-year-old-vulnerability-in-lzo-finally-patched.html",
       "topics": "Vulnerability management & patching"
     },
     {
@@ -7419,6 +7549,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Brian Prince",
       "link": "https://www.securityweek.com/heartbleed-vulnerability-persists-patching-lags/",
+      "archive": "https://web.archive.org/web/20140626004316/http://www.securityweek.com:80/heartbleed-vulnerability-persists-patching-lags",
       "topics": "Vulnerability management & patching"
     },
     {
@@ -7432,6 +7563,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Steve Ragan",
       "link": "https://www.csoonline.com/article/547518/disaster-recovery-code-spaces-forced-to-close-its-doors-after-security-incident.html",
+      "archive": "https://web.archive.org/web/20230913054929/https://www.csoonline.com/article/547518/disaster-recovery-code-spaces-forced-to-close-its-doors-after-security-incident.html",
       "topics": "Security strategy"
     },
     {
@@ -7445,6 +7577,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Dennis Fisher",
       "link": "https://threatpost.com/att-warns-customers-of-data-breach/106681/",
+      "archive": "https://web.archive.org/web/20150415015737/https://threatpost.com/att-warns-customers-of-data-breach/106681",
       "topics": "Data breaches"
     },
     {
@@ -7458,6 +7591,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Brandon Stosh",
       "link": "https://freedomhacker.net/2014-06-att-warns-customers-of-possible-data-breach/",
+      "archive": "https://web.archive.org/web/20140625072422/http://freedomhacker.net/2014-06-att-warns-customers-of-possible-data-breach/",
       "topics": "Data breaches"
     },
     {
@@ -7471,6 +7605,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Michael Mimoso",
       "link": "https://threatpost.com/a-day-to-forget-for-teen-at-center-of-tweetdeck-shutdown/106613/",
+      "archive": "https://web.archive.org/web/20150411192836/https://threatpost.com/a-day-to-forget-for-teen-at-center-of-tweetdeck-shutdown/106613",
       "topics": "Data breaches"
     },
     {
@@ -7484,6 +7619,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "The Gurus",
       "link": "https://www.itsecurityguru.org/2014/06/12/feedly-face-ddos-refuse-pay-attackers-ransom-demand/",
+      "archive": "https://web.archive.org/web/20230205225157/https://www.itsecurityguru.org/2014/06/12/feedly-face-ddos-refuse-pay-attackers-ransom-demand/",
       "topics": "Ransomware"
     },
     {
@@ -7497,6 +7633,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "The Gurus",
       "link": "https://www.itsecurityguru.org/2014/06/12/tweetdeck-beats-xss-bug/",
+      "archive": "https://web.archive.org/web/20230204212156/https://www.itsecurityguru.org/2014/06/12/tweetdeck-beats-xss-bug/",
       "topics": "Vulnerability management & patching"
     },
     {
@@ -7510,6 +7647,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Dark Reading Editorial Team",
       "link": "https://www.darkreading.com/application-security/xss-flaw-in-tweetdeck-leads-to-spread-of-potential-exploits",
+      "archive": "https://web.archive.org/web/20210919012539/https://www.darkreading.com/application-security/xss-flaw-in-tweetdeck-leads-to-spread-of-potential-exploits",
       "topics": "Vulnerability management & patching; Policy & regulation"
     },
     {
@@ -7536,6 +7674,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Phil Muncaster",
       "link": "https://www.infosecurity-magazine.com/news/openssl-advisor-no-heartbleed/",
+      "archive": "https://web.archive.org/web/20150321023249/http://www.infosecurity-magazine.com:80/news/openssl-advisor-no-heartbleed/",
       "topics": "Vulnerability management & patching"
     },
     {
@@ -7549,6 +7688,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Warwick Ashford",
       "link": "https://www.computerweekly.com/news/2240221226/eBay-under-fire-over-handling-of-data-breach",
+      "archive": "https://web.archive.org/web/20140525165339/http://www.computerweekly.com:80/news/2240221226/eBay-under-fire-over-handling-of-data-breach",
       "topics": "Data breaches"
     },
     {
@@ -7562,6 +7702,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "The Gurus",
       "link": "https://www.itsecurityguru.org/2014/05/23/ebay-dismisses-data-sale-research-reveals-fake/",
+      "archive": "https://web.archive.org/web/20171012203349/http://www.itsecurityguru.org/2014/05/23/ebay-dismisses-data-sale-research-reveals-fake/",
       "topics": "Security strategy"
     },
     {
@@ -7575,6 +7716,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "The Gurus",
       "link": "https://www.itsecurityguru.org/2014/05/22/microsoft-recommends-companies-open-vulnerability-research-centres/",
+      "archive": "https://web.archive.org/web/20230209003921/https://www.itsecurityguru.org/2014/05/22/microsoft-recommends-companies-open-vulnerability-research-centres/",
       "topics": "Vulnerability management & patching"
     },
     {
@@ -7587,6 +7729,7 @@
       "employer": "Rapid7",
       "role": "Global Security Strategist, Rapid7",
       "link": "https://www.cnbc.com/2014/05/22/hackers-raid-ebay-in-historic-breach-access-145-mln-records.html",
+      "archive": "https://web.archive.org/web/20160507214749/http://www.cnbc.com/2014/05/22/hackers-raid-ebay-in-historic-breach-access-145-mln-records.html",
       "topics": "Data breaches"
     },
     {
@@ -7600,6 +7743,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Brian Donohue",
       "link": "https://threatpost.com/ebay-compromised-in-data-breach-urges-password-change/106205/",
+      "archive": "https://web.archive.org/web/20150815231301/https://threatpost.com/ebay-compromised-in-data-breach-urges-password-change/106205",
       "topics": "Identity & phishing; Data breaches"
     },
     {
@@ -7613,6 +7757,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Cliff Saran",
       "link": "https://www.computerweekly.com/news/2240220000/Addressing-security-and-privacy-on-the-industrial-internet",
+      "archive": "https://web.archive.org/web/20140505020924/http://www.computerweekly.com/news/2240220000/Addressing-security-and-privacy-on-the-industrial-internet",
       "topics": "Critical infrastructure & OT"
     },
     {
@@ -7626,6 +7771,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "The Gurus",
       "link": "https://www.itsecurityguru.org/2014/05/02/microsoft-issue-emergency-patch-ie-unexpected-xp-support/",
+      "archive": "https://web.archive.org/web/20230209000920/https://www.itsecurityguru.org/2014/05/02/microsoft-issue-emergency-patch-ie-unexpected-xp-support/",
       "topics": "Vulnerability management & patching"
     },
     {
@@ -7639,6 +7785,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Brian Prince",
       "link": "https://www.securityweek.com/microsoft-patches-ie-critical-vulnerability-attacks-circulate/",
+      "archive": "https://web.archive.org/web/20140503093651/http://www.securityweek.com:80/microsoft-patches-ie-critical-vulnerability-attacks-circulate",
       "topics": "Vulnerability management & patching"
     },
     {
@@ -7665,6 +7812,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Kelly Jackson Higgins",
       "link": "https://www.darkreading.com/cyberattacks-data-breaches/microsoft-issues-emergency-patch-for-ie-covers-xp",
+      "archive": "https://web.archive.org/web/20231128130926/https://www.darkreading.com/cyberattacks-data-breaches/microsoft-issues-emergency-patch-for-ie-covers-xp",
       "topics": "Vulnerability management & patching"
     },
     {
@@ -7678,6 +7826,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Brian Prince",
       "link": "https://www.securityweek.com/fbi-issues-warning-healthcare-industry-cyber-security-report/",
+      "archive": "https://web.archive.org/web/20140426123554/http://www.securityweek.com:80/fbi-issues-warning-healthcare-industry-cyber-security-report",
       "topics": "Security strategy"
     },
     {
@@ -7691,6 +7840,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "The Gurus",
       "link": "https://www.itsecurityguru.org/2014/04/14/bsides-london-blogger-awards-announce-line-ups/",
+      "archive": "https://web.archive.org/web/20230204000354/https://www.itsecurityguru.org/2014/04/14/bsides-london-blogger-awards-announce-line-ups/",
       "topics": "Security strategy"
     },
     {
@@ -7704,6 +7854,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "ISBuzz Team",
       "link": "https://informationsecuritybuzz.com/security-bsides-london-announce-keynote-voting-open/",
+      "archive": "https://web.archive.org/web/20140609013253/http://www.informationsecuritybuzz.com:80/security-bsides-london-announce-keynote-voting-open/",
       "topics": "Black Hat & conferences"
     },
     {
@@ -7717,6 +7868,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "The Gurus",
       "link": "https://www.itsecurityguru.org/2014/04/01/bsides-london-announces-first-keynote/",
+      "archive": "https://web.archive.org/web/20221207200227/https://www.itsecurityguru.org/2014/04/01/bsides-london-announces-first-keynote/",
       "topics": "Black Hat & conferences"
     },
     {
@@ -7743,6 +7895,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "The Gurus",
       "link": "https://www.itsecurityguru.org/2014/02/25/b-sides-sf-hackers-urged-step-influence-legislation/",
+      "archive": "https://web.archive.org/web/20221001233902/https://www.itsecurityguru.org/2014/02/25/b-sides-sf-hackers-urged-step-influence-legislation/",
       "topics": "Security strategy"
     },
     {
@@ -7756,6 +7909,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "The Gurus",
       "link": "https://www.itsecurityguru.org/2014/02/17/daily-news-digest-17th-february-2014/",
+      "archive": "https://web.archive.org/web/20150530152540/http://www.itsecurityguru.org/2014/02/17/daily-news-digest-17th-february-2014/",
       "topics": "Security strategy"
     },
     {
@@ -7768,6 +7922,7 @@
       "employer": "Rapid7",
       "role": "Global Security Strategist, Rapid7",
       "link": "https://www.prosecurityzone.com/blog/Are_consumers_or_tesco_to_blame_for_latest_cyber-breach_277.asp",
+      "archive": "https://web.archive.org/web/20140306210310/http://www.prosecurityzone.com:80/blog/Are_consumers_or_tesco_to_blame_for_latest_cyber-breach_277.asp",
       "topics": "Data breaches"
     },
     {
@@ -7781,6 +7936,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Caroline Donnelly",
       "link": "https://www.itpro.com/security/21606/tesco-customers-passwords-and-email-details-leaked-online",
+      "archive": "https://web.archive.org/web/20220811213006/https://www.itpro.com/security/21606/tesco-customers-passwords-and-email-details-leaked-online",
       "topics": "Identity & phishing; Data breaches"
     },
     {
@@ -7794,6 +7950,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Adam Greenberg",
       "link": "https://www.scworld.com/news/hackers-accessed-target-systems-using-stolen-vendor-credentials",
+      "archive": "https://web.archive.org/web/20241212052132/https://www.scworld.com/news/hackers-accessed-target-systems-using-stolen-vendor-credentials",
       "topics": "Identity & phishing; Data breaches"
     },
     {
@@ -7807,6 +7964,7 @@
       "role": "General Manager, Black Hat",
       "author": "Jeff Goldman",
       "link": "http://www.esecurityplanet.com/network-security/att-customer-info-exposed-by-third-party-data-breach.html",
+      "archive": "https://web.archive.org/web/20190819011249/https://www.esecurityplanet.com/network-security/att-customer-info-exposed-by-third-party-data-breach.html",
       "topics": "Data breaches"
     },
     {
@@ -7820,6 +7978,7 @@
       "role": "General Manager, Black Hat",
       "author": "Jeff Goldman",
       "link": "http://www.esecurityplanet.com/network-security/laptop-thefts-expose-personal-medical-financial-data.html",
+      "archive": "https://web.archive.org/web/20201119205753/https://www.esecurityplanet.com/network-security/laptop-thefts-expose-personal-medical-financial-data.html",
       "topics": "Data breaches"
     },
     {
@@ -7833,6 +7992,7 @@
       "role": "General Manager, Black Hat",
       "author": "Jeff Goldman",
       "link": "http://www.esecurityplanet.com/network-security/gambling-site-acknowledges-four-year-old-data-breach.html",
+      "archive": "https://web.archive.org/web/20160711193457/http://www.esecurityplanet.com:80/network-security/gambling-site-acknowledges-four-year-old-data-breach.html",
       "topics": "Data breaches"
     },
     {
@@ -7845,6 +8005,7 @@
       "employer": "Black Hat",
       "role": "General Manager, Black Hat",
       "link": "https://blackhat.com/latestintel/11052013-black-hat-asia-2014-registration-now-open.html",
+      "archive": "https://web.archive.org/web/20140110114624/http://www.blackhat.com:80/latestintel/11052013-black-hat-asia-2014-registration-now-open.html",
       "topics": "Black Hat & conferences"
     },
     {
@@ -7869,6 +8030,7 @@
       "employer": "Black Hat",
       "role": "General Manager, Black Hat",
       "link": "https://www.darkreading.com/cyber-risk/black-hat-west-coast-trainings-early-registration-deadline-today",
+      "archive": "https://web.archive.org/web/20240226174107/https://www.darkreading.com/cyber-risk/black-hat-west-coast-trainings-early-registration-deadline-today",
       "topics": "Black Hat & conferences"
     },
     {
@@ -7882,6 +8044,7 @@
       "role": "General Manager, Black Hat",
       "author": "Sally Johnson",
       "link": "https://searchsecurity.techtarget.com/news/2240202985/Black-Hat-2013-attendance-nears-7500-tops-2012",
+      "archive": "https://web.archive.org/web/20190920073628/https://searchsecurity.techtarget.com/news/2240202985/Black-Hat-2013-attendance-nears-7500-tops-2012",
       "topics": "Black Hat & conferences"
     },
     {
@@ -7895,6 +8058,7 @@
       "role": "General Manager, Black Hat",
       "author": "Michael Mimoso",
       "link": "https://threatpost.com/nsa-director-defends-surveillance-activities-during-tense-black-hat-keynote/101541/",
+      "archive": "https://web.archive.org/web/20140306210743/http://threatpost.com/nsa-director-defends-surveillance-activities-during-tense-black-hat-keynote/101541",
       "topics": "Black Hat & conferences"
     },
     {
@@ -7908,6 +8072,7 @@
       "role": "General Manager, Black Hat",
       "author": "Steve Ragan",
       "link": "https://www.csoonline.com/article/539492/security-industry-general-alexander-heckled-during-black-hat-keynote-address.html",
+      "archive": "https://web.archive.org/web/20231115172618/https://www.csoonline.com/article/539492/security-industry-general-alexander-heckled-during-black-hat-keynote-address.html",
       "topics": "Black Hat & conferences"
     },
     {
@@ -7921,6 +8086,7 @@
       "role": "General Manager, Black Hat",
       "author": "Dan Kaplan",
       "link": "https://www.scworld.com/news/car-hackers-appearance-on-the-today-show-was-important-because-they-were-on-the-today-show",
+      "archive": "https://web.archive.org/web/20241012055844/https://www.scworld.com/news/car-hackers-appearance-on-the-today-show-was-important-because-they-were-on-the-today-show",
       "topics": "Security strategy"
     },
     {
@@ -7934,6 +8100,7 @@
       "role": "General Manager, Black Hat",
       "author": "Michael Mimoso",
       "link": "https://threatpost.com/def-con-feds-ban-polarizes-hacker-community/101282/",
+      "archive": "https://web.archive.org/web/20131207112545/http://threatpost.com/def-con-feds-ban-polarizes-hacker-community/101282",
       "topics": "Black Hat & conferences"
     },
     {
@@ -7946,6 +8113,7 @@
       "employer": "Black Hat",
       "role": "General Manager, Black Hat",
       "link": "https://www.darkreading.com/vulnerabilities-threats/black-hat-releases-official-schedule",
+      "archive": "https://web.archive.org/web/20211021010843/https://www.darkreading.com/vulnerabilities-threats/black-hat-releases-official-schedule",
       "topics": "Black Hat & conferences"
     },
     {
@@ -7958,6 +8126,7 @@
       "employer": "Black Hat",
       "role": "General Manager, Black Hat",
       "link": "https://www.darkreading.com/cyber-risk/rick-falkvinge-to-keynote-black-hat-europe-2013",
+      "archive": "https://web.archive.org/web/20231209114237/https://www.darkreading.com/cyber-risk/rick-falkvinge-to-keynote-black-hat-europe-2013",
       "topics": "Black Hat & conferences"
     },
     {
@@ -7970,6 +8139,7 @@
       "employer": "Black Hat",
       "role": "General Manager, Black Hat",
       "link": "https://www.darkreading.com/cyber-risk/black-hat-abu-dhabi-unveils-2012-program-in-cooperation-with-tra-khalifa-university-of-science-and-technology",
+      "archive": "https://web.archive.org/web/20231201172045/https://www.darkreading.com/cyber-risk/black-hat-abu-dhabi-unveils-2012-program-in-cooperation-with-tra-khalifa-university-of-science-and-technology",
       "topics": "Black Hat & conferences"
     },
     {
@@ -7981,6 +8151,7 @@
       "employer": "Black Hat",
       "role": "General Manager, Black Hat",
       "link": "https://www.csoonline.com/article/536654/the-black-hat-bsideslv-and-defcon-post-mortem.html",
+      "archive": "https://web.archive.org/web/20230929070145/https://www.csoonline.com/article/536654/the-black-hat-bsideslv-and-defcon-post-mortem.html",
       "topics": "Black Hat & conferences"
     },
     {
@@ -7994,6 +8165,7 @@
       "role": "General Manager, Black Hat",
       "author": "Antone Gonsalves",
       "link": "https://www.csoonline.com/article/536438/mobile-security-apple-s-first-security-talk-at-black-hat-disappoints.html",
+      "archive": "https://web.archive.org/web/20230926100442/https://www.csoonline.com/article/536438/mobile-security-apple-s-first-security-talk-at-black-hat-disappoints.html",
       "topics": "Black Hat & conferences"
     },
     {
@@ -8005,6 +8177,7 @@
       "employer": "Black Hat",
       "role": "General Manager, Black Hat",
       "link": "https://www.phonesreview.co.uk/2012/07/25/apple-black-hat-security-conference-key-security-within-ios/",
+      "archive": "https://web.archive.org/web/20120729034501/http://www.phonesreview.co.uk:80/2012/07/25/apple-black-hat-security-conference-key-security-within-ios/",
       "topics": "Black Hat & conferences"
     },
     {
@@ -8031,6 +8204,7 @@
       "role": "General Manager, Black Hat",
       "author": "Jose Vilches",
       "link": "https://www.techspot.com/news/49521-apple-to-talk-ios-security-at-black-hat-2012-conference.html",
+      "archive": "https://web.archive.org/web/20120727023413/http://www.techspot.com:80/news/49521-apple-to-talk-ios-security-at-black-hat-2012-conference.html",
       "topics": "Black Hat & conferences"
     },
     {
@@ -8043,6 +8217,7 @@
       "employer": "Black Hat",
       "role": "General Manager, Black Hat",
       "link": "http://go.bloomberg.com/tech-blog/2012-07-24-apple-warms-up-to-hackers-plans-presentation-at-black-hat/",
+      "archive": "https://web.archive.org/web/20120726065521/http://go.bloomberg.com:80/tech-blog/2012-07-24-apple-warms-up-to-hackers-plans-presentation-at-black-hat/",
       "topics": "Black Hat & conferences"
     },
     {
@@ -8055,6 +8230,7 @@
       "employer": "Black Hat",
       "role": "General Manager, Black Hat",
       "link": "https://www.engadget.com/2012-07-24-apple-to-present-at-black-hat-conference-for-first-time.html",
+      "archive": "https://web.archive.org/web/20231201124217/https://www.engadget.com/2012-07-24-apple-to-present-at-black-hat-conference-for-first-time.html",
       "topics": "Black Hat & conferences"
     },
     {
@@ -8068,6 +8244,7 @@
       "role": "General Manager, Black Hat",
       "author": "Jordan Kahn",
       "link": "https://9to5mac.com/2012/07/24/apple-to-give-speech-on-key-ios-security-technologies-at-black-hat-this-week/",
+      "archive": "https://web.archive.org/web/20120726000342/http://9to5mac.com:80/2012/07/24/apple-to-give-speech-on-key-ios-security-technologies-at-black-hat-this-week/",
       "topics": "Black Hat & conferences"
     },
     {
@@ -8079,6 +8256,7 @@
       "employer": "Black Hat",
       "role": "General Manager, Black Hat",
       "link": "https://daringfireball.net/linked/2012/july",
+      "archive": "https://web.archive.org/web/20121013123429/http://daringfireball.net/linked/2012/july",
       "topics": "Black Hat & conferences"
     },
     {
@@ -8090,6 +8268,7 @@
       "employer": "Black Hat",
       "role": "General Manager, Black Hat",
       "link": "https://www.networkworld.com/article/742134/security-black-hat-blames-phishy-email-on-volunteer-s-error.html",
+      "archive": "https://web.archive.org/web/20260816044813/https://www.networkworld.com/article/742134/security-black-hat-blames-phishy-email-on-volunteer-s-error.html",
       "topics": "Identity & phishing; Black Hat & conferences"
     },
     {
@@ -8103,6 +8282,7 @@
       "role": "General Manager, Black Hat",
       "author": "Ioana Jelea",
       "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/rookie-phishing-attempt-hits-black-hat-attendees-7500-participants-targeted",
+      "archive": "https://web.archive.org/web/20260115213837/https://www.bitdefender.com/en-us/blog/hotforsecurity/rookie-phishing-attempt-hits-black-hat-attendees-7500-participants-targeted",
       "topics": "Identity & phishing; Black Hat & conferences"
     },
     {
@@ -8116,6 +8296,7 @@
       "role": "General Manager, Black Hat",
       "author": "Trey Ford",
       "link": "https://blackhat.com/latestintel/07222012-USA-Reg-Email.html",
+      "archive": "https://web.archive.org/web/20121118164921/https://www.blackhat.com/latestintel/07222012-USA-Reg-Email.html",
       "topics": "Black Hat & conferences"
     },
     {
@@ -8151,6 +8332,7 @@
       "employer": "Black Hat",
       "role": "General Manager, Black Hat",
       "link": "https://www.internetnews.com/security/black-hat-usa-2012-gears-up-with-apple/",
+      "archive": "https://web.archive.org/web/20211026113309/https://www.internetnews.com/security/black-hat-usa-2012-gears-up-with-apple/",
       "topics": "Black Hat & conferences"
     },
     {
@@ -8163,6 +8345,7 @@
       "employer": "Black Hat",
       "role": "General Manager, Black Hat",
       "link": "https://www.darkreading.com/analytics/black-hat-expands-content-review-board",
+      "archive": "https://web.archive.org/web/20211209013101/https://www.darkreading.com/analytics/black-hat-expands-content-review-board",
       "topics": "Black Hat & conferences; CISO leadership"
     },
     {
@@ -8175,6 +8358,7 @@
       "employer": "WhiteHat Security",
       "role": "Director, Solutions Architecture, WhiteHat Security",
       "link": "https://searchcompliance.techtarget.com/tip/PCI-DSS-compliance-fails-to-raise-the-bar-on-financial-fraud",
+      "archive": "https://web.archive.org/web/20191115005730/https://searchcompliance.techtarget.com/tip/PCI-DSS-compliance-fails-to-raise-the-bar-on-financial-fraud",
       "topics": "Policy & regulation"
     },
     {
@@ -8199,6 +8383,7 @@
       "employer": "WhiteHat Security",
       "role": "Director, Solutions Architecture, WhiteHat Security",
       "link": "https://blog.jeremiahgrossman.com/2008/08/get-rich-or-die-trying-blackhat-usa.html",
+      "archive": "https://web.archive.org/web/20160616050225/http://blog.jeremiahgrossman.com:80/2008/08/get-rich-or-die-trying-blackhat-usa.html",
       "topics": "Security strategy"
     },
     {
@@ -8210,6 +8395,7 @@
       "employer": "WhiteHat Security",
       "role": "Director, Solutions Architecture, WhiteHat Security",
       "link": "https://securology.blogspot.com/2008/05/",
+      "archive": "https://web.archive.org/web/20180708154640/http://securology.blogspot.com:80/2008/05/",
       "topics": "Security strategy"
     },
     {
@@ -8223,6 +8409,7 @@
       "role": "CSTO, Bugcrowd",
       "author": "Tony Bradley",
       "link": "https://techspective.net/2025/10/10/building-a-world-where-ai-doesnt-break/",
+      "archive": "https://web.archive.org/web/20260610123320/https://techspective.net/2025/10/10/building-a-world-where-ai-doesnt-break/",
       "topics": "Security strategy"
     },
     {
@@ -8236,6 +8423,7 @@
       "role": "CSTO, Bugcrowd",
       "author": "John P. Mello Jr.",
       "link": "https://www.technewsworld.com/story/secret-service-telcom-takedown-raises-concerns-about-mobile-net-security-179931.html",
+      "archive": "https://web.archive.org/web/20250925154125/https://www.technewsworld.com/story/secret-service-telcom-takedown-raises-concerns-about-mobile-net-security-179931.html",
       "topics": "Nation-state threats"
     },
     {
@@ -8261,6 +8449,7 @@
       "employer": "Rapid7",
       "role": "Global Security Strategist, Rapid7",
       "link": "https://financedigest.com/the-future-of-cyber-securityhtml/",
+      "archive": "https://web.archive.org/web/20250422225141/https://financedigest.com/the-future-of-cyber-securityhtml/",
       "topics": "Security strategy"
     },
     {
@@ -8300,6 +8489,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Davey Winder",
       "link": "https://www.scmagazineuk.com/five-last-minute-retail-risk-mitigations-black-friday-weekend/article/1479309",
+      "archive": "https://web.archive.org/web/20191121042106/https://www.scmagazineuk.com/five-last-minute-retail-risk-mitigations-black-friday-weekend/article/1479309",
       "topics": "Fraud & scams"
     },
     {
@@ -8313,6 +8503,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Rene Millman",
       "link": "https://www.airportwatch.org.uk/2015/10/head-of-european-aviation-body-easa-warns-of-cyber-attack-risk-against-aircraft/",
+      "archive": "https://web.archive.org/web/20160819130008/http://www.airportwatch.org.uk/2015/10/head-of-european-aviation-body-easa-warns-of-cyber-attack-risk-against-aircraft/",
       "topics": "Critical infrastructure & OT"
     },
     {
@@ -8326,6 +8517,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Jeremy Laukkonen",
       "link": "https://www.inquisitr.com/2466128/scottrade-data-breach-lost-4-6-million-customers-data-to-hackers",
+      "archive": "https://web.archive.org/web/20151004014939/http://www.inquisitr.com:80/2466128/scottrade-data-breach-lost-4-6-million-customers-data-to-hackers/",
       "topics": "Data breaches"
     },
     {
@@ -8339,6 +8531,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Tony Bradley",
       "link": "https://techspective.net/2015/10/02/every-android-device-is-vulnerable-to-stagefright-2-0-exploit/",
+      "archive": "https://web.archive.org/web/20201108120713/https://techspective.net/2015/10/02/every-android-device-is-vulnerable-to-stagefright-2-0-exploit/",
       "topics": "Vulnerability management & patching"
     },
     {
@@ -8352,6 +8545,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Tom Jowitt",
       "link": "https://www.silicon.co.uk/security/cyberwar/stagefright-bug-returns-android-audio-178180",
+      "archive": "https://web.archive.org/web/20220120090048/https://www.silicon.co.uk/security/cyberwar/stagefright-bug-returns-android-audio-178180",
       "topics": "Vulnerability management & patching"
     },
     {
@@ -8377,6 +8571,7 @@
       "employer": "Rapid7",
       "role": "Global Security Strategist, Rapid7",
       "link": "https://www.techmonitor.ai/technology/cybersecurity/stagefright-android-vulnerability-5-experts-dissect-the-heartbleed-of-mobile-4633391",
+      "archive": "https://web.archive.org/web/20221203182543/https://techmonitor.ai/technology/cybersecurity/stagefright-android-vulnerability-5-experts-dissect-the-heartbleed-of-mobile-4633391",
       "topics": "Vulnerability management & patching"
     },
     {
@@ -8403,6 +8598,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Zeljka Zorz",
       "link": "https://www.helpnetsecurity.com/2015/03/19/openssl-security-update-less-critical-than-expected-still-recommended/",
+      "archive": "https://web.archive.org/web/20200919194957/https://www.helpnetsecurity.com/2015/03/19/openssl-security-update-less-critical-than-expected-still-recommended/",
       "topics": "Vulnerability management & patching"
     },
     {
@@ -8415,6 +8611,7 @@
       "employer": "Rapid7",
       "role": "Global Security Strategist, Rapid7",
       "link": "https://www.pcworld.com/article/2899572/openssl-fixes-serious-denialofservice-bug-11-other-flaws.html",
+      "archive": "https://web.archive.org/web/20150321180915/http://www.pcworld.com:80/article/2899572/openssl-fixes-serious-denialofservice-bug-11-other-flaws.html",
       "topics": "Vulnerability management & patching"
     },
     {
@@ -8440,6 +8637,7 @@
       "employer": "Rapid7",
       "role": "Global Security Strategist, Rapid7",
       "link": "https://www.techmonitor.ai/technology/cybersecurity/malaysia-airlines-website-hacked-by-cyber-caliphate-4496419",
+      "archive": "https://web.archive.org/web/20210510192727/https://techmonitor.ai/technology/cybersecurity/malaysia-airlines-website-hacked-by-cyber-caliphate-4496419",
       "topics": "Data breaches"
     },
     {
@@ -8452,6 +8650,7 @@
       "employer": "Rapid7",
       "role": "Global Security Strategist, Rapid7",
       "link": "https://www.pcworld.com/article/2870963/travelers-beware-hackers-are-after-your-information.html",
+      "archive": "https://web.archive.org/web/20150121204822/http://www.pcworld.com:80/article/2870963/travelers-beware-hackers-are-after-your-information.html",
       "topics": "Fraud & scams"
     },
     {
@@ -8465,6 +8664,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Tony Bradley",
       "link": "https://techspective.net/2015/01/19/hackers-targeting-frequent-fliers-travel-reward-programs/",
+      "archive": "https://web.archive.org/web/20150318020546/http://techspective.net/2015/01/19/hackers-targeting-frequent-fliers-travel-reward-programs/",
       "topics": "Fraud & scams"
     },
     {
@@ -8478,6 +8678,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Mike Moore",
       "link": "https://www.silicon.co.uk/security/cyberwar/critics-view-centcom-hack-159548",
+      "archive": "https://web.archive.org/web/20190203210404/https://www.silicon.co.uk/security/cyberwar/critics-view-centcom-hack-159548",
       "topics": "Identity & phishing; Nation-state threats"
     },
     {
@@ -8491,6 +8692,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Zeljka Zorz",
       "link": "https://www.helpnetsecurity.com/2015/01/14/skeleton-key-malware-makes-all-passwords-valid/",
+      "archive": "https://web.archive.org/web/20161010125206/https://www.helpnetsecurity.com/2015/01/14/skeleton-key-malware-makes-all-passwords-valid/",
       "topics": "Identity & phishing; Vulnerability management & patching"
     },
     {
@@ -8504,6 +8706,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "John P. Mello Jr.",
       "link": "https://www.ecommercetimes.com/story/data-breach-law-tops-obama-privacy-initiatives-81571.html",
+      "archive": "https://web.archive.org/web/20220705134501/https://www.ecommercetimes.com/story/data-breach-law-tops-obama-privacy-initiatives-81571.html",
       "topics": "Data breaches; Policy & regulation"
     },
     {
@@ -8517,6 +8720,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Paul Wagenseil",
       "link": "https://www.tomsguide.com/uk/us/centcom-account-hijacks,news-20289.html",
+      "archive": "https://web.archive.org/web/20210516120847/https://www.tomsguide.com/uk/us/centcom-account-hijacks,news-20289.html",
       "topics": "Nation-state threats"
     },
     {
@@ -8530,6 +8734,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Jimmy Nicholls",
       "link": "https://www.techmonitor.ai/technology/software/moonpig-slammed-for-slow-response-to-api-bug-4483687",
+      "archive": "https://web.archive.org/web/20250213130848/https://www.techmonitor.ai/technology/software/moonpig-slammed-for-slow-response-to-api-bug-4483687",
       "topics": "Data breaches"
     },
     {
@@ -8556,6 +8761,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Ben Sullivan",
       "link": "https://www.techmonitor.ai/technology/cybersecurity/hsbc-turkey-not-reissuing-credit-cards-despite-breach-4440005",
+      "archive": "https://web.archive.org/web/20210616231630/https://techmonitor.ai/technology/cybersecurity/hsbc-turkey-not-reissuing-credit-cards-despite-breach-4440005",
       "topics": "Data breaches"
     },
     {
@@ -8593,6 +8799,7 @@
       "employer": "Rapid7",
       "role": "Global Security Strategist, Rapid7",
       "link": "https://www.spamfighter.com/News-19155-Cyber-Attacks-Cause-Data-Loss-to-Community-Health-Systems.htm",
+      "archive": "https://web.archive.org/web/20140901195940/http://www.spamfighter.com:80/News-19155-Cyber-Attacks-Cause-Data-Loss-to-Community-Health-Systems.htm",
       "topics": "Data breaches"
     },
     {
@@ -8620,6 +8827,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Fahmida Y. Rashid",
       "link": "https://www.tomsguide.com/us/iot-attack-physical-impact,news-19182.html",
+      "archive": "https://web.archive.org/web/20140719094312/http://www.tomsguide.com/us/iot-attack-physical-impact,news-19182.html",
       "topics": "Vulnerability management & patching"
     },
     {
@@ -8646,6 +8854,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Nicole Arce",
       "link": "https://www.techtimes.com/articles/8367/20140612/tweetdeck-got-hacked-or-not-austrian-teen-just-wanted-to-send-out-pink-hearts.htm",
+      "archive": "https://web.archive.org/web/20140613211600/http://www.techtimes.com:80/articles/8367/20140612/tweetdeck-got-hacked-or-not-austrian-teen-just-wanted-to-send-out-pink-hearts.htm",
       "topics": "Vulnerability management & patching"
     },
     {
@@ -8659,6 +8868,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Jennifer Pfalz",
       "link": "https://guardianlv.com/2014/06/twitters-tweetdeck-hacked-as-teen-stumbles-upon-flaw-and-hackers-run-wild/",
+      "archive": "https://web.archive.org/web/20140616061800/http://guardianlv.com:80/2014/06/twitters-tweetdeck-hacked-as-teen-stumbles-upon-flaw-and-hackers-run-wild/",
       "topics": "Vulnerability management & patching"
     },
     {
@@ -8698,6 +8908,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Eric Blattberg",
       "link": "https://venturebeat.com/2014/06/05/u-k-wants-to-send-cyber-security-hackers-to-jail-for-life/",
+      "archive": "https://web.archive.org/web/20140607032957/http://venturebeat.com/2014/06/05/u-k-wants-to-send-cyber-security-hackers-to-jail-for-life/",
       "topics": "Policy & regulation"
     },
     {
@@ -8711,6 +8922,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Jimmy Nicholls",
       "link": "https://www.techmonitor.ai/technology/cybersecurity/8-lessons-from-the-ebay-cyber-attack-4276229",
+      "archive": "https://web.archive.org/web/20240614185240/https://techmonitor.ai/technology/cybersecurity/8-lessons-from-the-ebay-cyber-attack-4276229",
       "topics": "Identity & phishing; Data breaches"
     },
     {
@@ -8723,6 +8935,7 @@
       "employer": "Rapid7",
       "role": "Global Security Strategist, Rapid7",
       "link": "https://www.huffingtonpost.co.uk/2014/05/23/ebay-password-reset-lates_n_5377656.html",
+      "archive": "https://web.archive.org/web/20140526082236/http://www.huffingtonpost.co.uk/2014/05/23/ebay-password-reset-lates_n_5377656.html",
       "topics": "Identity & phishing; Data breaches"
     },
     {
@@ -8736,6 +8949,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "David Gilbert",
       "link": "https://www.ibtimes.co.uk/ebay-data-sale-bitcoin-fake-says-online-retailer-1449703",
+      "archive": "https://web.archive.org/web/20140526125525/http://www.ibtimes.co.uk:80/ebay-data-sale-bitcoin-fake-says-online-retailer-1449703",
       "topics": "Identity & phishing; Data breaches"
     },
     {
@@ -8762,6 +8976,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Brian Donohue",
       "link": "https://www.kaspersky.co.uk/blog/ebay-data-breach-exposes-passwords/3921/",
+      "archive": "https://web.archive.org/web/20230901005544/https://www.kaspersky.co.uk/blog/ebay-data-breach-exposes-passwords/3921/",
       "topics": "Identity & phishing; Data breaches"
     },
     {
@@ -8775,6 +8990,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Tim Greene",
       "link": "https://www.arnnet.com.au/article/544173/internet_explorer_security_fault_forces_microsoft_save_windows_xp_one_more_time/",
+      "archive": "https://web.archive.org/web/20200807042907/https://www.arnnet.com.au/article/544173/internet_explorer_security_fault_forces_microsoft_save_windows_xp_one_more_time/",
       "topics": "Vulnerability management & patching"
     },
     {
@@ -8787,6 +9003,7 @@
       "employer": "Rapid7",
       "role": "Global Security Strategist, Rapid7",
       "link": "https://money.cnn.com/2014/05/01/technology/security/internet-explorer-bug",
+      "archive": "https://web.archive.org/web/20140505152211/http://money.cnn.com:80/2014/05/01/technology/security/internet-explorer-bug",
       "topics": "Vulnerability management & patching"
     },
     {
@@ -8799,6 +9016,7 @@
       "employer": "Rapid7",
       "role": "Global Security Strategist, Rapid7",
       "link": "https://www.washingtonpost.com/news/the-switch/wp/2014/05/01/microsoft-issues-fix-for-major-internet-explorer-bug-even-for-windows-xp-users/",
+      "archive": "https://web.archive.org/web/20221212125828/https://www.washingtonpost.com/news/the-switch/wp/2014/05/01/microsoft-issues-fix-for-major-internet-explorer-bug-even-for-windows-xp-users/",
       "topics": "Vulnerability management & patching"
     },
     {
@@ -8812,6 +9030,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Hiawatha Bray",
       "link": "https://www.bostonglobe.com/business/2014/04/18/heartbleed-hoodlums-try-cash-bug/jFPAc3sZflFochfl8UAIxL/story.html",
+      "archive": "https://web.archive.org/web/20140421041731/http://www.bostonglobe.com:80/business/2014/04/18/heartbleed-hoodlums-try-cash-bug/jFPAc3sZflFochfl8UAIxL/story.html",
       "topics": "Vulnerability management & patching"
     },
     {
@@ -8825,6 +9044,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Alex Hern",
       "link": "https://seclists.org/risks/2014/q2/0",
+      "archive": "https://web.archive.org/web/20140702160949/http://seclists.org/risks/2014/q2/0",
       "topics": "Vulnerability management & patching"
     },
     {
@@ -8837,6 +9057,7 @@
       "employer": "Rapid7",
       "role": "Global Security Strategist, Rapid7",
       "link": "https://thecyberwire.com/newsletters/daily-briefing/3/37",
+      "archive": "https://web.archive.org/web/20200803235923/https://thecyberwire.com/newsletters/daily-briefing/3/37",
       "topics": "Security strategy"
     },
     {
@@ -8850,6 +9071,7 @@
       "role": "Global Security Strategist, Rapid7",
       "author": "Sean Michael Kerner",
       "link": "https://www.silicon.co.uk/workspace/target-hack-security-third-parties-138165",
+      "archive": "https://web.archive.org/web/20190917235326/https://www.silicon.co.uk/workspace/target-hack-security-third-parties-138165",
       "topics": "Data breaches"
     },
     {
@@ -8889,6 +9111,7 @@
       "role": "General Manager, Black Hat",
       "author": "Sean Michael Kerner",
       "link": "https://www.internetnews.com/news/black-hat-and-the-infosec-community-lose-barnaby-jack/",
+      "archive": "https://web.archive.org/web/20211024005341/https://www.internetnews.com/news/black-hat-and-the-infosec-community-lose-barnaby-jack/",
       "topics": "Black Hat & conferences"
     },
     {
@@ -8901,6 +9124,7 @@
       "employer": "Black Hat",
       "role": "General Manager, Black Hat",
       "link": "https://www.csmonitor.com/Technology/2013/0711/Hacker-conference-tells-Feds-not-to-attend",
+      "archive": "https://web.archive.org/web/20160411205015/http://www.csmonitor.com/Technology/2013/0711/Hacker-conference-tells-Feds-not-to-attend",
       "topics": "Black Hat & conferences"
     },
     {
@@ -8928,6 +9152,7 @@
       "role": "Director of solutions architecture, WhiteHat Security",
       "author": "Dan Kaplan",
       "link": "https://www.itnews.com.au/news/business-logic-flaws-endanger-websites-119453",
+      "archive": "https://web.archive.org/web/20220705122943/https://www.itnews.com.au/news/business-logic-flaws-endanger-websites-119453",
       "topics": "Fraud & scams; Black Hat & conferences"
     }
   ],
@@ -9282,6 +9507,7 @@
       "status": "Verified",
       "role": "CISO, Bugcrowd",
       "proof": "https://www.bugcrowd.com/webinar/?commid=641845",
+      "proof_archive": "https://web.archive.org/web/20251217183943/https://www.bugcrowd.com/webinar/?commid=641845",
       "summary": "Bugcrowd webinar on how proactive security builds customer trust.",
       "topics": "Bug bounty & crowdsourced security; Security strategy"
     },
@@ -9933,6 +10159,7 @@
       "format": "Keynote host / moderator",
       "status": "Verified",
       "video": "https://www.youtube.com/watch?v=xvVIZ4OyGnQ",
+      "video_archive": "https://web.archive.org/web/20130802011220/http://www.youtube.com/watch?v=xvVIZ4OyGnQ",
       "role": "General Manager, Black Hat",
       "proof": "https://www.americanrhetoric.com/speeches/keithalexanderblackhat2013.htm",
       "proof_archive": "https://web.archive.org/web/20261230171314/https://www.americanrhetoric.com/speeches/keithalexanderblackhat2013.htm",
@@ -10245,6 +10472,7 @@
       "status": "Verified",
       "role": "CSTO, Bugcrowd",
       "proof": "https://www.bugcrowd.com/webinar/?commid=656883",
+      "proof_archive": "https://web.archive.org/web/20251217183935/https://www.bugcrowd.com/webinar/?commid=656883",
       "summary": "Trey Ford joins Monash University CISO Dan Maslin and Bugcrowd's Nick McKenzie to discuss AI governance and resilience.",
       "topics": "AI security; CISO leadership"
     },
@@ -10257,6 +10485,7 @@
       "status": "Verified",
       "role": "CSTO, Bugcrowd",
       "proof": "https://www.bugcrowd.com/webinar/?commid=649513",
+      "proof_archive": "https://web.archive.org/web/20251217183941/https://www.bugcrowd.com/webinar/?commid=649513",
       "summary": "Trey Ford's fireside chat on security as a brand and business advantage.",
       "topics": "CISO leadership; Security strategy"
     },
@@ -10269,6 +10498,7 @@
       "status": "Verified",
       "role": "Deputy CISO, Vista Equity Partners",
       "proof": "https://www.darkreading.com/cyber-risk/supply-chain-security-startup-phylum-wins-the-first-black-hat-innovation-spotlight",
+      "proof_archive": "https://web.archive.org/web/20261215220034/https://www.darkreading.com/cyber-risk/supply-chain-security-startup-phylum-wins-the-first-black-hat-innovation-spotlight",
       "summary": "Trey Ford judged the first Black Hat Innovation Spotlight startup competition.",
       "topics": "Black Hat & conferences"
     },
@@ -10281,6 +10511,7 @@
       "status": "Verified",
       "role": "Salesforce / Heroku",
       "proof": "https://blackhat.com/us-16/day-zero.html",
+      "proof_archive": "https://web.archive.org/web/20161104140221/https://www.blackhat.com/us-16/day-zero.html",
       "summary": "Trey Ford's orientation talk for Black Hat USA 2016 attendees.",
       "topics": "Black Hat & conferences"
     },
@@ -10293,6 +10524,7 @@
       "status": "Verified",
       "role": "Global Security Strategist, Rapid7",
       "proof": "https://www.rapid7.com/resources/videos/what-is-sql-injection.jsp",
+      "proof_archive": "https://web.archive.org/web/20151115003815/http://www.rapid7.com:80/resources/videos/what-is-sql-injection.jsp?",
       "summary": "Trey Ford explains SQL injection at the whiteboard.",
       "topics": "Vulnerability management & patching"
     },
@@ -10305,6 +10537,7 @@
       "status": "Verified",
       "role": "Global Security Strategist, Rapid7",
       "proof": "https://information.rapid7.com/understanding-veris-the-dbirs-secret-decoder-ring.html",
+      "proof_archive": "https://web.archive.org/web/20160325151022/https://information.rapid7.com/understanding-veris-the-dbirs-secret-decoder-ring.html",
       "summary": "Webcast on using the VERIS framework to read the Verizon DBIR.",
       "topics": "Threat intelligence & information sharing"
     },
@@ -10317,6 +10550,7 @@
       "status": "Verified",
       "role": "Global Security Strategist, Rapid7",
       "proof": "https://www.rapid7.com/resources/videos/veris-security-attributes.jsp",
+      "proof_archive": "https://web.archive.org/web/20151226043015/http://www.rapid7.com:80/resources/videos/veris-security-attributes.jsp",
       "summary": "Two whiteboard videos by Trey Ford completing Rapid7's VERIS series.",
       "topics": "Threat intelligence & information sharing"
     },
@@ -10329,6 +10563,7 @@
       "status": "Verified",
       "role": "Global Security Strategist, Rapid7",
       "proof": "https://information.rapid7.com/cyber-security-awareness-month-2015.html",
+      "proof_archive": "https://web.archive.org/web/20180826194724/https://information.rapid7.com/cyber-security-awareness-month-2015.html",
       "summary": "Panel webcast on building and running a security team.",
       "topics": "Careers & workforce; CISO leadership"
     },
@@ -10341,6 +10576,7 @@
       "status": "Verified",
       "role": "Global Security Strategist, Rapid7",
       "proof": "https://information.rapid7.com/2015-security-resolutions.html",
+      "proof_archive": "https://web.archive.org/web/20150425012033/https://information.rapid7.com/2015-security-resolutions.html",
       "summary": "Expert panel on security priorities for 2015.",
       "topics": "Security strategy"
     },
@@ -10353,6 +10589,7 @@
       "status": "Verified",
       "role": "Global Security Strategist, Rapid7",
       "proof": "http://www.rapid7.com/resources/videos/nist-cybersecurity-framework-explained.jsp",
+      "proof_archive": "https://web.archive.org/web/20150117044703/http://www.rapid7.com:80/resources/videos/nist-cybersecurity-framework-explained.jsp",
       "summary": "Trey Ford explains the NIST Cybersecurity Framework.",
       "topics": "Policy & regulation; Security strategy"
     },
@@ -10365,6 +10602,7 @@
       "status": "Verified",
       "role": "Global Security Strategist, Rapid7",
       "proof": "https://information.rapid7.com/cyber-security-awareness-registration.html",
+      "proof_archive": "https://web.archive.org/web/20150425015358/https://information.rapid7.com/cyber-security-awareness-registration.html",
       "summary": "Webcast on taking security awareness to executives.",
       "topics": "CISO leadership"
     },
@@ -10389,6 +10627,7 @@
       "status": "Verified",
       "role": "Global Security Strategist, Rapid7",
       "proof": "https://information.rapid7.com/heartbleed-vulnerability-resources.html",
+      "proof_archive": "https://web.archive.org/web/20241215230636/https://information.rapid7.com/heartbleed-vulnerability-resources.html",
       "summary": "Trey Ford explains Heartbleed and how to protect against it.",
       "topics": "Vulnerability management & patching"
     },
@@ -10401,6 +10640,7 @@
       "status": "Verified",
       "role": "CSTO, Bugcrowd",
       "proof": "https://momentumcyber.com/team/",
+      "proof_archive": "https://web.archive.org/web/20261111202751/https://momentumcyber.com/team/",
       "summary": "Trey Ford is a Senior Advisor to Momentum Cyber.",
       "topics": "Career moves"
     },
@@ -10425,6 +10665,7 @@
       "status": "Verified",
       "role": "Global Security Strategist, Rapid7",
       "proof": "https://sites.libsyn.com/18678/pauls-security-weekly-420",
+      "proof_archive": "https://web.archive.org/web/20250429050258/https://sites.libsyn.com/18678/pauls-security-weekly-420",
       "summary": "Trey Ford joined the Paul's Security Weekly hosts in studio to discuss the week's security news.",
       "topics": "Data breaches; Security strategy"
     },
@@ -10449,6 +10690,7 @@
       "status": "Verified",
       "role": "Global Security Strategist, Rapid7",
       "proof": "http://netsecpodcast.com/?p=1301",
+      "proof_archive": "https://web.archive.org/web/20140830013405/http://netsecpodcast.com/?p=1301",
       "summary": "Short interview with Martin McKeay on Rapid7's policy work and visits to Washington.",
       "topics": "Policy & regulation; Security research & law"
     },
@@ -10509,6 +10751,7 @@
       "status": "Verified",
       "role": "CSTO, Bugcrowd",
       "proof": "https://blackhat.com/us-26/features/schedule/index.html#so-youre-at-black-hat---now-what-lessons-from-former-first-timers-56413",
+      "proof_archive": "https://web.archive.org/web/20260731154519/https://blackhat.com/us-26/features/schedule/index.html",
       "summary": "Trey Ford spoke on a Black Hat USA 2026 panel helping first-time attendees get the most from the event.",
       "topics": "Black Hat & conferences; Careers & workforce"
     },
@@ -10534,6 +10777,7 @@
       "video": "https://www.youtube.com/watch?v=X_j_WYjhNxE",
       "role": "General Manager, Black Hat",
       "proof": "https://blackhat.com/latestintel/05232013-black-hat-usa-day-two-keynote-announced.html",
+      "proof_archive": "https://web.archive.org/web/20130822092455/http://www.blackhat.com/latestintel/05232013-black-hat-usa-day-two-keynote-announced.html",
       "summary": "Trey Ford, as Black Hat's general manager, opened day two of Black Hat USA 2013 ahead of Brian Muirhead's keynote.",
       "topics": "Black Hat & conferences"
     },
@@ -10546,6 +10790,7 @@
       "status": "Partly verified",
       "role": "General Manager, Black Hat",
       "proof": "https://blackhat.com/ad-12/schedule/briefings-5.html",
+      "proof_archive": "https://web.archive.org/web/20121113061934/http://blackhat.com:80/ad-12/schedule/briefings-5.html",
       "summary": "Trey Ford, as Black Hat's general manager, introduced keynote speaker Jeff Moss at Black Hat Abu Dhabi 2012.",
       "topics": "Black Hat & conferences"
     },
@@ -10632,6 +10877,7 @@
       "status": "Verified",
       "role": "Director, Solutions Architecture, WhiteHat Security",
       "proof": "https://securosis.com/blog/friday-update-its-0day-week/",
+      "proof_archive": "https://web.archive.org/web/20100115050705/http://securosis.com/blog/friday-update-its-0day-week/",
       "summary": "Trey Ford joined Rich Mogull of Securosis and HD Moore of Metasploit on a panel about security threats that organizations may be unable to prevent, at a virtual conference run by Dark Reading and InformationWeek.",
       "topics": "Vulnerability management & patching; Black Hat & conferences"
     },
@@ -10985,6 +11231,7 @@
       "outlet": "Bugcrowd",
       "headline": "Checkmate: What Chess Teaches Us About Preemptive Security",
       "link": "https://www.bugcrowd.com/blog/checkmate-what-chess-teaches-us-about-preemptive-security/",
+      "archive": "https://web.archive.org/web/20261220171713/https://www.bugcrowd.com/blog/checkmate-what-chess-teaches-us-about-preemptive-security/",
       "topics": "Security strategy"
     },
     {
@@ -10993,6 +11240,7 @@
       "outlet": "Bugcrowd",
       "headline": "Evolving Our Submission Accuracy and Throttling Controls to Protect Triage Speed",
       "link": "https://www.bugcrowd.com/blog/evolving-our-submission-accuracy-and-throttling-controls-to-protect-triage-speed/",
+      "archive": "https://web.archive.org/web/20261008145658/https://www.bugcrowd.com/blog/evolving-our-submission-accuracy-and-throttling-controls-to-protect-triage-speed/",
       "topics": "Bug bounty & crowdsourced security; AI security"
     },
     {
@@ -11001,6 +11249,7 @@
       "outlet": "Global Banking & Finance Review",
       "headline": "Christmas Shopping Rush: Retail Security Tips",
       "link": "https://www.globalbankingandfinance.com/comment-from-trey-ford-global-security-strategist-rapid7/",
+      "archive": "https://web.archive.org/web/20251215150535/https://www.globalbankingandfinance.com/comment-from-trey-ford-global-security-strategist-rapid7/",
       "topics": "Fraud & scams; Security strategy"
     },
     {
@@ -11009,6 +11258,7 @@
       "outlet": "Help Net Security",
       "headline": "Production freeze: Prevent, detect, correct",
       "link": "https://www.helpnetsecurity.com/2015/11/27/production-freeze-prevent-detect-correct/",
+      "archive": "https://web.archive.org/web/20170402220717/https://www.helpnetsecurity.com/2015/11/27/production-freeze-prevent-detect-correct/",
       "topics": "Fraud & scams; Security strategy"
     },
     {
@@ -11017,6 +11267,7 @@
       "outlet": "VentureBeat",
       "headline": "Securing your e-store: A pre-holiday lock-down guide for e-retailers",
       "link": "https://venturebeat.com/2015/11/24/securing-your-e-store-a-pre-holiday-lock-down-guide-for-e-retailers/",
+      "archive": "https://web.archive.org/web/20151127070840/http://venturebeat.com/2015/11/24/securing-your-e-store-a-pre-holiday-lock-down-guide-for-e-retailers/",
       "topics": "Fraud & scams; Security strategy"
     }
   ],
